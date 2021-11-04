@@ -1,0 +1,84 @@
+import React from "react"
+import { Link } from "gatsby"
+import { StaticImage } from "gatsby-plugin-image"
+
+import Layout from "./../../components/layout"
+import Header from "./../../components/headers/with-image"
+import SEO from "./../../components/seo"
+import imageHeader from "./../../images/OFFICE.jpeg"
+
+import DRCimage from "./../../images/DRC.jpeg"
+import Machine from "./../../images/MACHINE2.jpeg"
+
+const IndexPage = () => (
+  <Layout>
+    <SEO title="Home" />
+    <Header
+      imgUrl={imageHeader}
+      title="Our Story"
+      description="In the past 3 years, we have helped more than 500 hospitals, clinics and healthcare providers to procure automatically transparently and efficiently."
+    />
+    <div className="bg-white pt-16 lg:py-24">
+      <div className="pb-16 bg-indigo-600 rounded-xl shadow-xl lg:mx-auto lg:max-w-6xl lg:pb-0 lg:z-10 lg:relative">
+        <div className="lg:grid lg:grid-cols-3 lg:gap-8">
+          <div className="relative lg:-my-16">
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1/2 bg-white lg:hidden" />
+            <div className="mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:p-0 lg:h-full">
+              <div className="aspect-w-10 aspect-h-6 rounded-xl shadow-xl overflow-hidden sm:aspect-w-16 sm:aspect-h-7 lg:aspect-none lg:h-full">
+                <img
+                  className="object-cover lg:h-full lg:w-full"
+                  src={DRCimage}
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div className="mt-12 lg:m-0 lg:col-span-2 lg:px-8">
+            <div className="mx-auto max-w-md px-4 sm:max-w-2xl sm:px-6 lg:px-0 lg:py-20 lg:max-w-none">
+              <blockquote>
+                <div>
+                  <p className="mt-6 text-lg text-white">
+                  Viebeg Technologies was founded in 2018 by Chief Executive Officer Tobias Reiter, who has prior experience building AI-driven platforms, and Chief Commercial Officer Alex Musyoka, who has sales and operations experience through senior roles at East Africa’s largest medical supply companies. 
+                  </p>
+                  <p className="mt-6 text-lg text-white">As AI enthusiasts and entrepreneurs, Alex and Tobias became aware of the shortage of quality in-time medical supply in Africa and its consequences, namely millions of casualties per year. Seeing the immense potential of technology in solving this tragic problem, our company was born.</p>
+                </div>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div className="bg-white pt-16 lg:py-24 mb-8">
+      <div className="pb-16 bg-indigo-600 rounded-xl shadow-xl lg:mx-auto lg:max-w-6xl lg:pb-0 lg:z-10 lg:relative">
+        <div className="lg:grid lg:grid-cols-3 lg:gap-8">
+          <div className="relative lg:-my-16">
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1/2 bg-white lg:hidden" />
+            <div className="mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:p-0 lg:h-full">
+              <div className="aspect-w-10 aspect-h-6 rounded-xl shadow-xl overflow-hidden sm:aspect-w-16 sm:aspect-h-7 lg:aspect-none lg:h-full">
+                <img
+                  className="object-cover lg:h-full lg:w-full"
+                  src={Machine}
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div className="mt-12 lg:m-0 lg:col-span-2 lg:px-16 lg:row-start-1 lg:col-start-1">
+            <div className="mx-auto max-w-md px-4 sm:max-w-2xl sm:px-6 lg:px-0 lg:py-20 lg:max-w-none">
+              <blockquote>
+                <div>
+                  <p className="mt-6 text-lg text-white">
+                    Viebeg has already established a commercial presence in Kenya, Burundi and the Democratic Republic of the Congo, serving 500+ customers since the company’s launch. Viebeg is targeting an underserved $4B+ market in East and Central Africa, with the Covid-19 pandemic augmenting the need to strengthen medical supply chains across the region and bolstering demand for essential supplies.
+                  </p>
+                </div>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Layout>
+)
+
+export default IndexPage
