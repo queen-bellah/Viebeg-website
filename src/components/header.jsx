@@ -1,7 +1,8 @@
 /* This example requires Tailwind CSS v2.0+ */
-import React, { Fragment } from 'react'
+import React, { Fragment, useState } from 'react'
 import { Link } from 'gatsby'
 import { Popover, Transition } from '@headlessui/react'
+import { IoSearchSharp } from "react-icons/io5";
 import { ChevronDownIcon } from '@heroicons/react/solid'
 import {
   ChartBarIcon,
@@ -15,6 +16,7 @@ import {
   ViewGridIcon,
 } from '@heroicons/react/outline'
 import Logo from './../images/VIEBEG LOGO.png'
+import "./header.css"
 
 const navigation = {
   philosophy: [
@@ -95,124 +97,150 @@ function classNames(...classes) {
 }
 
 export default function Example() {
+  const [searchQuery, setSearchQuery] = useState('');
   return (
     <header>
-        <Popover className="relative bg-white">
-          {({ open }) => (
-            <>
-              <div className="flex justify-between items-center max-w-7xl mx-auto px-4 py-6 sm:px-6 md:justify-start md:space-x-10 lg:px-8">
-                <div className="flex justify-start lg:w-0 lg:flex-1">
-                  <Link to="/">
-                    <span className="sr-only">Viebeg</span>
-                    <img
-                      className="h-8 w-auto sm:h-10"
-                      src={Logo}
-                      alt=""
-                    />
-                  </Link>
-                </div>
-                <div className="block md:flex items-center justify-end md:flex-1 lg:w-0">
-                  <Popover.Button
-                    className={classNames(
-                      open ? 'text-primary' : 'text-primary',
-                      'group bg-white rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500'
-                    )}
-                  >
-                    <span>{ open ? <XIcon className="block h-7 w-7" aria-hidden="true" /> : <MenuAlt2Icon className="block h-8 w-8" aria-hidden="true" /> }</span>
-                  </Popover.Button>
-                </div>
+      <Popover className="relative bg-red">
+        {({ open }) => (
+          <>
+            <div className="flex justify-between items-center max-w-7xl mx-auto px-4 py-6 sm:px-6 md:justify-start md:space-x-10 lg:px-8">
+              <div className="flex justify-start lg:w-0 lg:flex-1">
+                <Link to="/">
+                  <span className="sr-only">Viebeg</span>
+                  <img
+                    className="h-8 w-auto sm:h-10"
+                    src={Logo}
+                    alt=""
+                  />
+                </Link>
               </div>
 
-              
-              <Transition
-                show={open}
-                as={Fragment}
-                enter="transition ease-out duration-200"
-                enterFrom="opacity-0 -translate-y-1"
-                enterTo="opacity-100 translate-y-0"
-                leave="transition ease-in duration-150"
-                leaveFrom="opacity-100 translate-y-0"
-                leaveTo="opacity-0 -translate-y-1"
-              >
-                <Popover.Panel static className="absolute z-10 inset-x-0 transform shadow-lg">
-                  <div className="bg-white">
-                    <div className="max-w-7xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-2 gap-8 xl:col-span-2">
-                        <div className="md:grid md:grid-cols-2 md:gap-8">
-                          <div>
-                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Philosophy</h3>
-                            <ul className="mt-8 space-y-4">
-                              {navigation.philosophy.map((item) => (
-                                <li key={item.name}>
-                                  <Link to={`/philosophy/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
-                                    {item.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                          <div className="mt-12 md:mt-0">
-                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Services</h3>
-                            <ul className="mt-8 space-y-4">
-                              {navigation.services.map((item) => (
-                                <li key={item.name}>
-                                  <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
-                                    {item.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
+              <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
+                <div className="flex lg:w-0 lg:flex-1">
+                  <button type="button" className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700">Shop now</button>
+                  <div className="flex lg:w-0 lg:flex-1">
+
+                    <div className="navbar__search-container">
+                      {searchQuery ? (
+                        <div className="cancel-search" onClick={() => setSearchQuery('')}>
+                         X
                         </div>
-                        <div className="md:grid md:grid-cols-2 md:gap-8">
-                          <div>
-                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">About</h3>
-                            <ul className="mt-8 space-y-4">
-                              {navigation.about.map((item) => (
-                                <li key={item.name}>
-                                  <Link to={`/about/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
-                                    {item.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                          <div className="mt-12 md:mt-0">
-                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Company</h3>
-                            <ul className="mt-8 space-y-4">
-                              {navigation.company.map((item) => (
-                                <li key={item.name}>
-                                  <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
-                                    {item.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
+                      ) : null}
+                      <IoSearchSharp />
+                      <input
+                        type="text"
+                        placeholder="Search.........."
+                        value={searchQuery}
+                        onChange={(event) => setSearchQuery(event.target.value)}
+                      />
+                    </div>
+
+
+                  </div>
+                  <div className="flex lg:w-0 lg:flex-1">search</div>
+                  <div className="flex lg:w-0 lg:flex-1">search</div>
+                </div>
+                <Popover.Button
+                  className={classNames(
+                    open ? 'text-primary' : 'text-primary',
+                    'group bg-white rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500'
+                  )}
+                >
+                  <span>{open ? <XIcon className="block h-7 w-7" aria-hidden="true" /> : <MenuAlt2Icon className="block h-8 w-8" aria-hidden="true" />}</span>
+                </Popover.Button>
+              </div>
+            </div>
+
+
+            <Transition
+              show={open}
+              as={Fragment}
+              enter="transition ease-out duration-200"
+              enterFrom="opacity-0 -translate-y-1"
+              enterTo="opacity-100 translate-y-0"
+              leave="transition ease-in duration-150"
+              leaveFrom="opacity-100 translate-y-0"
+              leaveTo="opacity-0 -translate-y-1"
+            >
+              <Popover.Panel static className="absolute z-10 inset-x-0 transform shadow-lg">
+                <div className="bg-white">
+                  <div className="max-w-7xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
+                    <div className="grid grid-cols-2 gap-8 xl:col-span-2">
+                      <div className="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Philosophy</h3>
+                          <ul className="mt-8 space-y-4">
+                            {navigation.philosophy.map((item) => (
+                              <li key={item.name}>
+                                <Link to={`/philosophy/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
+                                  {item.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                        <div className="mt-12 md:mt-0">
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Services</h3>
+                          <ul className="mt-8 space-y-4">
+                            {navigation.services.map((item) => (
+                              <li key={item.name}>
+                                <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
+                                  {item.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                      <div className="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">About</h3>
+                          <ul className="mt-8 space-y-4">
+                            {navigation.about.map((item) => (
+                              <li key={item.name}>
+                                <Link to={`/about/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
+                                  {item.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                        <div className="mt-12 md:mt-0">
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Company</h3>
+                          <ul className="mt-8 space-y-4">
+                            {navigation.company.map((item) => (
+                              <li key={item.name}>
+                                <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
+                                  {item.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
                         </div>
                       </div>
                     </div>
                   </div>
-                  <div className="bg-gray-50">
-                    <div className="max-w-7xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
-                      {callsToAction.map((item) => (
-                        <div key={item.name} className="flow-root">
-                          <a
-                            href={item.href}
-                            className="-m-3 p-3 flex items-center rounded-md text-base font-medium text-gray-900 hover:bg-gray-100 transition ease-in-out duration-150"
-                          >
-                            <item.icon className="flex-shrink-0 h-6 w-6 text-gray-400" aria-hidden="true" />
-                            <span className="ml-3">{item.name}</span>
-                          </a>
-                        </div>
-                      ))}
-                    </div>
+                </div>
+                <div className="bg-gray-50">
+                  <div className="max-w-7xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
+                    {callsToAction.map((item) => (
+                      <div key={item.name} className="flow-root">
+                        <a
+                          href={item.href}
+                          className="-m-3 p-3 flex items-center rounded-md text-base font-medium text-gray-900 hover:bg-gray-100 transition ease-in-out duration-150"
+                        >
+                          <item.icon className="flex-shrink-0 h-6 w-6 text-gray-400" aria-hidden="true" />
+                          <span className="ml-3">{item.name}</span>
+                        </a>
+                      </div>
+                    ))}
                   </div>
-                </Popover.Panel>
-              </Transition>
-            </>
-          )}
-        </Popover>
-      </header>
+                </div>
+              </Popover.Panel>
+            </Transition>
+          </>
+        )}
+      </Popover>
+    </header>
   )
 }

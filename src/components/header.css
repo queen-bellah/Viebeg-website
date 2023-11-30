@@ -1,0 +1,68 @@
+/* Search Functionality css styling */
+.navbar__search-container {
+    position: relative;
+  } 
+  
+  .navbar__search-container input {
+    padding-left: 35px;
+    height: 4vh;
+    width: 25rem;
+    border-radius: 200px;
+    border: none;
+  }
+  
+  .navbar__search-container input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #006B5F;
+    }
+  
+  .navbar__search-container svg {
+    font-size: 13px;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+  }
+  
+  
+  .cancel-search {
+    position: absolute;
+    top: 50%;
+    right: 40px;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+  
+  .cancel-search svg {
+    border-radius: 50%;
+    background-color: #4D9F92;
+    font-size: 12px;
+    padding: 4px;
+    color: white;
+  }
+  
+  .navbar__search-container input::placeholder {
+    font-size: 13px;
+    padding-left: 5px;
+  }
+  
+  .cancel-search {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .fatimes {
+    margin-right: 6px;
+    font-size: 12px;
+  }
+  
+  .title1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #006B5F;
+    padding: 1rem 0;
+    margin: 0 2rem;
+  }
