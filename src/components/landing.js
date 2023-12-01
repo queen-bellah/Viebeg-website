@@ -200,7 +200,7 @@ export default function Example() {
                 </div>
             </div>
             </div>
-            <div className="bg-indigo-500">
+          <div className="bg-indigo-500">
             <div className="relative">
                 <div className="relative py-24 px-8 overflow-hidden lg:px-16">
                 <div className="absolute inset-0 opacity-50 filter saturate-0 mix-blend-multiply">

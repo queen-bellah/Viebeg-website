@@ -90,3 +90,37 @@
   .image_side{
 
   }
+
+/* statistics section */
+
+.statistics{
+  padding:4rem 0;
+  margin-bottom:3rem;
+  background-color: #102a74;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  grid-gap: 1rem;
+
+}
+
+.statistics_item{
+  justify-content:center;
+  display:flex;
+}
+
+.statistics_text h2{
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.statistics_text p{
+  font-weight: bold;
+  font-size:1.2rem;
+}
+
+.statistics_icon{
+  color: black;
+  min-height: 5rem;
+  min-width:5rem;
+  overflow: hidden;
+}

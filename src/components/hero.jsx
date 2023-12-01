@@ -12,6 +12,7 @@ import teamImage from "./../images/TEAM5.jpeg"
 import imageHeaderStory from "./../images/OFFICE.jpeg"
 import imgeHeaderCsr from './../images/CSR2.jpeg'
 import Slider from './slider'
+import { BsGlobeEuropeAfrica } from "react-icons/bs";
 
 const collections = [
   {
@@ -99,6 +100,23 @@ export default function Example() {
 </div>
 
   </section>
+
+  <section className="flex  flex-col items-center">
+  <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our Statistics</h2>
+  <div className="statistics w-full">
+  {[1,3,4,5,6,7,8,9].map((item)=>{
+        return <div className="statistics_item mt-8">
+              <div className="statistics_icon flex items-center justify-center"><BsGlobeEuropeAfrica className="text-gray-900" style={{ transform: 'scale(3)' }} /></div>
+              <div className="statistics_text text-gray-200">
+              <h2>03</h2>
+              <p>Countries</p>
+              </div>
+            </div>
+  })}
+    
+  </div>
+
+  </section>
   
   
     
@@ -139,3 +157,4 @@ export default function Example() {
   </div>
   )
 }
+// <BsGlobeEuropeAfrica className="text-gray-100" style={{ transform: 'scale(3)', position: 'absolute' }} />
