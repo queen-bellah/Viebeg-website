@@ -3,6 +3,7 @@ import React, { Fragment } from 'react'
 import { Link } from 'gatsby'
 import { Popover, Transition } from '@headlessui/react'
 import { ChevronDownIcon } from '@heroicons/react/solid'
+import './header.css';
 
 import homeVideo from "./../images/Heart.mp4"
 
@@ -49,8 +50,26 @@ export default function Example() {
     <header>
     <Slider />
     </header>
+    <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16">
+    <div className="test_side flex flex-col justify-center">
+      <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our journey is people</h2>
+      <div className="mt-8 text-lg text-gray-500 leading-8">
+        <p>
+          In developing countries, every minute five people die because of limited
+          capacity of medical care. Medical supply and equipment shortage due to weak
+          infrastructure and poor procurement processes are the main
+        </p>
+        <button type="button" class="text-white bg-blue-800 hover:bg-blue-900 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800 mt-5">Read more</button>
+      </div>
+    </div>
+    <div className="image_side">
+      <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="doc" />
+    </div>
+  </section>
+  
+  
     
-    <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0">
+    <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0 mt-10">
       <h2 id="collection-heading" className="sr-only">
         Collections
       </h2>
