@@ -3,6 +3,7 @@ import React, { Fragment, useState } from 'react'
 import { Link } from 'gatsby'
 import { Popover, Transition } from '@headlessui/react'
 import { IoSearchSharp } from "react-icons/io5";
+import { HiGlobeAlt } from "react-icons/hi";
 import { ChevronDownIcon } from '@heroicons/react/solid'
 import {
   ChartBarIcon,
@@ -116,30 +117,20 @@ export default function Example() {
               </div>
 
               <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
-                <div className="flex lg:w-0 lg:flex-1">
-                  <button type="button" className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700">Shop now</button>
-                  <div className="flex lg:w-0 lg:flex-1">
-
-                    <div className="navbar__search-container">
-                      {searchQuery ? (
-                        <div className="cancel-search" onClick={() => setSearchQuery('')}>
-                         X
-                        </div>
-                      ) : null}
-                      <IoSearchSharp />
-                      <input
-                        type="text"
-                        placeholder="Search.........."
-                        value={searchQuery}
-                        onChange={(event) => setSearchQuery(event.target.value)}
-                      />
-                    </div>
-
-
-                  </div>
-                  <div className="flex lg:w-0 lg:flex-1">search</div>
-                  <div className="flex lg:w-0 lg:flex-1">search</div>
+              <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
+              <div className="flex lg:w-0 lg:flex-1">
+                <button type="button" className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700">Shop now</button>
+                <div className="flex items-center justify-end lg:w-0 lg:flex-1">
+                  <IoSearchSharp style={{ transform: 'scale(1.5)' }} />
                 </div>
+                <div className="flex lg:w-0 lg:flex-1 items-center justify-center">
+                <Link to="#" className="text-base text-gray-500 hover:text-gray-900">Contact Us</Link>
+                
+                </div>
+                <div className="flex lg:w-0 lg:flex-1 items-center justify-left"><HiGlobeAlt className="text-gray-500" style={{ transform: 'scale(1.5)' }} /></div>
+              </div>
+              </div>
+
                 <Popover.Button
                   className={classNames(
                     open ? 'text-primary' : 'text-primary',
