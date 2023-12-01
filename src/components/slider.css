@@ -1,0 +1,171 @@
+.slider {
+    width: 100%;
+    height: 100%;
+    font-size: 2rem;
+  }
+  
+  .slide {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform: translateX(-50%);
+    transition: all 0.5s ease;
+  }
+  
+  .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    width: 60%;
+    padding: 3rem;
+    background: rgba(0, 0, 0, 0.3);
+    animation: slide_up 1s ease 0.5s;
+    animation-fill-mode: forwards;
+    visibility: hidden;
+  }
+  
+  
+  @keyframes slide_up {
+    0% {
+      visibility: visible;
+      top: 25rem;
+    }
+  
+    100% {
+      visibility: visible;
+      top: 18rem;
+    }
+  }
+  
+  .content > * {
+    color: white;
+    margin-bottom: 1.5rem;
+  }
+  
+  .current {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  .current .content {
+    opacity: 1;
+  }
+  
+  .arrow {
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    z-index: 999;
+  }
+  
+  .arrow:hover {
+    background: #fff;
+    color: #777;
+  }
+  
+  .next {
+    top: 20%;
+    right: 1.5rem;
+  }
+  
+  .prev {
+    top: 20%;
+    left: 1.5rem;
+  }
+  
+  hr {
+    height: 2px;
+    background: white;
+  }
+  
+  @media screen and (max-width: 770px) {
+    .landing {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr 1fr;
+      height: 100%;
+    }
+  
+    .slide img {
+      width: 100% !important;
+      height: 90vh !important;
+    }
+  
+    .next {
+      top: 50%;
+      right: 1.5rem;
+    }
+  
+    .content {
+      position: absolute;
+      top: 30rem;
+      left: 50%;
+      right: 50%;
+      transform: translate(-50%, -50%);
+      width: 70%;
+      font-size: 1.5rem;
+      padding: 1rem;
+    }
+  }
+  
+  .serch_part {
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .search_header {
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: #fff;
+  }
+  
+  .p-button-label {
+    font-size: 1.4rem;
+  }
+  
+  .half__section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+  }
+  
+  .toggle {
+    font-size: 2rem;
+    padding: 0 1rem;
+  }
+  
+  .p-inputtext {
+    width: 100%;
+    font-size: 1.5rem !important;
+    margin: 2rem 0 !important;
+    padding: 2rem 1rem !important;
+  }
+  
+  .p-autocomplete {
+    width: 100%;
+    height: 3rem;
+    font-size: 2rem;
+  }
+  
+  .actions {
+    padding: 3rem 0;
+    display: flex;
+    flex-direction: column;
+  }

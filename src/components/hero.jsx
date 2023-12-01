@@ -10,6 +10,7 @@ import headerImageServices from "./../images/arseny-togulev-DE6rYp1nAho-unsplash
 import teamImage from "./../images/TEAM5.jpeg"
 import imageHeaderStory from "./../images/OFFICE.jpeg"
 import imgeHeaderCsr from './../images/CSR2.jpeg'
+import Slider from './slider'
 
 const collections = [
   {
@@ -45,65 +46,10 @@ function classNames(...classes) {
 export default function Example() {
   return (
     <div className="relative">
-    <div aria-hidden="true" className="hidden absolute inset-0 sm:flex sm:flex-col">
-      <div className="flex-1 relative w-full bg-gray-800">
-        <div className="absolute inset-0 overflow-hidden">
-        <video
-                    className="h-full w-full object-cover" 
-                    playsInline="playsinline" 
-                    autoPlay="autoplay" 
-                    muted="muted" 
-                    loop="loop">
-                    <source src={homeVideo} type="video/mp4" />
-                  </video>
-        </div>
-        <div className="absolute inset-0 bg-gray-900 opacity-50" />
-      </div>
-      <div className="w-full bg-white h-32 md:h-40 lg:h-48" />
-    </div>
-    {/* Background image and overlap */}
-    <div aria-hidden="true" className="hidden absolute inset-0 sm:flex sm:flex-col">
-      <div className="flex-1 relative w-full bg-gray-800">
-        <div className="absolute inset-0 overflow-hidden">
-        <video
-                    className="h-full w-full object-cover" 
-                    playsInline="playsinline" 
-                    autoPlay="autoplay" 
-                    muted="muted" 
-                    loop="loop">
-                    <source src={homeVideo} type="video/mp4" />
-                  </video>
-        </div>
-        <div className="absolute inset-0 bg-primary mix-blend-multiply opacity-70" />
-      </div>
-      <div className="w-full bg-white h-32 md:h-40 lg:h-48" />
-    </div>
-
-    <div className="relative max-w-3xl mx-auto pb-64 px-4 text-center sm:pb-0 sm:px-6 lg:px-8">
-      {/* Background image and overlap */}
-      <div aria-hidden="true" className="absolute inset-0 flex flex-col sm:hidden">
-        <div className="flex-1 relative w-full bg-gray-800">
-          <div className="absolute inset-0 overflow-hidden">
-            <img
-              src="https://tailwindui.com/img/ecommerce-images/home-page-04-hero-full-width.jpg"
-              alt=""
-              className="w-full h-full object-center object-cover"
-            />
-          </div>
-          <div className="absolute inset-0 bg-primary mix-blend-multiply opacity-70" />
-        </div>
-        <div className="w-full bg-white h-48" />
-      </div>
-      <div className="relative py-48">
-      <h1 className="text-center text-4xl font-extrabold uppercase tracking-tight sm:text-5xl lg:text-6xl">
-                    <span className="block text-white">Viebeg</span>
-                  </h1>
-                  <p className="mt-6 max-w-lg mx-auto text-center text-xl text-indigo-200 sm:max-w-3xl">
-                    A diversity of products for a diversity of health care needs
-                  </p>
-      </div>
-    </div>
-
+    <header>
+    <Slider />
+    </header>
+    
     <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0">
       <h2 id="collection-heading" className="sr-only">
         Collections
