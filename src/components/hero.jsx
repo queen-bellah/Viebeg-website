@@ -66,6 +66,30 @@ export default function Example() {
       <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="doc" />
     </div>
   </section>
+
+  <section className="flex  flex-col items-center">
+  <h2 className="mt-8 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Testmonials</h2>
+  <div className="grid grid-cols-1 md:grid-cols-3">
+  <div className="grid_item">
+  <div >
+    <img className="image_container" src="https://media.istockphoto.com/id/1073995272/photo/green-cross-and-snake.jpg?s=1024x1024&w=is&k=20&c=lMkEc_YhR9DFVzJtMv3YuO62R2Ar5B1TrXBGTpIWHtg=" alt="description" />
+  </div>
+<p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five</p>
+</div>
+<div className="grid_item">
+
+<img class="h-auto max-w-lg rounded-lg" src="https://media.istockphoto.com/id/1073995272/photo/green-cross-and-snake.jpg?s=1024x1024&w=is&k=20&c=lMkEc_YhR9DFVzJtMv3YuO62R2Ar5B1TrXBGTpIWHtg=" alt="description" />
+<p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five</p>
+
+</div>
+<div className="grid_item">
+
+<img class="h-auto max-w-lg rounded-lg" src="https://media.istockphoto.com/id/1073995272/photo/green-cross-and-snake.jpg?s=1024x1024&w=is&k=20&c=lMkEc_YhR9DFVzJtMv3YuO62R2Ar5B1TrXBGTpIWHtg=" alt="description" />
+<p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five</p>
+
+  </div>
+  </div>
+  </section>
   
   
     
