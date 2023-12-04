@@ -46,6 +46,51 @@ const collections = [
   },
 ]
 
+const solutionData = {
+  order:0,
+        title: "MARKETPLACE",
+        description1: `1. Market access: Our manufacturers and suppliers
+        can directly sell to our huge network of hospitals,
+        clinics, pharmacies, doctors and healthcare providers
+        in Kenya, Rwanda, Burundi and DRC.`,
+
+        description2: `2. Time-saving: One-stop-shop for medical supplies
+        (no need to procure from many different suppliers
+        anymore)`
+
+    }
+
+
+    const solutionData1 = {
+      order:1,
+        title: "Procurement Optimization",
+        description1: `1. Procurement optimization: The right medical
+products and equipment are always available at
+the health facility based on our data-driven
+procurement platform`,
+
+        description2: `2. Product optimization: We Increase quality and
+affordability of medical products (we aggregate
+the demand for our clinics)`
+
+    }
+
+    
+const solutionData2 = {
+  order:0,
+        title: "Asset Lifecycle Management",
+        description1: `1. Oversees the complete healthcare asset
+management lifecycle using an advanced automated
+system. Ensure smooth, cost-effective, and efficient
+operations by monitoring, measuring, and managing
+all capital assets within your facility.
+`,
+
+        description2: `2. Encompassing ad-hoc maintenance, breakdown
+maintenance, preventive maintenance, installation,
+calibration, and operational training.`
+
+    }
 
 const testimonies = [
   {
@@ -131,7 +176,12 @@ export default function Example() {
   </section>
   
   
-  <Solution />
+  <Solution solutionData={solutionData} />
+  <Solution solutionData={solutionData1} />
+  <Solution solutionData={solutionData2} />
+  
+
+  
     <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0 mt-10">
       <h2 id="collection-heading" className="sr-only">
         Collections
@@ -169,4 +219,3 @@ export default function Example() {
   </div>
   )
 }
-// <BsGlobeEuropeAfrica className="text-gray-100" style={{ transform: 'scale(3)', position: 'absolute' }} />
