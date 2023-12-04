@@ -3,6 +3,7 @@ import React, { Fragment } from 'react'
 import { Link } from 'gatsby'
 import { Popover, Transition } from '@headlessui/react'
 import { ChevronDownIcon } from '@heroicons/react/solid'
+import { PrimeReactProvider } from 'primereact/api';
 import './header.css';
 
 import homeVideo from "./../images/Heart.mp4"
@@ -18,6 +19,7 @@ import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
 import Jubilee from "./../images/testimonies/dental.png"
 import Solution from './solution';
+import Feature from './features';
 
 const collections = [
   {
@@ -45,6 +47,10 @@ const collections = [
     imageAlt: 'Person sitting at a wooden desk with paper note organizer, pencil and tablet.',
   },
 ]
+
+const value = {
+        cssTransition: false,
+    };
 
 const solutionData = {
   order:0,
@@ -179,7 +185,7 @@ export default function Example() {
   <Solution solutionData={solutionData} />
   <Solution solutionData={solutionData1} />
   <Solution solutionData={solutionData2} />
-  
+  <Feature />
 
   
     <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0 mt-10">

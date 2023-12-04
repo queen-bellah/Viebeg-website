@@ -75,7 +75,7 @@
 }
 
 .testimonials_item{
-  max-width: 20%;
+  max-width: 28%;
   margin-right: 1.5rem;
 }
 
@@ -123,4 +123,8 @@
   min-height: 5rem;
   min-width:5rem;
   overflow: hidden;
+}
+
+.featue_img{
+
 }
