@@ -2,9 +2,9 @@
 import React, { Component } from "react";
 import Slider from "react-slick";
 
-import KFH from "./../images/testimonies/logoKFH1-0f4b09f99a96d7b9ad9e4f53f30686bd.png"
+import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
-import Jubilee from "./../images/testimonies/jubilee-logo1-69d42da9a4fca48ff56a49437dabba77.png"
+import Jubilee from "./../images/testimonies/dental.png"
 
 const testimonies = [
   {

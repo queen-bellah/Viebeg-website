@@ -14,6 +14,11 @@ import imgeHeaderCsr from './../images/CSR2.jpeg'
 import Slider from './slider'
 import { BsGlobeEuropeAfrica } from "react-icons/bs";
 
+import KFH from "./../images/testimonies/king.png"
+import Legacy from "./../images/testimonies/download.png"
+import Jubilee from "./../images/testimonies/dental.png"
+import Solution from './solution';
+
 const collections = [
   {
     name: "Our Story",
@@ -39,6 +44,26 @@ const collections = [
     imageSrc: teamImage,
     imageAlt: 'Person sitting at a wooden desk with paper note organizer, pencil and tablet.',
   },
+]
+
+
+const testimonies = [
+  {
+    logo: KFH,
+    location: 'King Faisal Hospital, Rwanda',
+    description: 'Viebeg has an outstanding customer service and a wide range of products that are delivered almost instantly at very attractive prices.',
+  },
+  {
+    logo: Legacy,
+    location: 'Legacy Clinics, Rwanda',
+    description: 'We have been working with Viebeg for long time and are amazed by its efficient operations and the flexibility of its team.',
+  },
+  {
+    logo: Jubilee,
+    location: 'Jubilee Dental Clinic, Rwanda',
+    description: 'Viebeg’s online store enables us to order new products whenever we want, from any place at any time and thus enables us to focus more on our customers.',
+  },
+  
 ]
 
 function classNames(...classes) {
@@ -71,32 +96,19 @@ export default function Example() {
   <section className="flex  flex-col items-center">
   <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Testmonials</h2>
   <div className="testimonials">
-  <div className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 testimonials_item">
-    <a href="#">
-      <img className="rounded-t-lg" src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" />
-    </a>
-    <div className="p-5">
-      <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
-    </div>
-  </div>
 
-  <div className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 testimonials_item">
-    <a href="#">
-      <img className="rounded-t-lg" src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" />
+  {testimonies.map(item=>{
+    return <div key={item.location} className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 testimonials_item">
+    <a href="#" className="pb-4">
+      <img className="rounded-t-lg p-4" src={item.logo} alt="item.logo" />
     </a>
-    <div className="p-5">
-      <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+    <div className="p-5 pt-8">
+      <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">{item.description}</p>
     </div>
   </div>
+  })}
+  
 
-  <div className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 testimonials_item">
-    <a href="#">
-      <img className="rounded-t-lg" src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" />
-    </a>
-    <div className="p-5">
-      <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
-    </div>
-  </div>
 </div>
 
   </section>
@@ -119,7 +131,7 @@ export default function Example() {
   </section>
   
   
-    
+  <Solution />
     <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0 mt-10">
       <h2 id="collection-heading" className="sr-only">
         Collections
