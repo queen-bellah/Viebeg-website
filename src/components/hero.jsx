@@ -175,7 +175,7 @@ export default function Example() {
 
   <section className="flex  flex-col items-center">
   <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Testmonials</h2>
-  <div className="testimonials">
+  <div className="testimonials pr-16 pl-16">
 
   {testimonies.map(item=>{
     return <div key={item.location} className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 testimonials_item">
