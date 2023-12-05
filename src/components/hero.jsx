@@ -23,12 +23,16 @@ import { BsBoxSeamFill } from "react-icons/bs";
 import { FaBoxes } from "react-icons/fa";
 import { FaHospital } from "react-icons/fa";
 import { PiWarehouseFill } from "react-icons/pi";
+import { FaClinicMedical } from "react-icons/fa";
+import { LiaCoinsSolid } from "react-icons/lia";
+import { FiCheckSquare } from "react-icons/fi";
 
 import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
 import Jubilee from "./../images/testimonies/dental.png"
 import Solution from './solution';
 import Feature from './features';
+import getIconComponent from './getIconComponent';
 
 const collections = [
   {
@@ -62,72 +66,72 @@ const value = {
     };
 
 const solutionData = {
-  order:0,
-        title: "MARKETPLACE",
-        img: market1,
-        description1: `1. Market access: Our manufacturers and suppliers
-        can directly sell to our huge network of hospitals,
-        clinics, pharmacies, doctors and healthcare providers
-        in Kenya, Rwanda, Burundi and DRC.`,
+            order:0,
+              title: "MARKETPLACE",
+              img: market1,
+              description1: `1. Market access: Our manufacturers and suppliers
+              can directly sell to our huge network of hospitals,
+              clinics, pharmacies, doctors and healthcare providers
+              in Kenya, Rwanda, Burundi and DRC.`,
 
-        description2: `2. Time-saving: One-stop-shop for medical supplies
-        (no need to procure from many different suppliers
-        anymore)`
+              description2: `2. Time-saving: One-stop-shop for medical supplies
+              (no need to procure from many different suppliers
+              anymore)`
 
-    }
+}
 
 
     const solutionData1 = {
       order:1,
       img: market1,
         title: "Procurement Optimization",
-        description1: `1. Procurement optimization: The right medical
-products and equipment are always available at
-the health facility based on our data-driven
-procurement platform`,
+            description1: `1. Procurement optimization: The right medical
+        products and equipment are always available at
+        the health facility based on our data-driven
+        procurement platform`,
 
-        description2: `2. Product optimization: We Increase quality and
-affordability of medical products (we aggregate
-the demand for our clinics)`
+                description2: `2. Product optimization: We Increase quality and
+        affordability of medical products (we aggregate
+        the demand for our clinics)`
 
-    }
+}
 
     
 const solutionData2 = {
-  order:0,
-  img: new1,
-        title: "Asset Lifecycle Management",
-        description1: `1. Oversees the complete healthcare asset
-management lifecycle using an advanced automated
-system. Ensure smooth, cost-effective, and efficient
-operations by monitoring, measuring, and managing
-all capital assets within your facility.
-`,
+        order:0,
+        img: new1,
+              title: "Asset Lifecycle Management",
+              description1: `1. Oversees the complete healthcare asset
+      management lifecycle using an advanced automated
+      system. Ensure smooth, cost-effective, and efficient
+      operations by monitoring, measuring, and managing
+      all capital assets within your facility.
+      `,
 
-        description2: `2. Encompassing ad-hoc maintenance, breakdown
-maintenance, preventive maintenance, installation,
-calibration, and operational training.`
+              description2: `2. Encompassing ad-hoc maintenance, breakdown
+      maintenance, preventive maintenance, installation,
+      calibration, and operational training.`
 
     }
 
-    const solutionData3 = {
-  order:1,
-  img: sol,
-        title: "Financial Solutions",
-        description1: `1. By forecasting the health demand in each region and
-comparing it to the current availability of health services,
-VIEBEG is providing health care facilities with a valuable tool
-that identifies the optimal investments in their healthcare
-infrastructure.
-`,
+  const solutionData3 = {
+        order:1,
+        img: sol,
+              title: "Financial Solutions",
+              description1: `1. By forecasting the health demand in each region and
+      comparing it to the current availability of health services,
+      VIEBEG is providing health care facilities with a valuable tool
+      that identifies the optimal investments in their healthcare
+      infrastructure.
+      `,
 
-        description2: `2. Hospitals and clinics have access to best prices thanks to
-the aggregation of demand from our 850+ healthcare
-providers and to innovative financing options (equipment
-financing and BNPL) from VIEBEG Finance and from our
-financing partners (banks, debt investors, fintechs) through
-our credit scoring algorithm.
-`
+              description2: `2. Hospitals and clinics have access to best prices thanks to
+      the aggregation of demand from our 850+ healthcare
+      providers and to innovative financing options (equipment
+      financing and BNPL) from VIEBEG Finance and from our
+      financing partners (banks, debt investors, fintechs) through
+      our credit scoring algorithm.
+      `
 
     }
 
@@ -154,6 +158,35 @@ const statistics = [{
   title: "Countries",
   icon: "BsGlobeEuropeAfrica",
   metrics: "03"
+},{
+  title: "Products",
+  icon: "BsBoxSeamFill",
+  metrics: "3500+"
+},
+{
+  title: "Products Sold",
+  icon: "FaBoxes",
+  metrics: "400K+"
+},{
+  title: "Healthcare Providers",
+  icon: "PiWarehouseFill",
+  metrics: "1000+"
+},{
+  title: "Suppliers",
+  icon: "FaClinicMedical",
+  metrics: "60+"
+},{
+  title: "Pacient served",
+  icon: "LiaCoinsSolid",
+  metrics: "1M+"
+},{
+  title: "Avelage cost saved",
+  icon: "LiaCoinsSolid",
+  metrics: "40%"
+},{
+  title: "Order fullfilment rate",
+  icon: "FiCheckSquare",
+  metrics: "100%"
 }];
 
 function classNames(...classes) {
@@ -208,10 +241,12 @@ export default function Example() {
   <div className="statistics grid md:grid-cols-3 lg:grid-cols-4 lg:gap-4 md:gap-3 sm:grid-cols-2 sm:gap-2 w-full">
   {statistics.map((item)=>{
         return <div className="statistics_item mt-8">
-              <div className="statistics_icon flex items-center justify-center"><BsGlobeEuropeAfrica className="text-gray-900" style={{ transform: 'scale(3)' }} /></div>
+              <div className="statistics_icon flex items-center justify-center">
+              {getIconComponent(item.icon)}
+              </div>
               <div className="statistics_text text-gray-200">
-              <h2>03</h2>
-              <p>Countries</p>
+              <h2>{item.metrics}</h2>
+              <p>{item.title}</p>
               </div>
             </div>
   })}
