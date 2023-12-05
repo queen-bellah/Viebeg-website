@@ -72,9 +72,11 @@
   width: 100%;
   display: flex;
   justify-content:center;
+  flex-wrap: wrap;
 }
 
 .testimonials_item{
+  min-width: 13rem;
   max-width: 28%;
   margin-right: 1.5rem;
 }
@@ -97,10 +99,6 @@
   padding:4rem 0;
   margin-bottom:3rem;
   background-color: #102a74;
-  display: grid;
-  grid-template-columns: repeat(4,1fr);
-  grid-gap: 1rem;
-
 }
 
 .statistics_item{

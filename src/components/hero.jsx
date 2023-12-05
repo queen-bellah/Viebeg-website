@@ -12,6 +12,11 @@ import headerImageServices from "./../images/arseny-togulev-DE6rYp1nAho-unsplash
 import teamImage from "./../images/TEAM5.jpeg"
 import imageHeaderStory from "./../images/OFFICE.jpeg"
 import imgeHeaderCsr from './../images/CSR2.jpeg'
+import journey from './../images/journey.png';
+import market from './../images/market.png';
+import market1 from './../images/market1.png';
+import sol from './../images/sol.png';
+import new1 from './../images/new.png';
 import Slider from './slider'
 import { BsGlobeEuropeAfrica } from "react-icons/bs";
 
@@ -55,6 +60,7 @@ const value = {
 const solutionData = {
   order:0,
         title: "MARKETPLACE",
+        img: market1,
         description1: `1. Market access: Our manufacturers and suppliers
         can directly sell to our huge network of hospitals,
         clinics, pharmacies, doctors and healthcare providers
@@ -69,6 +75,7 @@ const solutionData = {
 
     const solutionData1 = {
       order:1,
+      img: market1,
         title: "Procurement Optimization",
         description1: `1. Procurement optimization: The right medical
 products and equipment are always available at
@@ -84,6 +91,7 @@ the demand for our clinics)`
     
 const solutionData2 = {
   order:0,
+  img: new1,
         title: "Asset Lifecycle Management",
         description1: `1. Oversees the complete healthcare asset
 management lifecycle using an advanced automated
@@ -95,6 +103,27 @@ all capital assets within your facility.
         description2: `2. Encompassing ad-hoc maintenance, breakdown
 maintenance, preventive maintenance, installation,
 calibration, and operational training.`
+
+    }
+
+    const solutionData3 = {
+  order:1,
+  img: sol,
+        title: "Financial Solutions",
+        description1: `1. By forecasting the health demand in each region and
+comparing it to the current availability of health services,
+VIEBEG is providing health care facilities with a valuable tool
+that identifies the optimal investments in their healthcare
+infrastructure.
+`,
+
+        description2: `2. Hospitals and clinics have access to best prices thanks to
+the aggregation of demand from our 850+ healthcare
+providers and to innovative financing options (equipment
+financing and BNPL) from VIEBEG Finance and from our
+financing partners (banks, debt investors, fintechs) through
+our credit scoring algorithm.
+`
 
     }
 
@@ -127,7 +156,7 @@ export default function Example() {
     <header>
     <Slider />
     </header>
-    <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16">
+    <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16 pl-10 pr-10">
     <div className="test_side flex flex-col justify-center">
       <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our journey is people</h2>
       <div className="mt-8 text-lg text-gray-500 leading-8">
@@ -139,8 +168,8 @@ export default function Example() {
         <button type="button" class="text-white bg-blue-800 hover:bg-blue-900 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800 mt-5">Read more</button>
       </div>
     </div>
-    <div className="image_side">
-      <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="doc" />
+    <div className="image_side p-16">
+      <img src="https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" className="max-w-3/5" alt="doc" />
     </div>
   </section>
 
@@ -166,7 +195,7 @@ export default function Example() {
 
   <section className="flex  flex-col items-center">
   <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our Statistics</h2>
-  <div className="statistics w-full flex flex-wrap">
+  <div className="statistics grid md:grid-cols-3 lg:grid-cols-4 lg:gap-4 md:gap-3 sm:grid-cols-2 sm:gap-2 w-full">
   {[1,3,4,5,6,7,8,9].map((item)=>{
         return <div className="statistics_item mt-8">
               <div className="statistics_icon flex items-center justify-center"><BsGlobeEuropeAfrica className="text-gray-900" style={{ transform: 'scale(3)' }} /></div>
@@ -185,43 +214,8 @@ export default function Example() {
   <Solution solutionData={solutionData} />
   <Solution solutionData={solutionData1} />
   <Solution solutionData={solutionData2} />
+  <Solution solutionData={solutionData3} />
   <Feature />
-
-  
-    <section aria-labelledby="collection-heading" className="-mt-96 relative sm:mt-0 mt-10">
-      <h2 id="collection-heading" className="sr-only">
-        Collections
-      </h2>
-      <div className="max-w-md mx-auto grid grid-cols-4 gap-y-6 px-4 sm:max-w-7xl sm:px-6 sm:grid-cols-4 sm:gap-y-0 sm:gap-x-6 lg:px-8 lg:gap-x-8">
-        {collections.map((collection) => (
-          <Link
-            to={collection.href}
-            key={collection.name}
-            className="group relative h-96 bg-white rounded-lg shadow-xl sm:h-auto sm:aspect-w-5 sm:aspect-h-4"
-          >
-            <div>
-              <div aria-hidden="true" className="absolute inset-0 rounded-lg overflow-hidden">
-                <div className="absolute inset-0 overflow-hidden group-hover:opacity-75">
-                  <img
-                    src={collection.imageSrc}
-                    alt={collection.imageAlt}
-                    className="w-full h-full object-center object-cover"
-                  />
-                </div>
-                <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black opacity-50" />
-              </div>
-              <div className="absolute inset-0 rounded-lg p-6 flex items-end justify-center">
-                <div>
-                  <p aria-hidden="true" className="text-base font-bold text-white">
-                    {collection.name}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </Link>
-        ))}
-      </div>
-    </section>
   </div>
   )
 }

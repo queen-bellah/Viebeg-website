@@ -18,7 +18,7 @@ const Solution = ({solutionData}) => {
       </div>
     </div>
     <div className={`image_side p-16 ${solutionData.order === 1 ? 'sm:order-first' : ''}`}>
-      <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" className="max-w-4/5" alt="doc" />
+      <img src={solutionData.img} className="max-w-4/5" alt="doc" />
     </div>
   </section>
   </div>

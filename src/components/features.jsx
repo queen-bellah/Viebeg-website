@@ -1,12 +1,15 @@
 import React from 'react'
 import KFH from "./../images/feature/feature1.png"
-import Legacy from "./../images/feature/feature2.png"
-import Jubilee from "./../images/feature/feature3.png"
+import Jubilee from "./../images/ftr1.png"
+import Legacy from "./../images/ftr2.png"
+import ftr3 from "./../images/ftr3.png"
 
 const Features = () => {
     const features = [
         {
-          logo: KFH,
+          logo: ftr3,
+          title: 'mproving healthcare in Africa',
+          by: "By Profil Magazine",
           location: 'King Faisal Hospital, Rwanda',
           description: `We are very honoured to be featured in Austria‘s leading news magazine
           Profil. The COVID-19 crisis turned out to be both luck and misfortune for the
@@ -18,6 +21,8 @@ const Features = () => {
         },
         {
           logo: Legacy,
+          title: "Podcast: Founder2CEO",
+          by: "By Todd Uterstaedt",
           location: 'Legacy Clinics, Rwanda',
           description: `Our Co-Founder and CEO Tobias Reiter talking about different corporate cultures around the
           world and how we have chosen to embrace both the Silicon Valley and the East African
@@ -30,6 +35,8 @@ const Features = () => {
         },
         {
           logo: Jubilee,
+          title: "Podcast: The World Marketer",
+          by: "Verbaccino",
           location: 'Jubilee Dental Clinic, Rwanda',
           description: `Tobias Reiter is the Co-Founder and CEO at VIEBEG Technologies, a Silicon-Valley based
           Health Tech company that expands people’s access to affordable health care through the
@@ -54,8 +61,8 @@ const Features = () => {
           <img className="rounded-t-lg object-fill h-50 w-96  featue_img" src={item.logo} alt="item.logo" />
         </a>
         <div className="p-5 pt-8">
-        <p>mproving healthcare in Africa</p>
-        <p className="text-gray-400 pt-2">By Todd Uterstaedt</p>
+        <p>{item.title}</p>
+        <p className="text-gray-400 pt-2">{item.by}</p>
         </div>
         <div className="p-2 pt-4">
           <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">{item.description}</p>
