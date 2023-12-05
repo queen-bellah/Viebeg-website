@@ -77,12 +77,12 @@
   }
   
   .next {
-    top: 20%;
+    top: 4%;
     right: 1.5rem;
   }
   
   .prev {
-    top: 20%;
+    top: 4%;
     left: 1.5rem;
   }
   
@@ -102,11 +102,6 @@
     .slide img {
       width: 100% !important;
       height: 90vh !important;
-    }
-  
-    .next {
-      top: 20%;
-      right: 1.5rem;
     }
   
     .content {

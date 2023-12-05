@@ -166,7 +166,7 @@ export default function Example() {
 
   <section className="flex  flex-col items-center">
   <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our Statistics</h2>
-  <div className="statistics w-full">
+  <div className="statistics w-full flex flex-wrap">
   {[1,3,4,5,6,7,8,9].map((item)=>{
         return <div className="statistics_item mt-8">
               <div className="statistics_icon flex items-center justify-center"><BsGlobeEuropeAfrica className="text-gray-900" style={{ transform: 'scale(3)' }} /></div>
