@@ -19,6 +19,10 @@ import sol from './../images/sol.png';
 import new1 from './../images/new.png';
 import Slider from './slider'
 import { BsGlobeEuropeAfrica } from "react-icons/bs";
+import { BsBoxSeamFill } from "react-icons/bs";
+import { FaBoxes } from "react-icons/fa";
+import { FaHospital } from "react-icons/fa";
+import { PiWarehouseFill } from "react-icons/pi";
 
 import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
@@ -144,7 +148,13 @@ const testimonies = [
     description: 'Viebeg’s online store enables us to order new products whenever we want, from any place at any time and thus enables us to focus more on our customers.',
   },
   
-]
+];
+
+const statistics = [{
+  title: "Countries",
+  icon: "BsGlobeEuropeAfrica",
+  metrics: "03"
+}];
 
 function classNames(...classes) {
   return classes.filter(Boolean).join(' ')
@@ -196,7 +206,7 @@ export default function Example() {
   <section className="flex  flex-col items-center">
   <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">Our Statistics</h2>
   <div className="statistics grid md:grid-cols-3 lg:grid-cols-4 lg:gap-4 md:gap-3 sm:grid-cols-2 sm:gap-2 w-full">
-  {[1,3,4,5,6,7,8,9].map((item)=>{
+  {statistics.map((item)=>{
         return <div className="statistics_item mt-8">
               <div className="statistics_icon flex items-center justify-center"><BsGlobeEuropeAfrica className="text-gray-900" style={{ transform: 'scale(3)' }} /></div>
               <div className="statistics_text text-gray-200">
