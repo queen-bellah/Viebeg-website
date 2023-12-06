@@ -92,14 +92,10 @@ export default function Example() {
   return (
       <div>
                     {/* Contact */}
-                    <div className="bg-gray-100">
+                    <div>
       <div className="relative py-16 px-4 sm:py-24 sm:px-6 lg:px-8">
         <div className="absolute inset-0 filter saturate-0 mix-blend-multiply">
-            <img
-              src={bgImage}
-              alt=""
-              className="w-full h-full object-cover"
-            />
+          
           </div>
         <div className="relative max-w-5xl mx-auto bg-white shadow-xl lg:rounded-xl">
           <h2 className="sr-only">Contact us</h2>
