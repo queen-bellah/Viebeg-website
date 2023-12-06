@@ -67,6 +67,7 @@ const value = {
 
 const solutionData = {
             order:0,
+            hasTitle: true,
               title: "MARKETPLACE",
               img: market1,
               description1: `1. Market access: Our manufacturers and suppliers
@@ -84,6 +85,7 @@ const solutionData = {
     const solutionData1 = {
       order:1,
       img: market1,
+      hasTitle: false,
         title: "Procurement Optimization",
             description1: `1. Procurement optimization: The right medical
         products and equipment are always available at
@@ -99,6 +101,7 @@ const solutionData = {
     
 const solutionData2 = {
         order:0,
+        hasTitle: false,
         img: new1,
               title: "Asset Lifecycle Management",
               description1: `1. Oversees the complete healthcare asset
@@ -116,6 +119,7 @@ const solutionData2 = {
 
   const solutionData3 = {
         order:1,
+        hasTitle: false,
         img: sol,
               title: "Financial Solutions",
               description1: `1. By forecasting the health demand in each region and
