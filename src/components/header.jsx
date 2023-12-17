@@ -1,10 +1,10 @@
 /* This example requires Tailwind CSS v2.0+ */
-import React, { Fragment, useState } from 'react'
-import { Link } from 'gatsby'
-import { Popover, Transition } from '@headlessui/react'
-import { IoSearchSharp } from "react-icons/io5";
-import { HiGlobeAlt } from "react-icons/hi";
-import { ChevronDownIcon } from '@heroicons/react/solid'
+import React, { Fragment, useState } from "react"
+import { Link } from "gatsby"
+import { Popover, Transition } from "@headlessui/react"
+import { IoSearchSharp } from "react-icons/io5"
+import { HiGlobeAlt } from "react-icons/hi"
+import { ChevronDownIcon } from "@heroicons/react/solid"
 import {
   ChartBarIcon,
   CheckCircleIcon,
@@ -15,36 +15,36 @@ import {
   PlayIcon,
   ShieldCheckIcon,
   ViewGridIcon,
-} from '@heroicons/react/outline'
-import Logo from './../images/VIEBEG LOGO.png'
+} from "@heroicons/react/outline"
+import Logo from "./../images/VIEBEG LOGO.png"
 import "./header.css"
 
 const navigation = {
   philosophy: [
-    { name: 'Business model', href: 'business-model' },
-    { name: 'AI', href: 'ai' },
-    { name: 'Purpose', href: 'purpose' },
-    { name: 'CSR', href: 'socially-responsible-company' },
+    { name: "Business model", href: "business-model" },
+    { name: "AI", href: "ai" },
+    { name: "Purpose", href: "purpose" },
+    { name: "CSR", href: "socially-responsible-company" },
   ],
   services: [
-    { name: 'Establish clinics', href: '/services' },
-    { name: 'Maintain clinics', href: 'https://client.vieprocure.com' },
+    { name: "Establish clinics", href: "/services" },
+    { name: "Maintain clinics", href: "https://client.vieprocure.com" },
   ],
   about: [
-    { name: 'Story', href: 'story' },
-    { name: 'Team', href: 'team' },
-    { name: 'Investors', href: 'investors' },
-    { name: 'Media', href: 'media' },
+    { name: "Story", href: "story" },
+    { name: "Team", href: "team" },
+    { name: "Investors", href: "investors" },
+    { name: "Media", href: "media" },
   ],
   company: [
-    { name: 'Store', href: 'https://client.vieprocure.com' },
-    { name: 'Contact', href: '/contact' },
+    { name: "Store", href: "https://client.vieprocure.com" },
+    { name: "Contact", href: "/contact" },
   ],
   social: [
     {
-      name: 'Facebook',
-      href: '#',
-      icon: (props) => (
+      name: "Facebook",
+      href: "#",
+      icon: props => (
         <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
           <path
             fillRule="evenodd"
@@ -55,9 +55,9 @@ const navigation = {
       ),
     },
     {
-      name: 'Instagram',
-      href: '#',
-      icon: (props) => (
+      name: "Instagram",
+      href: "#",
+      icon: props => (
         <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
           <path
             fillRule="evenodd"
@@ -68,18 +68,18 @@ const navigation = {
       ),
     },
     {
-      name: 'Twitter',
-      href: '#',
-      icon: (props) => (
+      name: "Twitter",
+      href: "#",
+      icon: props => (
         <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
           <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
         </svg>
       ),
     },
     {
-      name: 'Twitter',
-      href: '#',
-      icon: (props) => (
+      name: "Twitter",
+      href: "#",
+      icon: props => (
         <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
           <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
         </svg>
@@ -88,17 +88,17 @@ const navigation = {
   ],
 }
 const callsToAction = [
-  { name: 'Watch Demo', href: '#', icon: PlayIcon },
-  { name: 'View All Products', href: '#', icon: CheckCircleIcon },
-  { name: 'Contact Sales', href: '#', icon: PhoneIcon },
+  { name: "Watch Demo", href: "#", icon: PlayIcon },
+  { name: "View All Products", href: "#", icon: CheckCircleIcon },
+  { name: "Contact Sales", href: "#", icon: PhoneIcon },
 ]
 
 function classNames(...classes) {
-  return classes.filter(Boolean).join(' ')
+  return classes.filter(Boolean).join(" ")
 }
 
-export default function Example() {
-  const [searchQuery, setSearchQuery] = useState('');
+export default function Header() {
+  const [searchQuery, setSearchQuery] = useState("")
   return (
     <header>
       <Popover className="relative bg-red">
@@ -108,40 +108,64 @@ export default function Example() {
               <div className="flex justify-start lg:w-0 lg:flex-1">
                 <Link to="/">
                   <span className="sr-only">Viebeg</span>
-                  <img
-                    className="h-8 w-auto sm:h-10"
-                    src={Logo}
-                    alt=""
-                  />
+                  <img className="h-8 w-auto sm:h-10" src={Logo} alt="" />
                 </Link>
               </div>
 
               <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
-              <div className="block md:flex items-center justify-center md:flex-1 lg:w-0">
-              <div className="hidden md:flex lg:w-0 lg:flex-1">
-                <button type="button" className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4">Shop now</button>
-                <div className="flex items-center justify-end lg:w-0 lg:flex-1 mr-4">
-                  <IoSearchSharp style={{ transform: 'scale(1.5)' }} />
+                <div className="block md:flex items-center justify-center md:flex-1 lg:w-0">
+                  <div className="hidden md:flex lg:w-0 lg:flex-1">
+                    <button
+                      type="button"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                    >
+                      Shop now
+                    </button>
+                    <button
+                      type="button"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                    >
+                      Sell now
+                    </button>
+                    <div className="flex items-center justify-end lg:w-0 lg:flex-1 mr-4">
+                      <IoSearchSharp style={{ transform: "scale(1.5)" }} />
+                    </div>
+                    <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-4">
+                      <Link
+                        to="#"
+                        className="text-base text-gray-500 hover:text-gray-900"
+                      >
+                        Contact Us
+                      </Link>
+                    </div>
+                    <div className="flex lg:w-0 lg:flex-1 items-center justify-left">
+                      <HiGlobeAlt
+                        className="text-gray-500"
+                        style={{ transform: "scale(1.5)" }}
+                      />
+                    </div>
+                  </div>
                 </div>
-                <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-4">
-                <Link to="#" className="text-base text-gray-500 hover:text-gray-900">Contact Us</Link>
-                
-                </div>
-                <div className="flex lg:w-0 lg:flex-1 items-center justify-left"><HiGlobeAlt className="text-gray-500" style={{ transform: 'scale(1.5)' }} /></div>
-              </div>
-              </div>
 
                 <Popover.Button
                   className={classNames(
-                    open ? 'text-primary' : 'text-primary',
-                    'group bg-white rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500'
+                    open ? "text-primary" : "text-primary",
+                    "group bg-white rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                   )}
                 >
-                  <span>{open ? <XIcon className="block h-7 w-7" aria-hidden="true" /> : <MenuAlt2Icon className="block h-8 w-8" aria-hidden="true" />}</span>
+                  <span>
+                    {open ? (
+                      <XIcon className="block h-7 w-7" aria-hidden="true" />
+                    ) : (
+                      <MenuAlt2Icon
+                        className="block h-8 w-8"
+                        aria-hidden="true"
+                      />
+                    )}
+                  </span>
                 </Popover.Button>
               </div>
             </div>
-
 
             <Transition
               show={open}
@@ -153,17 +177,25 @@ export default function Example() {
               leaveFrom="opacity-100 translate-y-0"
               leaveTo="opacity-0 -translate-y-1"
             >
-              <Popover.Panel static className="absolute z-10 inset-x-0 transform shadow-lg">
+              <Popover.Panel
+                static
+                className="absolute z-10 inset-x-0 transform shadow-lg"
+              >
                 <div className="bg-white">
                   <div className="max-w-7xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-2 gap-8 xl:col-span-2">
                       <div className="md:grid md:grid-cols-2 md:gap-8">
                         <div>
-                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Philosophy</h3>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
+                            Philosophy
+                          </h3>
                           <ul className="mt-8 space-y-4">
-                            {navigation.philosophy.map((item) => (
+                            {navigation.philosophy.map(item => (
                               <li key={item.name}>
-                                <Link to={`/philosophy/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
+                                <Link
+                                  to={`/philosophy/${item.href}`}
+                                  className="text-base text-gray-500 hover:text-gray-900"
+                                >
                                   {item.name}
                                 </Link>
                               </li>
@@ -171,11 +203,16 @@ export default function Example() {
                           </ul>
                         </div>
                         <div className="mt-12 md:mt-0">
-                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Services</h3>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
+                            Services
+                          </h3>
                           <ul className="mt-8 space-y-4">
-                            {navigation.services.map((item) => (
+                            {navigation.services.map(item => (
                               <li key={item.name}>
-                                <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
+                                <Link
+                                  to={item.href}
+                                  className="text-base text-gray-500 hover:text-gray-900"
+                                >
                                   {item.name}
                                 </Link>
                               </li>
@@ -185,11 +222,16 @@ export default function Example() {
                       </div>
                       <div className="md:grid md:grid-cols-2 md:gap-8">
                         <div>
-                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">About</h3>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
+                            About
+                          </h3>
                           <ul className="mt-8 space-y-4">
-                            {navigation.about.map((item) => (
+                            {navigation.about.map(item => (
                               <li key={item.name}>
-                                <Link to={`/about/${item.href}`} className="text-base text-gray-500 hover:text-gray-900">
+                                <Link
+                                  to={`/about/${item.href}`}
+                                  className="text-base text-gray-500 hover:text-gray-900"
+                                >
                                   {item.name}
                                 </Link>
                               </li>
@@ -197,11 +239,16 @@ export default function Example() {
                           </ul>
                         </div>
                         <div className="mt-12 md:mt-0">
-                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">Company</h3>
+                          <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
+                            Company
+                          </h3>
                           <ul className="mt-8 space-y-4">
-                            {navigation.company.map((item) => (
+                            {navigation.company.map(item => (
                               <li key={item.name}>
-                                <Link to={item.href} className="text-base text-gray-500 hover:text-gray-900">
+                                <Link
+                                  to={item.href}
+                                  className="text-base text-gray-500 hover:text-gray-900"
+                                >
                                   {item.name}
                                 </Link>
                               </li>
@@ -214,13 +261,16 @@ export default function Example() {
                 </div>
                 <div className="bg-gray-50">
                   <div className="max-w-7xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
-                    {callsToAction.map((item) => (
+                    {callsToAction.map(item => (
                       <div key={item.name} className="flow-root">
                         <a
                           href={item.href}
                           className="-m-3 p-3 flex items-center rounded-md text-base font-medium text-gray-900 hover:bg-gray-100 transition ease-in-out duration-150"
                         >
-                          <item.icon className="flex-shrink-0 h-6 w-6 text-gray-400" aria-hidden="true" />
+                          <item.icon
+                            className="flex-shrink-0 h-6 w-6 text-gray-400"
+                            aria-hidden="true"
+                          />
                           <span className="ml-3">{item.name}</span>
                         </a>
                       </div>

@@ -6,12 +6,21 @@ import Layout from "../components/layout"
 import Hero from "../components/hero"
 import SEO from "../components/seo"
 import Landing from "../components/landing"
+import Header from "../components/header"
 const IndexPage = () => (
-  <Layout>
-    <SEO title="Home" />
-    <Hero />
-    <Landing />
-  </Layout>
+  <div>
+    {/* <Layout> */}
+    <div className="fixed z-50 w-full bg-white">
+      <Header />
+    </div>
+    <div className="p-20">
+      <SEO title="Home" />
+      <Hero />
+      <Landing />
+    </div>
+
+    {/* </Layout> */}
+  </div>
 )
 
 export default IndexPage

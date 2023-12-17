@@ -1,4 +1,3 @@
-// tailwind.config.js
 module.exports = {
   future: {},
   purge: [
@@ -8,6 +7,7 @@ module.exports = {
     './src/**/**/**/**/*.{js,jsx}',
   ],
   theme: {
+
     fontSize: {
       'xs': '.75rem',
       'sm': '.875rem',
@@ -27,7 +27,8 @@ module.exports = {
         'sans': ['Inter', 'sans-serif'],
       },
       colors: {
-        'primary': '#031b4e',
+        'primary': '#003470',
+        'secondary': '#1ab3f1',
       },
     },
   },
