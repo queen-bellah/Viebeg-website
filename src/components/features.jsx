@@ -5,6 +5,25 @@ import Legacy from "./../images/ftr2.png"
 import ftr3 from "./../images/ftr3.png"
 import partners from "../images/partners"
 import Slider from "react-slick"
+import {
+  FacebookEmbed,
+  InstagramEmbed,
+  LinkedInEmbed,
+  TwitterEmbed,
+} from "react-social-media-embed"
+import { Timeline, Tweet } from "react-twitter-widgets"
+import {
+  TwitterTimelineEmbed,
+  TwitterShareButton,
+  TwitterFollowButton,
+  TwitterHashtagButton,
+  TwitterMentionButton,
+  TwitterTweetEmbed,
+  TwitterMomentShare,
+  TwitterDMButton,
+  TwitterVideoEmbed,
+  TwitterOnAirButton,
+} from "react-twitter-embed"
 
 const partnerLogos = [partners.partner1, partners.partner2, partners.partner3]
 const Features = () => {
@@ -58,19 +77,47 @@ const Features = () => {
           </h2>
         </div>
 
-        <div className="w-full max-w-sm mx-auto">
+        <div className="w-full max-w-lg mx-auto mt-4">
           <Slider
             dots={true}
             infinite={true}
             autoplay={true}
-            autoplaySpeed={2500}
+            autoplaySpeed={4000}
+            adaptiveHeight={true}
             speed={500}
             slidesToShow={1}
             slidesToScroll={1}
           >
-            {buildFeatureCards(features)}
+            <div>
+              <InstagramEmbed url="https://www.instagram.com/viebegmedical/" />
+            </div>
+            <div style={{ display: "flex", justifyContent: "center" }}>
+              <FacebookEmbed url="https://www.facebook.com/permalink.php?story_fbid=pfbid02wMJ54XNpuT3GxRpn6xvD4tZcauNjFsU5Bwqe4fniKGyYqfw7eFpDs79vUXrVkMgGl&id=100063507904892" />
+            </div>
+            <div>
+              <Timeline
+                dataSource={{
+                  sourceType: "timeline",
+                  screenName: "ViebegM",
+                }}
+                options={{
+                  height: "570",
+                }}
+              />
+            </div>
+            {/* <div style={{ display: "flex", justifyContent: "center" }}>
+              <iframe
+                src="https://www.linkedin.com/embed/feed/update/urn:li:share:6898694772484112384"
+                height="570"
+                frameborder="0"
+                allowfullscreen=""
+                title="Embedded post"
+              ></iframe>
+            </div> */}
+            {/* {buildFeatureCards(features)} */}
           </Slider>
         </div>
+
         {/* <section className="flex  flex-col items-center">
           <div className="testimonials">{buildFeatureCards(features)}</div>
         </section> */}
