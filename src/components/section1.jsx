@@ -3,12 +3,23 @@ import React, { useState, useEffect } from 'react';
 // import { Button } from 'primereact/button';
 import { AiOutlineArrowLeft, AiOutlineArrowRight } from 'react-icons/ai';
 import sliderData from './slider_data';
+import Right from './Right';
 import { TypeAnimation } from 'react-type-animation';
 import './section1.css'
 import video_bg from "../images/image_bg.mp4"
 
 const Section1 = () => {
- 
+    const [currentImage, setCurrentImage] = useState(1);
+
+    useEffect(() => {
+        // Set up a timer to change the current image every 2 seconds
+        const intervalId = setInterval(() => {
+          setCurrentImage((prevImage) => (prevImage % 5) + 1);
+        }, 2000);
+    
+        // Clear the interval when the component is unmounted
+        return () => clearInterval(intervalId);
+      }, []);
   return (
     <section className="section-header">
     <div className="bg-video">
@@ -45,7 +56,9 @@ const Section1 = () => {
                 </div>
             </div>
         </div>
-        <div className="right">Right</div>
+        <div className="right"> 
+        <Right />
+        </div>
     </div>
     
 </section>

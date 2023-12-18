@@ -36,7 +36,7 @@
     
     .upper_section{
       font-size: 2.3rem;
-      color: blue;
+      color: #102A74;
     }
     
     .main_header{
@@ -72,3 +72,39 @@
         opacity: 0;
       }
     }
+
+    .image-stack-container {
+        position: relative;
+        width: 300px; 
+        height: 400px;
+        overflow: hidden;
+      }
+      
+      .image1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+      }
+      
+      .image1.visible {
+        opacity: 1;
+      }
+      
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      
+      .content1 {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 10px;
+        text-align: center;
+      }
+      
