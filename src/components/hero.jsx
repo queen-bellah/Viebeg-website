@@ -37,6 +37,7 @@ import Legacy from "./../images/testimonies/download.png"
 import Jubilee from "./../images/testimonies/dental.png"
 import Solution from "./solution"
 import Feature from "./features"
+import Section1 from "./Section1"
 import getIconComponent from "./getIconComponent"
 import logos from "../images/logos"
 
@@ -238,12 +239,12 @@ function classNames(...classes) {
 
 export default function Hero() {
   return (
+    <div><Section1 />
     <div className="relative">
       <header>
-        <Slider />
       </header>
       <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16 pl-10 pr-10">
-        <div className="test_side flex flex-col justify-center">
+      <div className="test_side flex flex-col justify-center">
           <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
             Our journey is people
           </h2>
@@ -374,6 +375,7 @@ export default function Hero() {
       <Solution solutionData={solutionData2} />
       <Solution solutionData={solutionData3} />
       <Feature />
+    </div>
     </div>
   )
 }
