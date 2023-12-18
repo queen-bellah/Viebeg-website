@@ -43,7 +43,7 @@ const Right = () => {
             {index === currentSlide
                   && (
                   <div className="image_container">
-                    <img src={data.image} alt="Current slide" />
+                    <img src={data.image} alt="Current slide" className="radius" />
                     <div className="content">
                      <p id="pop" className="text-lg md:text-xl">{data.description}</p>
                     </div>
