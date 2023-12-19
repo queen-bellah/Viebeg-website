@@ -4,6 +4,7 @@ import { Link } from "gatsby"
 import { Popover, Transition } from "@headlessui/react"
 import { ChevronDownIcon } from "@heroicons/react/solid"
 import { PrimeReactProvider } from "primereact/api"
+import ScrollToTop from "react-scroll-to-top";
 import "./header.css"
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react"
@@ -377,6 +378,7 @@ export default function Hero() {
       <Solution solutionData={solutionData2} />
       <Solution solutionData={solutionData3} />
       <Feature />
+      <ScrollToTop smooth />
     </div>
     </div>
   )
