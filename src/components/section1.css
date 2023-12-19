@@ -100,4 +100,25 @@
         padding: 10px;
         text-align: center;
       }
+
+      .right{
+        min-height: 25rem;
+      }
+
+      @media screen and (max-width: 770px) {
+        .h__container {
+          display: grid;
+          grid-template-columns: 1fr;
+          padding: 10% 0%;
+        }
+
+        .bg-video{
+          height: 150vh;
+        }
+
+        .main_header{
+          font-size: 2.5rem;
+        }
+      
+      }
       
