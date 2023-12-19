@@ -45,7 +45,7 @@ const Right = () => {
                   <div className="image_container">
                     <img src={data.image} alt="Current slide" className="radius" />
                     <div className="content">
-                     <p id="pop" className="text-lg md:text-xl">{data.description}</p>
+                     <p id="pop" className="text-lg md:text-xl bg-gray-100 p-2 rounded-full">{data.description}</p>
                     </div>
                   </div>
                   )}

@@ -34,26 +34,38 @@ const Section1 = () => {
                 <h1 className="main_header">Transforming the future</h1>
                 <div className="text__container">
                 <div className="typed-out">
-                <TypeAnimation
-                    sequence={[
-                        'of',
-                        500,
-                        'of healthcare',
-                        500,
-                        'of healthcare in Africa',
-                        500,
-                        'of healthcare',
-                        500,
-                        'of',
-                        500,
-                        '',
-                        500,
-                    ]}
-                    style={{ fontSize: '1.5em' }}
-                    repeat={Infinity}
-                    />
+                    <TypeAnimation
+                        sequence={[
+                            'of',
+                            500,
+                            'of healthcare',
+                            500,
+                            'of healthcare in Africa',
+                            500,
+                            'of healthcare',
+                            500,
+                            'of',
+                            500,
+                            '',
+                            500,
+                        ]}
+                        style={{
+                        fontSize: '1.5em',
+                        '@media (max-width: 770px)': {
+                        fontSize: '1em',
+                        },
+                         }}
+                        repeat={Infinity}
+                        />
+                   
                 </div>
                 </div>
+                <button
+                      type="button"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4 mt-4"
+                    >
+                    About
+                    </button>
             </div>
         </div>
         <div className="right"> 

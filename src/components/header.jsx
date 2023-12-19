@@ -5,6 +5,7 @@ import { Popover, Transition } from "@headlessui/react"
 import { IoSearchSharp } from "react-icons/io5"
 import { HiGlobeAlt } from "react-icons/hi"
 import { ChevronDownIcon } from "@heroicons/react/solid"
+import { ImSearch } from "react-icons/im";
 import {
   ChartBarIcon,
   CheckCircleIcon,
@@ -128,7 +129,12 @@ export default function Header() {
                       Sell now
                     </button>
                     <div className="flex items-center justify-end lg:w-0 lg:flex-1 mr-4">
-                      <IoSearchSharp style={{ transform: "scale(1.5)" }} />
+                      <div className="search">
+                      <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
+                      <button className="search__submit" aria-label="submit search">
+                          <ImSearch />
+                      </button>
+                  </div>
                     </div>
                     <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-4">
                       <Link
