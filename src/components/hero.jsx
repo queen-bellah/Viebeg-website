@@ -104,6 +104,8 @@ const solutionData = {
               (no need to procure from many different suppliers
               anymore)`,
   cta: "Explore our solutions",
+  href: "https://client.vieprocure.com/",
+
 }
 
 const solutionData1 = {

@@ -116,8 +116,11 @@ export default function Header() {
               <div className="flex items-center justify-end lg:w-0 lg:flex-1">
                 <div className="search">
                 <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
+                  {/*<div className={'text-center m-auto'}>*/}
+                  {/*  <ImSearch size={16} />*/}
+                  {/*</div>*/}
                 <button className="search__submit" aria-label="submit search">
-                    <ImSearch />
+                    <ImSearch size={16} />
                 </button>
               </div>
             </div>

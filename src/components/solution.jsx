@@ -14,7 +14,9 @@ const Solution = ({solutionData}) => {
       <div className="mt-8 text-lg text-gray-500 leading-8">
         <p>{solutionData.description1}</p>
         <p className="pt-4">{solutionData.description2}</p>
-        <button type="button" class="text-white bg-primary hover:bg-blue-900 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800 mt-5">{solutionData.cta}</button>
+          <a href={solutionData.href}>
+            <button type="button" class="text-white bg-primary hover:bg-blue-900 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800 mt-5">{solutionData.cta}</button>
+          </a>
       </div>
     </div>
     <div className={`image_side p-16 ${solutionData.order === 1 ? 'sm:order-first' : ''}`}>
