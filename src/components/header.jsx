@@ -1,5 +1,5 @@
 /* This example requires Tailwind CSS v2.0+ */
-import React, { Fragment, useState } from "react"
+import React, { Fragment, useState, useEffect } from "react"
 import { Link } from "gatsby"
 import { Popover, Transition } from "@headlessui/react"
 import { IoSearchSharp } from "react-icons/io5"
@@ -100,6 +100,20 @@ function classNames(...classes) {
 
 export default function Header() {
   const [searchQuery, setSearchQuery] = useState("")
+  const [scrollNav, setScrollNav] = useState(false);
+
+  const changeNav =()=>{
+    if(window.scrollY >= 80){
+      setScrollNav(true);
+    }else{
+      setScrollNav(false);
+    }
+  }
+  useEffect(() => {
+    window.addEventListener('scroll', changeNav);
+  }, []);
+
+  console.log("hight from navigation bar", scrollNav);
   return (
     <header>
       <Popover className="relative bg-red">

@@ -1,5 +1,5 @@
 /* This example requires Tailwind CSS v2.0+ */
-import React, { Fragment } from "react"
+import React, { Fragment, useState, useEffect } from "react"
 import { Link } from "gatsby"
 import { Popover, Transition } from "@headlessui/react"
 import { ChevronDownIcon } from "@heroicons/react/solid"
@@ -241,6 +241,23 @@ function classNames(...classes) {
 }
 
 export default function Hero() {
+  const [scrollNav, setScrollNav] = useState(false);
+
+  const changeNav =()=>{
+    if(window.scrollY >= 80){
+      setScrollNav(true);
+    }else{
+      setScrollNav(false);
+    }
+  }
+  useEffect(() => {
+    window.addEventListener('scroll', changeNav);
+    return () => {
+      window.removeEventListener("scroll", changeNav);
+    };
+  }, []);
+  
+  console.log(scrollNav,"Scroll -------- reverse");
   return (
     <div><Section1 />
     <div className="relative">
