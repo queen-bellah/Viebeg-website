@@ -92,7 +92,12 @@ const Features = () => {
               <InstagramEmbed url="https://www.instagram.com/viebegmedical/" />
             </div>
             <div style={{ display: "flex", justifyContent: "center" }}>
-              <FacebookEmbed url="https://www.facebook.com/permalink.php?story_fbid=pfbid02wMJ54XNpuT3GxRpn6xvD4tZcauNjFsU5Bwqe4fniKGyYqfw7eFpDs79vUXrVkMgGl&id=100063507904892" />
+              <FacebookEmbed  url="https://www.facebook.com/permalink.php?story_fbid=pfbid02wMJ54XNpuT3GxRpn6xvD4tZcauNjFsU5Bwqe4fniKGyYqfw7eFpDs79vUXrVkMgGl&id=100063507904892" />
+              {/*<iframe*/}
+              {/*    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063507904892&tabs=timeline&width=340&height=570&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=648767710149458"*/}
+              {/*    height={570}*/}
+              {/*    width="400"*/}
+              {/*    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>*/}
             </div>
             <div>
               <Timeline
@@ -104,6 +109,10 @@ const Features = () => {
                   height: "570",
                 }}
               />
+            </div>
+            <div>
+              <iframe src='https://widgets.sociablekit.com/linkedin-page-posts/iframe/243691' frameBorder='0'
+                      width='100%' height='570'></iframe>
             </div>
             {/* <div style={{ display: "flex", justifyContent: "center" }}>
               <iframe
