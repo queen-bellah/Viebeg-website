@@ -241,23 +241,7 @@ function classNames(...classes) {
 }
 
 export default function Hero() {
-  const [scrollNav, setScrollNav] = useState(false);
 
-  const changeNav =()=>{
-    if(window.scrollY >= 80){
-      setScrollNav(true);
-    }else{
-      setScrollNav(false);
-    }
-  }
-  useEffect(() => {
-    window.addEventListener('scroll', changeNav);
-    return () => {
-      window.removeEventListener("scroll", changeNav);
-    };
-  }, []);
-  
-  console.log(scrollNav,"Scroll -------- reverse");
   return (
     <div><Section1 />
     <div className="relative">

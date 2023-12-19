@@ -29,6 +29,7 @@ module.exports = {
       colors: {
         'primary': '#003470',
         'secondary': '#1ab3f1',
+        'customBlue': '#102A74',
       },
     },
   },

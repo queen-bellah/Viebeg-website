@@ -103,7 +103,7 @@ export default function Header() {
   const [scrollNav, setScrollNav] = useState(false);
 
   const changeNav =()=>{
-    if(window.scrollY >= 80){
+    if(window.scrollY >= 50){
       setScrollNav(true);
     }else{
       setScrollNav(false);
@@ -111,9 +111,10 @@ export default function Header() {
   }
   useEffect(() => {
     window.addEventListener('scroll', changeNav);
+    return () => {
+      window.removeEventListener("scroll", changeNav);
+    };
   }, []);
-
-  console.log("hight from navigation bar", scrollNav);
   return (
     <header>
       <Popover className="relative bg-red">
@@ -146,14 +147,14 @@ export default function Header() {
                     <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-8  whitespace-nowrap">
                       <Link
                         to="#"
-                        className="text-base text-gray-500 hover:text-gray-900"
+                        className={`text-base text-customBlue font-bold hover:text-gray-900`}
                       >
                         Contact Us
                       </Link>
                     </div>
                     <div className="flex lg:w-0 lg:flex-1 items-center justify-left">
                       <HiGlobeAlt
-                        className="text-gray-500"
+                        className="text-customBlue"
                         style={{ transform: "scale(1.5)" }}
                       />
                     </div>

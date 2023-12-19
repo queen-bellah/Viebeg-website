@@ -1,4 +1,4 @@
-import React from "react"
+import React, {useState,  useEffect} from "react"
 import {Link} from "gatsby"
 import {StaticImage} from "gatsby-plugin-image"
 
@@ -9,10 +9,26 @@ import Landing from "../components/landing"
 import Header from "../components/header"
 import Footer from "../components/footer";
 
-const IndexPage = () => (
-    <div>
+const IndexPage = () => {
+    const [scrollNav, setScrollNav] = useState(false);
+
+    const changeNav =()=>{
+      if(window.scrollY >= 50){
+        setScrollNav(true);
+      }else{
+        setScrollNav(false);
+      }
+    }
+    useEffect(() => {
+      window.addEventListener('scroll', changeNav);
+      return () => {
+        window.removeEventListener("scroll", changeNav);
+      };
+    }, []);
+
+   return <div>
         {/* <Layout> */}
-        <div className="fixed z-50 w-full bg-white">
+        <div className={`fixed z-50 w-full ${scrollNav ? "bg-white" : ""}`}>
             <Header/>
         </div>
         <div className="p-20">
@@ -24,6 +40,6 @@ const IndexPage = () => (
 
         {/* </Layout> */}
     </div>
-)
+}
 
 export default IndexPage
