@@ -113,30 +113,20 @@ export default function Header() {
                 </Link>
               </div>
 
+              <div className="flex items-center justify-end lg:w-0 lg:flex-1">
+                <div className="search">
+                <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
+                <button className="search__submit" aria-label="submit search">
+                    <ImSearch />
+                </button>
+              </div>
+            </div>
+
               <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
                 <div className="block md:flex items-center justify-center md:flex-1 lg:w-0">
                   <div className="hidden md:flex lg:w-0 lg:flex-1">
-                    <button
-                      type="button"
-                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
-                    >
-                      Shop now
-                    </button>
-                    <button
-                      type="button"
-                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
-                    >
-                      Sell now
-                    </button>
-                    <div className="flex items-center justify-end lg:w-0 lg:flex-1 mr-4">
-                      <div className="search">
-                      <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
-                      <button className="search__submit" aria-label="submit search">
-                          <ImSearch />
-                      </button>
-                  </div>
-                    </div>
-                    <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-4">
+                    
+                    <div className="flex lg:w-0 lg:flex-1 items-center justify-center mr-8  whitespace-nowrap">
                       <Link
                         to="#"
                         className="text-base text-gray-500 hover:text-gray-900"
@@ -150,6 +140,19 @@ export default function Header() {
                         style={{ transform: "scale(1.5)" }}
                       />
                     </div>
+
+                    <button
+                      type="button"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                    >
+                      Shop now
+                    </button>
+                    <button
+                      type="button"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                    >
+                      Sell now
+                    </button>
                   </div>
                 </div>
 
