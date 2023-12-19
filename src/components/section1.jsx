@@ -23,7 +23,7 @@ const Section1 = () => {
   return (
     <section className="section-header">
     <div className="bg-video">
-        <video className="bg-video__content" autoplay muted loop>
+        <video className="bg-video__content" autoPlay muted loop>
             <source src={video_bg} type="video/mp4" />
             Your browser is not supported!
         </video>
