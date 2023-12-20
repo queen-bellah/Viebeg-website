@@ -16,7 +16,6 @@ import {
 } from '@heroicons/react/outline'
 import ReactPlayer from "react-player"
 
-import homeVideo from "./../images/Heart.mp4"
 import Testimonials from "../components/testimonials"
 import Office from "./../images/jacques-dillies-jcav1COVvOc-unsplash.jpg"
 import Combination from "./../images/marcel-scholte-LPurJnihmQI-unsplash.jpg"

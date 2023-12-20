@@ -12,7 +12,6 @@ import VisibilitySensor from "react-visibility-sensor"
 
 // Import Swiper styles
 import "swiper/css"
-import homeVideo from "./../images/Heart.mp4"
 
 import headerImageServices from "./../images/arseny-togulev-DE6rYp1nAho-unsplash.jpg"
 import teamImage from "./../images/TEAM5.jpeg"
