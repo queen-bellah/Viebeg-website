@@ -131,7 +131,7 @@ export default function Header() {
             
               <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
                 <div className="block md:flex items-center justify-center md:flex-1 lg:w-0">
-                  <div className="hidden md:flex lg:w-0 lg:flex-1">
+                  <div className="hidden md:flex lg:w-0 lg:flex-1 items-center">
                     <button
                       type="button"
                       className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
@@ -145,14 +145,14 @@ export default function Header() {
                       Sell now
                     </button>
                     <div className="flex items-center justify-start lg:w-0 lg:flex-1 mr-5">
-                  <div className="search">
-                    <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
+                      <div className="search">
+                      <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
                       {/*<div className={'text-center m-auto'}>*/}
                       {/*  <ImSearch size={16} />*/}
                       {/*</div>*/}
-                    <button className="search__submit" aria-label="submit search">
-                        <ImSearch size={16} />
-                    </button>
+                      <button className="search__submit" aria-label="submit search">
+                          <ImSearch size={16} />
+                      </button>
                   </div>
                 </div>
                   </div>
