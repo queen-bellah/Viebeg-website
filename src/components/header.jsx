@@ -144,9 +144,7 @@ export default function Header() {
                     >
                       Sell now
                     </button>
-                  </div>
-                </div>
-                <div className="flex items-center justify-center lg:w-0 lg:flex-1 mr-8 ml-8">
+                    <div className="flex items-center justify-start lg:w-0 lg:flex-1 mr-5">
                   <div className="search">
                     <input type="text" className="search__input" aria-label="search" placeholder="enter your search" />
                       {/*<div className={'text-center m-auto'}>*/}
@@ -156,7 +154,11 @@ export default function Header() {
                         <ImSearch size={16} />
                     </button>
                   </div>
-              </div>
+                </div>
+                  </div>
+
+                </div>
+                
                 <Popover.Button
                   className={classNames(
                     open ? "text-primary" : "text-primary",
