@@ -129,18 +129,18 @@ export default function Header() {
               </div>
 
             
-              <div className="block md:flex items-center justify-between md:flex-1 lg:w-0">
+              <div className="block md:flex items-center content-center justify-between md:flex-1 lg:w-0">
                 <div className="block md:flex items-center justify-center md:flex-1 lg:w-0">
                   <div className="hidden md:flex lg:w-0 lg:flex-1 items-center">
                     <button
                       type="button"
-                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                      className="py-2.5 px-5 text-sm font-medium text-white focus:outline-none bg-primary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
                     >
                       Shop now
                     </button>
                     <button
                       type="button"
-                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
+                      className="py-2.5 px-5 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4"
                     >
                       Sell now
                     </button>
