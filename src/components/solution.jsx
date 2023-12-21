@@ -4,7 +4,7 @@ import './header.css';
 const Solution = ({solutionData}) => {
 
   return (
-    <div className="pl-10 pr-10">
+    <div className="sm:pl-2 sm:pr-2 md:pl-10 md:pr-10">
     <div>
     {solutionData.hasTitle && <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">Our Solutions</h2>}
   </div>

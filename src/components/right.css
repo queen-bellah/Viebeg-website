@@ -113,18 +113,13 @@
           grid-template-rows: 1fr 1fr;
           height: 100%;
         }
-        .next {
-          top: 3%;
-          right: 1.5rem;
-        }
-        
-        .prev {
-          top: 3%;
-          left: 1.5rem;
-        }
     
         .image_side{
           padding: 0;
+        }
+
+        .image_container img{
+          min-height: 17rem;
         }
       
       }
@@ -190,13 +185,13 @@
           left: .5rem;
         }
     
-        .slider_container{
+        /* .slider_container{
           padding: 3rem 4rem;
         }
     
         .featue_img {
           height: 16rem;
-        }
+        } */
       }
     
       @media (max-width: 400px) {
@@ -209,9 +204,9 @@
           top: 1%;
           left: .5rem;
         }
-        .slider_container{
+        /* .slider_container{
           padding: 1.5rem 2.5rem;
-        }
+        } */
     
         .arrow {
           width: 1.5rem;

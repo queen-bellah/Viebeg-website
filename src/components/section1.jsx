@@ -29,7 +29,7 @@ const Section1 = () => {
         </video>
     </div>
     <div className="h__container">
-        <div className="left">
+        <div className="left sm:mb-8">
             <div className="upper_section">
                 <h1 className="main_header">Transforming the future</h1>
                 <div className="text__container">
@@ -62,7 +62,7 @@ const Section1 = () => {
                 </div>
                 <button
                       type="button"
-                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4 mt-4"
+                      className="py-2.5 px-5 me-2 mb-2 text-sm font-medium text-white focus:outline-none bg-secondary rounded-full border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:text-white dark:hover:bg-gray-700 mr-4 mt-4 sm:mb-4"
                     >
                     About
                     </button>
