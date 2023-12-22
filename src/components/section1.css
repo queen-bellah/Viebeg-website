@@ -106,6 +106,14 @@
       }
 
 
+      /* @media screen and (max-width: 150px) {
+        .bg-video{
+          height: 80%;
+        }
+      
+      } */
+
+
       @media screen and (max-width: 770px) {
         .h__container {
           display: grid;
@@ -114,7 +122,7 @@
         }
 
         .bg-video{
-          height: 70%;
+          height: 80%;
         }
 
         .main_header{
@@ -134,9 +142,11 @@
         }
 
         .bg-video{
-          height: 70%;
+          height: 90%;
         }
-
+        .right{
+          min-height: auto;
+        }
         .section-header{
           margin-bottom: 0;
         }
