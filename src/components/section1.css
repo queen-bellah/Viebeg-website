@@ -122,12 +122,17 @@
         }
 
         .bg-video{
-          height: 80%;
+          height: 90%;
         }
 
         .main_header{
           font-size: 2.5rem;
         }
+        .h__container{
+          padding: 20% 0%;
+        
+        }
+        
       
       }
       
@@ -142,7 +147,7 @@
         }
 
         .bg-video{
-          height: 90%;
+          height: 100%;
         }
         .right{
           min-height: auto;

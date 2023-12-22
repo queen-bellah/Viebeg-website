@@ -10,7 +10,7 @@ const Solution = ({solutionData}) => {
   </div>
       <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:pt-16 sm:pt-8 col-reverse">
     <div className="test_side flex flex-col justify-center">
-   <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl sm:mt-8 sm:mb-4 sm:mt-4">{solutionData.title}</h2>
+   <h2 className="block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl sm:mb-4 md:mt-2 mt-8">{solutionData.title}</h2>
       <div className="mt-8 text-lg text-gray-500 leading-8">
         <p>{solutionData.description1}</p>
         <p className="pt-4">{solutionData.description2}</p>
