@@ -251,7 +251,7 @@ export default function Hero() {
             <div className="relative">
                 <header>
                 </header>
-                <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16 pl-10 pr-10">
+                <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:pt-8 md:pt-16 sm:pl-2 sm:pr-2 md:pl-10 md:pr-10">
                     <div className="test_side flex flex-col justify-center">
                         <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
                             Our journey is people

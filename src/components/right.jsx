@@ -14,7 +14,7 @@ const Right = () => {
 
   const autoScroll = true;
   let dataInterval;
-  const intervalTime = 5000;
+  const intervalTime = 50000000;
 
   const prevSlide = () => {
     setCurrentSlide(currentSlide === 0 ? slideLength - 1 : currentSlide - 1);

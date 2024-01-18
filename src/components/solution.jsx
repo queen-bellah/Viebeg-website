@@ -4,13 +4,13 @@ import './header.css';
 const Solution = ({solutionData}) => {
 
   return (
-    <div className="pl-10 pr-10">
+    <div className="sm:pl-2 sm:pr-2 md:pl-10 md:pr-10">
     <div>
-    {solutionData.hasTitle && <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">Our Solutions</h2>}
+    {solutionData.hasTitle && <h2 className="sm:mt-8 md:mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">Our Solutions</h2>}
   </div>
-      <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-8 pt-16 col-reverse">
+      <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:pt-16 sm:pt-8 col-reverse">
     <div className="test_side flex flex-col justify-center">
-   <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">{solutionData.title}</h2>
+   <h2 className="block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl sm:mb-4 md:mt-2 mt-8">{solutionData.title}</h2>
       <div className="mt-8 text-lg text-gray-500 leading-8">
         <p>{solutionData.description1}</p>
         <p className="pt-4">{solutionData.description2}</p>

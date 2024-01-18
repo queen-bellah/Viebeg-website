@@ -31,7 +31,7 @@ const IndexPage = () => {
         <div className={`fixed z-50 w-full ${scrollNav ? "bg-white" : ""}`}>
             <Header/>
         </div>
-        <div className="p-20">
+        <div className="p-4 pt-10 md:p-20">
             <SEO title="Home"/>
             <Hero/>
             <Landing/>
