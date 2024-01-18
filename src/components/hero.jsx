@@ -9,8 +9,11 @@ import "./header.css"
 // Import Swiper React components
 import {Swiper, SwiperSlide} from "swiper/react"
 import VisibilitySensor from "react-visibility-sensor"
-
 // Import Swiper styles
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+import {A11y, FreeMode, Navigation, Pagination, Scrollbar} from 'swiper/modules';
 import "swiper/css"
 
 import headerImageServices from "./../images/arseny-togulev-DE6rYp1nAho-unsplash.jpg"
@@ -19,7 +22,9 @@ import imageHeaderStory from "./../images/OFFICE.jpeg"
 import imgeHeaderCsr from "./../images/CSR2.jpeg"
 import journey from "./../images/journey.png"
 import market from "./../images/market.png"
-import market1 from "./../images/market1.png"
+// import market1 from "./../images/market1.png"
+import market1 from "./../images/markerplace.png"
+import market2 from "./../images/market1.png"
 import sol from "./../images/sol.png"
 import new1 from "./../images/new.png"
 import Slider from "react-slick"
@@ -110,7 +115,7 @@ const solutionData = {
 
 const solutionData1 = {
     order: 1,
-    img: market1,
+    img: market2,
     hasTitle: false,
     title: "Procurement Optimization",
     description1: `Procurement optimization: The right medical
@@ -206,7 +211,7 @@ const statistics = [
     {
         title: "Healthcare Providers",
         icon: "PiWarehouseFill",
-        metrics: 1000,
+        metrics: 950,
         postfix: "+",
     },
     {
@@ -218,13 +223,13 @@ const statistics = [
     {
         title: "Pacient served",
         icon: "LiaCoinsSolid",
-        metrics: 10,
+        metrics: 1.1,
         postfix: "M+",
     },
     {
         title: "Avelage cost saved",
         icon: "LiaCoinsSolid",
-        metrics: 40,
+        metrics: 42,
         postfix: "%",
     },
     {
@@ -277,20 +282,21 @@ export default function Hero() {
 
                 <section className="flex  flex-col items-center">
                     <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
-                        Testmonials
+                        Testimonials
                     </h2>
 
-                    <div className="w-full max-w-sm mx-auto">
+                    <div className="w-full max-w-xl mx-auto">
                         <Slider
                             dots={true}
                             infinite={true}
                             autoplay={true}
                             autoplaySpeed={2500}
                             speed={500}
+                            centerPadding={"60px"}
                             slidesToShow={1}
                             slidesToScroll={1}
                         >
-                            {buildTestomonialCards()}
+                            {buildTestimonialCards()}
                         </Slider>
                     </div>
 
@@ -320,32 +326,47 @@ export default function Hero() {
                 </section>
 
                 <section className="flex  flex-col items-center">
-                    <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
-                        Our valued customers
+                    <h2 className="mt-24 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
+                        Join our 600+ customers
                     </h2>
 
-                    <div className="w-full max-w-xl mx-auto">
+                    {/*<div className="w-full max-w-3xl mx-auto">*/}
+                    {/*    <Swiper*/}
+                    {/*        modules={[FreeMode, Pagination, Navigation, Scrollbar, A11y]}*/}
+                    {/*        slidesPerView={1}*/}
+                    {/*        pagination={{clickable: true, enabled: true}}*/}
+                    {/*        autoplay={{delay: 1000, disableOnInteraction: false}}*/}
+                    {/*    >*/}
+                    {/*        {customerLogos.map(item => (*/}
+                    {/*            <SwiperSlide>*/}
+                    {/*                <img src={item} alt="" className="px-1 h-12 my-auto object-contain"/>*/}
+                    {/*            </SwiperSlide>*/}
+                    {/*        ))}*/}
+                    {/*    </Swiper>*/}
+                    {/*</div>*/}
+
+                    <div className="w-full max-w-3xl mx-auto">
                         <Slider
                             dots={false}
                             infinite={true}
                             autoplay={true}
                             rows={1}
-                            autoplaySpeed={1000}
-                            speed={1000}
+                            autoplaySpeed={600}
+                            speed={600}
                             cssEase="linear"
                             slidesToShow={7}
                             slidesToScroll={1}
                             centerPadding="60px"
                         >
                             {customerLogos.map(item => (
-                                <img src={item} alt="" className="m-5 w-12 h-12 object-contain"/>
+                                <img src={item} alt="" className="px-1 h-12 my-auto object-contain"/>
                             ))}
                         </Slider>
                     </div>
                 </section>
 
                 <section className="flex  flex-col items-center">
-                    <h2 className="mt-10 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
+                    <h2 className="mt-16 mb-8 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl">
                         Our Statistics
                     </h2>
 
@@ -386,22 +407,24 @@ export default function Hero() {
     )
 }
 
-function buildTestomonialCards() {
+function buildTestimonialCards() {
     return testimonies.map(item => {
         return (
-            <SwiperSlide
-                className="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-                <div key={item.location} className="">
-                    <a href="#" className="pb-4">
-                        <img className="rounded-t-lg p-4" src={item.logo} alt="item.logo"/>
-                    </a>
-                    <div className="p-5 pt-8">
-                        <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">
-                            {item.description}
-                        </p>
+            <div className={'px-2'}>
+                <div
+                    className="mx-2 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+                    <div key={item.location} className="">
+                        <a href="#" className="pb-4">
+                            <img className="rounded-t-lg h-20 object-contain" src={item.logo} alt="item.logo"/>
+                        </a>
+                        <div className="p-5 pt-8">
+                            <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                                {item.description}
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </SwiperSlide>
+            </div>
         )
     })
 }

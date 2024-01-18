@@ -31,12 +31,12 @@ const sliderData = [
       heading: 'Our',
       description: 'Our financing Solutions',
     },
-    {
-      id: 5,
-      image: lagos,
-      heading: 'Join',
-      description: 'Join our 600+ customers',
-    },
+    // {
+    //   id: 5,
+    //   image: lagos,
+    //   heading: 'Join',
+    //   description: 'Join our 600+ customers',
+    // },
   ];
   
   export default sliderData;
