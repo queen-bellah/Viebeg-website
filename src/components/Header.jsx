@@ -136,8 +136,8 @@ export default function Header() {
                   />
                 </Link>
 
-                <div className="hidden md:gap-x-8 md:items-center md:flex">
-                  <div className="flex gap-4">
+                <div className="hidden md:gap-x-6 md:items-center md:flex">
+                  <div className="flex gap-2">
                     <Button>Shop now</Button>
                     <Button theme="secondary">Sell now</Button>
                   </div>

@@ -15,28 +15,28 @@ const SWIPER_DATA = [
   {
     id: 1,
     image: inpharmacy,
-    description: "Our market Place",
+    description: "Our Marketplace",
   },
   {
     id: 2,
     image: bg,
-    description: "Our procurement optimization",
+    description: "Our Procurement Optimization",
   },
   {
     id: 3,
     image: bg,
-    description: "Our asset Lifecycle management",
+    description: "Our Asset Lifecycle Management",
   },
   {
     id: 4,
     image: bg,
-    description: "Our financing Solutions",
+    description: "Our Financing Solutions",
   },
 ]
 
 const Hero = () => {
   return (
-    <section className="py-20">
+    <section className="py-12">
       <Container>
         <div className="flex justify-between gap-8 items-center">
           <div className="space-y-8 basis-1/2 flex-shrink-0">
@@ -77,8 +77,7 @@ const Hero = () => {
             spaceBetween={50}
             autoplay={false}
             slidesPerView={1}
-            className="basis-1/2"
-            style={{ height: "530px" }}
+            className="basis-1/2 h-[450px]"
           >
             {SWIPER_DATA.map(({ id, image, description }) => (
               <SwiperSlide
@@ -91,7 +90,9 @@ const Hero = () => {
                   height={530}
                   className="absolute left-0 top-0 w-full h-full z-0"
                 />
-                <p className="text-white font-bold">{description}</p>
+                <p className="text-2xl text-white font-bold absolute bottom-10 left-10 z-10">
+                  {description}
+                </p>
               </SwiperSlide>
             ))}
           </Swiper>

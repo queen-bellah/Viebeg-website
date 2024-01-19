@@ -1,9 +1,6 @@
 import React from "react"
-import { Link } from "gatsby"
-import { StaticImage } from "gatsby-plugin-image"
 
 import Layout from "./../../components/layout"
-import Testimonials from "./../../components/testimonials"
 import Header from "./../../components/headers/with-image"
 import imageHeader from "./../../images/cytonn-photography-vWchRczcQwM-unsplash.jpg"
 import SEO from "./../../components/seo"

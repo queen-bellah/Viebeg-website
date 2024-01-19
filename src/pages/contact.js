@@ -1,9 +1,6 @@
 import React from "react"
-import { Link } from "gatsby"
-import { StaticImage } from "gatsby-plugin-image"
 
 import Layout from "../components/layout"
-import Testimonials from "../components/testimonials"
 import SEO from "../components/seo"
 import { MailIcon, PhoneIcon } from '@heroicons/react/outline'
 import Logo from './../images/logo-white.png'

@@ -2,18 +2,18 @@ import React, { useState, useEffect } from "react"
 
 import IndexContent from "../components/IndexContent"
 import SEO from "../components/seo"
-import Landing from "../components/landing"
+import ContactForm from "../components/ContactForm"
 import Header from "../components/Header"
 import Footer from "../components/footer"
 
 const IndexPage = () => {
   return (
     <div>
-        <Header />
+      <Header />
       <div className="pt-28">
         <SEO title="Home" />
         <IndexContent />
-        <Landing />
+        <ContactForm />
         <Footer />
       </div>
     </div>

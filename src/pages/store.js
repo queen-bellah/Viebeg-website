@@ -3,7 +3,7 @@ import { Link } from "gatsby"
 import { StaticImage } from "gatsby-plugin-image"
 
 import Layout from "../components/layout"
-import Testimonials from "../components/testimonials"
+import TestimonialsSection from "../components/TestimonialsSection"
 import SEO from "../components/seo"
 
 const IndexPage = () => (
@@ -12,7 +12,7 @@ const IndexPage = () => (
     <h1>Hi people</h1>
     <p>Welcome to your new Gatsby site.</p>
     <p>Now go build something great.</p>
-    <Testimonials />
+    <TestimonialsSection />
     <div style={{ maxWidth: `300px`, marginBottom: `1.45rem` }}>
       <StaticImage
         src="../images/gatsby-astronaut.png"
