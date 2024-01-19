@@ -1,8 +1,7 @@
 /* This example requires Tailwind CSS v2.0+ */
 import React from "react"
-import Slider from "react-slick"
 
-import { Navigation, Pagination, Scrollbar, A11y } from "swiper/modules"
+import { Pagination, Scrollbar, A11y } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"

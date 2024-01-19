@@ -7,7 +7,9 @@ import Container from "./Container"
 import { PlayIcon } from "@heroicons/react/solid"
 
 import { Swiper, SwiperSlide } from "swiper/react"
+import { Autoplay, EffectFade } from "swiper/modules"
 import "swiper/css"
+import "swiper/css/effect-fade"
 
 import { TypeAnimation } from "react-type-animation"
 
@@ -84,11 +86,17 @@ const Hero = () => {
           </div>
 
           <Swiper
-            delay={1000}
+            autoplay={{
+              delay: 2500,
+              disableOnInteraction: false,
+            }}
+            speed={2000}
+            loop={true}
             spaceBetween={50}
             slidesPerView={1}
-            effect="creative"
+            effect="fade"
             className="basis-1/2 h-[450px]"
+            modules={[Autoplay, EffectFade]}
           >
             {SWIPER_DATA.map(({ id, image, description }) => (
               <SwiperSlide

@@ -81,7 +81,9 @@ const StatisticsSection = () => (
                   end={metrics}
                   suffix={postfix}
                 />
-                <p className="font-medium text-white/70 mt-1 text-sm">{title}</p>
+                <p className="font-medium text-white/70 mt-1 text-sm">
+                  {title}
+                </p>
               </div>
             </div>
           )

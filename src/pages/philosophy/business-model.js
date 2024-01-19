@@ -110,7 +110,7 @@ const IndexPage = () => (
               className="laptop-container"
               style={{background: "url(https://www.tempus.com/wp-content/themes/tempus-theme/dist/images/MacBook-Template-sm.png) 50% no-repeat"}}
             >
-              <div class="screenshot center-screen visible-img">
+              <div className="screenshot center-screen visible-img">
                 <img src={computerImage} />
                </div>
             </div>

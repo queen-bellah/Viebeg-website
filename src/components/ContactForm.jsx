@@ -1,5 +1,9 @@
 import React from "react"
-import { PhoneIcon, MailIcon } from "@heroicons/react/outline"
+import {
+  PhoneIcon,
+  MailIcon,
+  LocationMarkerIcon,
+} from "@heroicons/react/outline"
 
 import Button from "./Button"
 import Container from "./Container"
@@ -7,6 +11,8 @@ import Container from "./Container"
 import { SOCIALS } from "./Footer"
 
 import Logo from "./../images/logo-white.png"
+
+import siteConfig from "../../siteConfig"
 
 export default function ContactForm() {
   return (
@@ -16,8 +22,8 @@ export default function ContactForm() {
         <div className="relative max-w-5xl mx-auto bg-white shadow-xl lg:rounded-xl">
           <h2 className="sr-only">Contact us</h2>
 
-          <div className="grid grid-cols-1 lg:grid-cols-5">
-            <div className="relative overflow-hidden py-10 px-6 col-span-2 bg-primary lg:rounded-l-xl sm:px-10 xl:p-12">
+          <div className="grid grid-cols-1 lg:grid-cols-6">
+            <div className="relative overflow-hidden py-10 px-6 col-span-3 lg:col-span-3 bg-primary text-white lg:rounded-l-xl sm:px-10 xl:p-12">
               <div
                 className="absolute inset-0 pointer-events-none sm:hidden"
                 aria-hidden="true"
@@ -123,28 +129,58 @@ export default function ContactForm() {
                 Contact us to learn more about how we make medical supplies
                 affordable and accessible.
               </p>
-              <dl className="mt-8 space-y-6">
-                <dt>
-                  <span className="sr-only">Phone number</span>
-                </dt>
-                <dd className="flex text-base text-indigo-50">
-                  <PhoneIcon
-                    className="flex-shrink-0 w-6 h-6 text-indigo-200"
-                    aria-hidden="true"
-                  />
-                  <span className="ml-3">+250 782 205 366</span>
-                </dd>
-                <dt>
-                  <span className="sr-only">Email</span>
-                </dt>
-                <dd className="flex text-base text-indigo-50">
-                  <MailIcon
-                    className="flex-shrink-0 w-6 h-6 text-indigo-200"
-                    aria-hidden="true"
-                  />
-                  <span className="ml-3">office@viebeg.com</span>
-                </dd>
-              </dl>
+
+              <div className="space-y-12 mt-8">
+                {siteConfig.locations.map(
+                  ({ location, telephone, email, address }) => {
+                    return (
+                      <div>
+                        <p className="uppercase font-semibold">{location}</p>
+                        <dl className="space-y-4">
+                          <dt>
+                            <span className="sr-only">Phone number</span>
+                          </dt>
+                          <dd className="flex text-base text-indigo-50">
+                            <PhoneIcon
+                              className="flex-shrink-0 w-6 h-6 text-indigo-200"
+                              aria-hidden="true"
+                            />
+                            <a className="ml-3" href={`tel:${telephone}`}>
+                              {telephone}
+                            </a>
+                          </dd>
+                        </dl>
+                        <dl className="space-y-4">
+                          <dt>
+                            <span className="sr-only">Email</span>
+                          </dt>
+                          <dd className="flex text-base text-indigo-50">
+                            <MailIcon
+                              className="flex-shrink-0 w-6 h-6 text-indigo-200"
+                              aria-hidden="true"
+                            />
+                            <a className="ml-3" href={`mailto:${email}`}>
+                              {email}
+                            </a>
+                          </dd>
+                        </dl>
+                        <dl className="space-y-4">
+                          <dt>
+                            <span className="sr-only">Email</span>
+                          </dt>
+                          <dd className="flex text-base text-indigo-50">
+                            <LocationMarkerIcon
+                              className="flex-shrink-0 w-6 h-6 text-indigo-200"
+                              aria-hidden="true"
+                            />
+                            <span className="ml-3">{address.join(", ")}</span>
+                          </dd>
+                        </dl>
+                      </div>
+                    )
+                  }
+                )}
+              </div>
               <ul className="mt-8 flex space-x-4" role="list">
                 {SOCIALS.map(item => (
                   <li>

@@ -25,7 +25,7 @@ const solutionData = {
   ),
   link: {
     href: "https://client.vieprocure.com/",
-    children: "Explore Our Solutions",
+    children: "Explore Our Solution",
   },
 }
 

@@ -1,0 +1,23 @@
+const siteConfig = {
+  locations: [
+    {
+      location: "Kigali Headquarters",
+      telephone: "+250 782 205 366",
+      email: "sales@viebeg.com",
+      address: ["K&M Building", "1st Floor Sonatube", "KK 15 St"],
+    },
+    {
+      location: "Kenya Branch",
+      telephone: "+254 792 851 399",
+      email: "office.kenya@viebeg.com",
+      address: [
+        "Babadogo Road",
+        "Off Outer Ring Road Ruaraka",
+        "Po Box 4422-00100 Nairobi",
+        "Kenya",
+      ],
+    },
+  ],
+}
+
+export default siteConfig
