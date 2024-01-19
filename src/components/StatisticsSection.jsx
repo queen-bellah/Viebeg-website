@@ -66,7 +66,7 @@ const StatisticsSection = () => (
       <h2 className="text-white font-bold text-3xl tracking-tight text-center mb-12">
         Our Statistics
       </h2>
-      <div className="grid gap-14 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="grid gap-14 justify-center md:justify-start md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {STATS.map(({ icon, metrics, postfix, title }) => {
           return (
             <div className="flex gap-4 items-center">

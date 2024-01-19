@@ -1,15 +1,15 @@
-/* This example requires Tailwind CSS v2.0+ */
 import React from "react"
 import { PhoneIcon, MailIcon } from "@heroicons/react/outline"
 
 import Button from "./Button"
+import Container from "./Container"
 
 import Logo from "./../images/logo-white.png"
 
 export default function ContactForm() {
   return (
     <div>
-      <div className="relative">
+      <Container className="relative">
         <div className="absolute inset-0 filter saturate-0 mix-blend-multiply"></div>
         <div className="relative max-w-5xl mx-auto bg-white shadow-xl lg:rounded-xl">
           <h2 className="sr-only">Contact us</h2>
@@ -258,7 +258,7 @@ export default function ContactForm() {
             </div>
           </div>
         </div>
-      </div>
+      </Container>
     </div>
   )
 }

@@ -2,7 +2,7 @@ import React from "react"
 
 import Slider from "react-slick"
 
-const LogoSection = ({ title, images }) => (
+const LogoSection = ({ title, images, ...otherProps }) => (
   <section className="space-y-12">
     <h2 className="text-black font-bold text-2xl tracking-tight text-center">
       {title}

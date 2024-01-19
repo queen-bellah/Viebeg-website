@@ -13,7 +13,6 @@ import {
   PlayIcon,
 } from "@heroicons/react/outline"
 import Logo from "./../images/VIEBEG LOGO.png"
-import "./header.css"
 
 import Button from "./Button"
 import Container from "./Container"

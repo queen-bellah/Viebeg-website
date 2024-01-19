@@ -1,5 +1,7 @@
 import React from "react"
 
+import { withPrefix } from "gatsby"
+
 import Button from "./Button"
 import Container from "./Container"
 
@@ -36,10 +38,15 @@ const SWIPER_DATA = [
 
 const Hero = () => {
   return (
-    <section className="py-12">
+    <section
+      style={{
+        background: `url(${withPrefix("/endless-constellation.svg")})`,
+      }}
+      className="relative pt-40 pb-12 lg:pb-20 after:absolute after:top-0 after:left-0 after:h-full after:w-full after:bg-[linear-gradient(106deg,_#FFF_15.47%,_rgba(235,_244,_255,_0.75)_85.11%)]"
+    >
       <Container>
         <div className="flex justify-between gap-8 items-center">
-          <div className="space-y-8 basis-1/2 flex-shrink-0">
+          <div className="space-y-8 basis-1/2 flex-shrink-0 relative z-10">
             <div className="max-w-lg">
               <h1 className="font-bold mb-2 text-primary text-6xl leading-none tracking-tight">
                 Transforming the future
@@ -74,9 +81,10 @@ const Hero = () => {
           </div>
 
           <Swiper
+            delay={1000}
             spaceBetween={50}
-            autoplay={false}
             slidesPerView={1}
+            effect="creative"
             className="basis-1/2 h-[450px]"
           >
             {SWIPER_DATA.map(({ id, image, description }) => (

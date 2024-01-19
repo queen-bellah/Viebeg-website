@@ -1,5 +1,5 @@
 import React from "react"
-import "./features.css"
+
 import { Navigation, Pagination, Scrollbar, A11y } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
@@ -9,15 +9,17 @@ import "swiper/css/pagination"
 import { InstagramEmbed } from "react-social-media-embed"
 import { Timeline } from "react-twitter-widgets"
 
-const Features = () => {
-  return (
-    <div className="cards">
-      <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">
-        Features Story
-      </h2>
+import Container from "./Container"
 
-      <div className="w-full max-w-3xl mx-auto mt-4">
-        <div className={"flex flex-row swiper-container"}>
+const Featured = () => {
+  return (
+    <div>
+      <Container className="space-y-12">
+        <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">
+          Features Story
+        </h2>
+
+        <div className="max-w-3xl mx-auto mt-4">
           <div className="swiper-button-prev"></div>
           <Swiper
             modules={[Navigation, Pagination, Scrollbar, A11y]}
@@ -43,14 +45,7 @@ const Features = () => {
               </div>
             </SwiperSlide>
             <SwiperSlide>
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "center",
-                  alignContent: "center",
-                }}
-                className={"text-center mx-auto"}
-              >
+              <div className="text-center mx-auto">
                 <iframe
                   src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063507904892&tabs=timeline&width=800&height=570&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=648767710149458"
                   width="500"
@@ -61,7 +56,7 @@ const Features = () => {
               </div>
             </SwiperSlide>
             <SwiperSlide>
-              <div className={"h-[570]"}>
+              <div>
                 <Timeline
                   dataSource={{
                     sourceType: "timeline",
@@ -84,11 +79,11 @@ const Features = () => {
             </SwiperSlide>
           </Swiper>
           <div className="swiper-button-next"></div>
+          <div className="mt-4 swiper-custom-pagination text-center" />
         </div>
-        <div className="mt-4 swiper-custom-pagination text-center" />
-      </div>
+      </Container>
     </div>
   )
 }
 
-export default Features
+export default Featured
