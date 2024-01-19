@@ -4,6 +4,7 @@ import { withPrefix } from "gatsby"
 
 import Button from "./Button"
 import Container from "./Container"
+import { PlayIcon } from "@heroicons/react/solid"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
@@ -77,7 +78,9 @@ const Hero = () => {
                 />
               </div>
             </div>
-            <Button>View demo</Button>
+            <Button>
+              View demo <PlayIcon height={20} className="opacity-80" />
+            </Button>
           </div>
 
           <Swiper

@@ -25,7 +25,7 @@ const solutionData = {
   ),
   link: {
     href: "https://client.vieprocure.com/",
-    children: "Explore our solutions",
+    children: "Explore Our Solutions",
   },
 }
 
@@ -45,7 +45,7 @@ const solutionData1 = {
       </p>
     </>
   ),
-  link: { children: "Read more" },
+  link: { children: "Learn More" },
 }
 
 const solutionData2 = {
@@ -65,7 +65,7 @@ const solutionData2 = {
       </p>
     </>
   ),
-  link: { children: "Read more" },
+  link: { children: "Read More" },
 }
 
 const solutionData3 = {

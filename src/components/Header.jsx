@@ -92,7 +92,6 @@ const callsToAction = [
 ]
 
 export default function Header() {
-  const [searchQuery, setSearchQuery] = useState("")
   const [scrollNav, setScrollNav] = useState(false)
 
   const changeNav = () => {
@@ -135,34 +134,17 @@ export default function Header() {
                   />
                 </Link>
 
-                <div className="hidden md:gap-x-6 md:items-center md:flex">
+                <div className="hidden md:gap-x-8 md:items-center md:flex">
                   <div className="flex gap-2">
                     <Button>Shop now</Button>
                     <Button theme="secondary">Sell now</Button>
                   </div>
-                  <div className="flex items-center justify-start" id="srch">
-                    <div className="search">
-                      <input
-                        type="text"
-                        className="search__input"
-                        aria-label="search"
-                        placeholder="enter your search"
-                      />
-                      <button
-                        className="search__submit"
-                        aria-label="submit search"
-                      >
-                        <ImSearch size={16} />
-                      </button>
-                    </div>
-                  </div>
 
-                  <Popover.Button
-                    className={clsx(
-                      open ? "text-primary" : "text-primary",
-                      "group bg-white rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
-                    )}
-                  >
+                  <button aria-label="submit search">
+                    <ImSearch size={16} className="text-[#002652]" />
+                  </button>
+
+                  <Popover.Button className="text-[#002652] group rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2">
                     <span>
                       {open ? (
                         <XIcon className="block h-7 w-7" aria-hidden="true" />

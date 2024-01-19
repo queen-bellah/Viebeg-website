@@ -2,6 +2,12 @@
 import React from "react"
 import Slider from "react-slick"
 
+import { Navigation, Pagination, Scrollbar, A11y } from "swiper/modules"
+import { Swiper, SwiperSlide } from "swiper/react"
+import "swiper/css"
+import "swiper/css/navigation"
+import "swiper/css/pagination"
+
 import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
 import Jubilee from "./../images/testimonies/dental.png"
@@ -31,34 +37,40 @@ const TESTIMONIES = [
 
 const TestimonialsSection = () => {
   {
-    const settings = {
-      dots: true,
-      infinite: true,
-      speed: 500,
-      slidesToShow: 1,
-      slidesToScroll: 1,
-    }
     return (
       <section>
         <Container>
           <h2 className="text-black font-bold text-3xl tracking-tight text-center mb-12">
             Testimonials
           </h2>
-          <Slider {...settings} className="text-center">
+
+          <Swiper
+            modules={[Pagination, Scrollbar, A11y]}
+            spaceBetween={50}
+            slidesPerView={1}
+            autoHeight={true}
+            pagination={{
+              clickable: true,
+              enabled: true,
+              el: ".testimonials-pagination",
+            }}
+            className="max-w-4xl mx-auto text-center border border-gray-200 rounded-xl"
+          >
             {TESTIMONIES.map(({ description, location, logo }) => (
-              <div className="max-w-4xl py-12 px-16 border border-gray-200 rounded-xl">
+              <SwiperSlide className="py-12 px-16" style={{ lineHeight: 0 }}>
                 <img className="h-12 w-auto mx-auto" src={logo} alt="" />
                 <blockquote className="mt-6">
-                  <p className="text-xl font-medium leading-tight max-w-2xl mx-auto">
+                  <p className="text-xl font-medium leading-tight mx-auto">
                     {description}
                   </p>
                   <footer className="my-6">
                     <p className="font-medium text-gray-500">{location}</p>
                   </footer>
                 </blockquote>
-              </div>
+              </SwiperSlide>
             ))}
-          </Slider>
+          </Swiper>
+          <div className="mt-4 testimonials-pagination text-center" />
         </Container>
       </section>
     )

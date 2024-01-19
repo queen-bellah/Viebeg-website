@@ -19,13 +19,13 @@ const Featured = () => {
           Features Story
         </h2>
 
-        <div className="max-w-3xl mx-auto mt-4">
-          <div className="swiper-button-prev"></div>
+        <div className="max-w-3xl mx-auto mt-4 px-20 relative">
+          <div className="swiper-button-prev after:text-secondary md:!left-0"></div>
           <Swiper
             modules={[Navigation, Pagination, Scrollbar, A11y]}
             spaceBetween={50}
             slidesPerView={1}
-            autoHeight={true}
+            autoHeight={false}
             navigation={{
               enabled: true,
               nextEl: ".swiper-button-next",
@@ -38,35 +38,31 @@ const Featured = () => {
             }}
             autoplay={{ delay: 1000, disableOnInteraction: false }}
             scrollbar={{ draggable: true }}
+            className="relative"
           >
             <SwiperSlide>
-              <div>
-                <InstagramEmbed url="https://www.instagram.com/viebegmedical/" />
-              </div>
+              <InstagramEmbed url="https://www.instagram.com/viebegmedical/" />
             </SwiperSlide>
             <SwiperSlide>
-              <div className="text-center mx-auto">
-                <iframe
-                  src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063507904892&tabs=timeline&width=800&height=570&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=648767710149458"
-                  width="500"
-                  height="570"
-                  allowFullScreen="true"
-                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                ></iframe>
-              </div>
+              <iframe
+                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D100063507904892&tabs=timeline&width=800&height=570&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=648767710149458"
+                width="500"
+                height="570"
+                allowFullScreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                className="mx-auto"
+              ></iframe>
             </SwiperSlide>
             <SwiperSlide>
-              <div>
-                <Timeline
-                  dataSource={{
-                    sourceType: "timeline",
-                    screenName: "ViebegM",
-                  }}
-                  options={{
-                    height: "570",
-                  }}
-                />
-              </div>
+              <Timeline
+                dataSource={{
+                  sourceType: "timeline",
+                  screenName: "ViebegM",
+                }}
+                options={{
+                  height: "570",
+                }}
+              />
             </SwiperSlide>
             <SwiperSlide>
               <div>
@@ -78,7 +74,7 @@ const Featured = () => {
               </div>
             </SwiperSlide>
           </Swiper>
-          <div className="swiper-button-next"></div>
+          <div className="swiper-button-next after:text-secondary !right-0"></div>
           <div className="mt-4 swiper-custom-pagination text-center" />
         </div>
       </Container>
