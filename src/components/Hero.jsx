@@ -1,0 +1,103 @@
+import React from "react"
+
+import Button from "./Button"
+import Container from "./Container"
+
+import { Swiper, SwiperSlide } from "swiper/react"
+import "swiper/css"
+
+import { TypeAnimation } from "react-type-animation"
+
+import inpharmacy from "./../images/slimg1.png"
+import bg from "./../images/bigbg.png"
+
+const SWIPER_DATA = [
+  {
+    id: 1,
+    image: inpharmacy,
+    description: "Our market Place",
+  },
+  {
+    id: 2,
+    image: bg,
+    description: "Our procurement optimization",
+  },
+  {
+    id: 3,
+    image: bg,
+    description: "Our asset Lifecycle management",
+  },
+  {
+    id: 4,
+    image: bg,
+    description: "Our financing Solutions",
+  },
+]
+
+const Hero = () => {
+  return (
+    <section className="py-20">
+      <Container>
+        <div className="flex justify-between gap-8 items-center">
+          <div className="space-y-8 basis-1/2 flex-shrink-0">
+            <div className="max-w-lg">
+              <h1 className="font-bold mb-2 text-primary text-6xl leading-none tracking-tight">
+                Transforming the future
+              </h1>
+              <div className="text-red-800 text-2xl">
+                <TypeAnimation
+                  sequence={[
+                    "of",
+                    500,
+                    "of healthcare",
+                    500,
+                    "of healthcare in Africa",
+                    500,
+                    "of healthcare",
+                    500,
+                    "of",
+                    500,
+                    "",
+                    500,
+                  ]}
+                  style={{
+                    fontSize: "1.5em",
+                    "@media (max-width: 770px)": {
+                      fontSize: "1em",
+                    },
+                  }}
+                  repeat={Infinity}
+                />
+              </div>
+            </div>
+            <Button>View demo</Button>
+          </div>
+
+          <Swiper
+            spaceBetween={50}
+            autoplay={false}
+            slidesPerView={1}
+            className="basis-1/2"
+            style={{ height: "530px" }}
+          >
+            {SWIPER_DATA.map(({ id, image, description }) => (
+              <SwiperSlide
+                key={id}
+                className="relative p-8 rounded-3xl overflow-hidden after:absolute after:block after:top-0 after:left-0 after:w-full after:h-full after:bg-[linear-gradient(180deg,_rgba(0,_0,_0,_0.20)_47.17%,_#1F1F1F_91.17%)]"
+              >
+                <img
+                  src={image}
+                  width={588}
+                  height={530}
+                  className="absolute left-0 top-0 w-full h-full z-0"
+                />
+                <p className="text-white font-bold">{description}</p>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </Container>
+    </section>
+  )
+}
+export default Hero

@@ -1,0 +1,29 @@
+import React from "react"
+import clsx from "clsx"
+
+const Button = ({
+  children,
+  element = "a",
+  theme = "primary",
+  ...otherProps
+}) => {
+  const Element = element
+
+  const THEMES = {
+    primary: "bg-primary",
+    secondary: "bg-secondary",
+  }
+  return (
+    <Element
+      className={clsx(
+        "cursor-pointer hover:opacity-80 py-2.5 px-5 me-2 inline-block text-sm font-semibold text-white focus:outline-none rounded-full focus:z-10 focus:ring-4 focus:ring-gray-200",
+        THEMES[theme]
+      )}
+      {...otherProps}
+    >
+      {children}
+    </Element>
+  )
+}
+
+export default Button
