@@ -126,7 +126,7 @@ export default function Header() {
               >
                 <Link to="/">
                   <img
-                    className="w-44"
+                    className="w-36"
                     height={51}
                     width={171}
                     src={Logo}
