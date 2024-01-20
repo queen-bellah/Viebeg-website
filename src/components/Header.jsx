@@ -12,7 +12,7 @@ import {
   PhoneIcon,
   PlayIcon,
 } from "@heroicons/react/outline"
-import Logo from "./../images/VIEBEG LOGO.png"
+import Logo from "./../images/viebeg.png"
 
 import Button from "./Button"
 import Container from "./Container"
@@ -121,7 +121,7 @@ export default function Header() {
               <div
                 className={clsx(
                   "flex justify-between items-center md:space-x-10",
-                  scrollNav ? "py-4" : "py-8"
+                  scrollNav ? "py" : "py-8"
                 )}
               >
                 <Link to="/">
