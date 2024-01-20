@@ -12,7 +12,7 @@ import { SOCIALS } from "./Footer"
 
 import Logo from "./../images/logo-white.png"
 
-import siteConfig from "../../siteConfig"
+import companyDetails from "../../companyDetails"
 
 export default function ContactForm() {
   return (
@@ -131,7 +131,7 @@ export default function ContactForm() {
               </p>
 
               <div className="space-y-12 mt-8">
-                {siteConfig.locations.map(
+                {companyDetails.locations.map(
                   ({ location, telephone, email, address }) => {
                     return (
                       <div>

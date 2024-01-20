@@ -19,73 +19,57 @@ import SolutionsSection from "../components/SolutionsSection"
 import ContactForm from "../components/ContactForm"
 import Footer from "../components/Footer"
 
-import logos from "../images/logos"
-import partners from "../images/partners"
+import { CUSTOMER_LOGOS, PARTNER_LOGOS } from "../../logos"
 
-const customerLogos = [
-  logos.logo1,
-  logos.logo2,
-  logos.logo3,
-  logos.logo4,
-  logos.logo5,
-  logos.logo6,
-  logos.logo7,
-  logos.logo8,
-  logos.logo9,
-  logos.logo10,
-]
+import ourJourneyImage from "../images/our_journey.webp"
 
-const partnerLogos = [partners.partner1, partners.partner2, partners.partner3]
-
-const IndexPage = () => {
-  return (
+const IndexPage = () => (
+  <div>
+    <Header />
     <div>
-      <Header />
-      <div>
-        <SEO title="Home" />
-        <Hero />
-        <div className="space-y-16 lg:space-y-24">
-          <ContentBlock
-            title="Our journey is people"
-            link={{ href: "/our-story", children: "Our Story" }}
-            image={{
-              src: "https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-            }}
-          >
-            <p>
-              In developing countries, every minute five people die because of
-              limited capacity of medical care. Medical supply and equipment
-              shortage due to weak infrastructure and poor procurement processes
-              are the main cause
-            </p>
-          </ContentBlock>
+      <SEO title="Home" />
+      <Hero />
+      <div className="space-y-16 lg:space-y-24">
+        <ContentBlock
+          title="Our journey is people"
+          link={{ href: "/our-story", children: "Our Story" }}
+          image={{
+            src: ourJourneyImage,
+          }}
+        >
+          <p>
+            In developing countries, every minute five people die because of
+            limited capacity of medical care. Medical supply and equipment
+            shortage due to weak infrastructure and poor procurement processes
+            are the main cause
+          </p>
+        </ContentBlock>
 
-          <TestimonialsSection />
-          <LogoSection title="Join our 600+ customers" images={customerLogos} />
-          <StatisticsSection />
-          <SolutionsSection />
-          <Featured />
-          <LogoSection
-            title="Our valued partners"
-            slick={{ slidesToShow: 2 }}
-            images={partnerLogos}
-          />
-          <ContactForm />
-          <Footer />
-        </div>
+        <TestimonialsSection />
+        <LogoSection title="Join our 600+ customers" images={CUSTOMER_LOGOS} />
+        <StatisticsSection />
+        <SolutionsSection />
+        <Featured />
+        <LogoSection
+          title="Our valued partners"
+          slick={{ slidesToShow: 2 }}
+          images={PARTNER_LOGOS}
+        />
+        <ContactForm />
+        <Footer />
       </div>
-      <ScrollToTop
-        width={"24px"}
-        height={"24px"}
-        style={{
-          display: "flex",
-          justifyContent: "center",
-          alignItems: "center",
-        }}
-        smooth
-      />
     </div>
-  )
-}
+    <ScrollToTop
+      width={"24px"}
+      height={"24px"}
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+      }}
+      smooth
+    />
+  </div>
+)
 
 export default IndexPage

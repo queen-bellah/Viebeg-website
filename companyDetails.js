@@ -1,4 +1,4 @@
-const siteConfig = {
+const companyDetails = {
   locations: [
     {
       location: "Kigali Headquarters",
@@ -20,4 +20,4 @@ const siteConfig = {
   ],
 }
 
-export default siteConfig
+export default companyDetails

@@ -1,15 +1,15 @@
 import React from "react"
 
-import market1 from "./../images/markerplace.png"
 import market2 from "./../images/market1.png"
 import sol from "./../images/sol.png"
-import new1 from "./../images/new.png"
+import assetLifestyleManagementImage from "./../images/asset_lifestyle_management.png"
+import marketplaceMockupImage from "./../images/marketplace_mockup.png"
 
 import ContentBlock from "./ContentBlock"
 
 const solutionData = {
   title: "Marketplace",
-  image: { src: market1 },
+  image: { src: marketplaceMockupImage },
   children: (
     <>
       <p>
@@ -49,7 +49,10 @@ const solutionData1 = {
 }
 
 const solutionData2 = {
-  image: { src: new1 },
+  image: {
+    src: assetLifestyleManagementImage,
+    style: { position: "relative", bottom: 0 },
+  },
   title: "Asset Lifecycle Management",
   children: (
     <>

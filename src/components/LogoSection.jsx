@@ -20,14 +20,18 @@ const LogoSection = ({ title, images, slick }) => (
         slidesToShow={5}
         {...slick}
       >
-        {images.map(item => (
-          <img
-            src={item}
-            alt=""
-            height={45}
-            className="px-1 h-12 my-auto object-contain"
-          />
-        ))}
+        {images.map((image, index) => {
+          const { relativePath } = image
+          return (
+            <img
+              key={`logo-${index}`}
+              height={45}
+              className="px-1 h-12 my-auto object-contain"
+              src={`/images/logos${relativePath}`}
+              {...image}
+            />
+          )
+        })}
       </Slider>
     </div>
   </section>

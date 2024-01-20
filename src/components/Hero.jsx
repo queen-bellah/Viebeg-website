@@ -13,14 +13,14 @@ import "swiper/css/effect-fade"
 
 import { TypeAnimation } from "react-type-animation"
 
-import inpharmacy from "./../images/slimg1.png"
+import consumablesImage from "./../images/consumables.jpg"
 import bg from "./../images/bigbg.png"
 
 const SWIPER_DATA = [
   {
     id: 1,
-    image: inpharmacy,
-    description: "Our Marketplace",
+    image: consumablesImage,
+    description: "Our Consumables",
   },
   {
     id: 2,
@@ -43,7 +43,7 @@ const Hero = () => {
   return (
     <section
       style={{
-        background: `url(${withPrefix("/endless-constellation.svg")})`,
+        background: `url(${withPrefix("/images/endless-constellation.svg")})`,
       }}
       className="relative pt-40 pb-12 lg:pb-20 after:absolute after:top-0 after:left-0 after:h-full after:w-full after:bg-[linear-gradient(106deg,_#FFF_15.47%,_rgba(235,_244,_255,_0.75)_85.11%)]"
     >

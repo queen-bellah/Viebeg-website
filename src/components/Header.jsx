@@ -134,13 +134,13 @@ export default function Header() {
                   />
                 </Link>
 
-                <div className="hidden md:gap-x-8 md:items-center md:flex">
-                  <div className="flex gap-2">
+                <div className="flex md:gap-x-8 md:items-center">
+                  <div className="hidden md:flex gap-2">
                     <Button>Shop now</Button>
                     <Button theme="secondary">Sell now</Button>
                   </div>
 
-                  <button aria-label="submit search">
+                  <button className="hidden md:block" aria-label="submit search">
                     <ImSearch size={16} className="text-[#002652]" />
                   </button>
 
