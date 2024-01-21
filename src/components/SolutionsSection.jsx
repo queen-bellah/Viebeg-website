@@ -96,7 +96,7 @@ const solutionData3 = {
 
 const SolutionsSection = () => (
   <section>
-    <h2 className="text-black font-bold text-5xl tracking-tight text-center">
+    <h2 className="text-black font-bold text-4xl tracking-tight text-center">
       Our Solutions
     </h2>
     <ContentBlock {...solutionData} />

@@ -13,21 +13,19 @@ const LogoSection = ({ title, images, slick }) => (
         dots={false}
         infinite={true}
         autoplay={true}
-        rows={1}
         autoplaySpeed={2000}
         speed={2000}
-        cssEase="linear"
         slidesToShow={5}
         {...slick}
       >
         {images.map((image, index) => {
-          const { relativePath } = image
+          const { relativeFilepath } = image
           return (
             <img
               key={`logo-${index}`}
               height={45}
               className="px-1 h-12 my-auto object-contain"
-              src={`/images/logos${relativePath}`}
+              src={`/images/logos${relativeFilepath}`}
               {...image}
             />
           )

@@ -48,13 +48,13 @@ const Hero = () => {
       className="relative pt-40 pb-12 lg:pb-20 after:absolute after:top-0 after:left-0 after:h-full after:w-full after:bg-[linear-gradient(106deg,_#FFF_15.47%,_rgba(235,_244,_255,_0.75)_85.11%)]"
     >
       <Container>
-        <div className="flex justify-between gap-8 items-center">
+        <div className="md:justify-between md:gap-8 md:items-center md:flex  md:flex-row">
           <div className="space-y-8 basis-1/2 flex-shrink-0 relative z-10">
-            <div className="max-w-lg">
-              <h1 className="font-bold mb-2 text-primary text-6xl leading-none tracking-tight">
+            <div className="text-center max-w-lg mx-auto md:text-left md:mx-0">
+              <h1 className="font-bold mb-2 text-primary text-4xl md:text-6xl leading-none tracking-tight">
                 Transforming the future
               </h1>
-              <div className="text-red-800 text-2xl">
+              <div className="text-red-800 text-xl md:text-2xl">
                 <TypeAnimation
                   sequence={[
                     "of",
@@ -80,9 +80,11 @@ const Hero = () => {
                 />
               </div>
             </div>
-            <Button>
-              View demo <PlayIcon height={20} className="opacity-80" />
-            </Button>
+            <div className="text-center md:text-left">
+              <Button>
+                View demo <PlayIcon height={20} className="opacity-80" />
+              </Button>
+            </div>
           </div>
 
           <Swiper
@@ -95,7 +97,7 @@ const Hero = () => {
             spaceBetween={50}
             slidesPerView={1}
             effect="fade"
-            className="basis-1/2 h-[450px]"
+            className="h-[450px] mt-16 mx-auto max-w-md md:max-w-none md:mx-0 md:mt-0 md:basis-1/2"
             modules={[Autoplay, EffectFade]}
           >
             {SWIPER_DATA.map(({ id, image, description }) => (
