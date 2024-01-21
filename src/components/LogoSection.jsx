@@ -19,13 +19,11 @@ const LogoSection = ({ title, images, slick }) => (
         {...slick}
       >
         {images.map((image, index) => {
-          const { relativeFilepath } = image
           return (
             <img
               key={`logo-${index}`}
               height={45}
               className="px-1 h-12 my-auto object-contain"
-              src={`/images/logos${relativeFilepath}`}
               {...image}
             />
           )

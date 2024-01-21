@@ -61,26 +61,26 @@ const STATS = [
 ]
 
 const StatisticsSection = () => (
-  <section className=" bg-primary text-white py-20">
+  <section className=" bg-primary text-white py-16 lg:py-24">
     <Container>
-      <h2 className="text-white font-bold text-3xl tracking-tight text-center mb-12">
+      <h2 className="text-white font-bold text-2xl tracking-tight text-center mb-16 md:text-3xl">
         Our Statistics
       </h2>
-      <div className="grid gap-14 justify-center md:justify-start md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="grid gap-x-14 gap-y-12 justify-center sm:max-w-lg sm:mx-auto sm:grid-cols-2 md:max-w-none md:grid-cols-3 lg:grid-cols-4">
         {STATS.map(({ icon, metrics, postfix, title }) => {
           return (
-            <div className="flex gap-4 items-center">
-              <div className="flex items-center justify-center rounded-full w-16 h-16 bg-gray-900 text-gray-300">
+            <div className="flex gap-4 items-center" key={title}>
+              <div className="flex items-center shrink-0 justify-center rounded-full w-16 h-16 bg-gray-900 text-gray-300">
                 {icon}
               </div>
 
               <div>
                 <Ticker
-                  className="font-bold text-4xl leading-none"
+                  className="font-bold text-3xl leading-none sm:text-4xl"
                   start={1}
                   end={metrics}
                   suffix={postfix}
-                />
+                />  
                 <p className="font-medium text-white/70 mt-1 text-sm">
                   {title}
                 </p>

@@ -19,7 +19,7 @@ import SolutionsSection from "../components/SolutionsSection"
 import ContactForm from "../components/ContactForm"
 import Footer from "../components/Footer"
 
-import { CUSTOMER_LOGOS, PARTNER_LOGOS } from "../../logos"
+import { CUSTOMER_LOGOS, PARTNER_LOGOS } from "../images/logos"
 
 import ourJourneyImage from "../images/our_journey.webp"
 
@@ -52,7 +52,6 @@ const IndexPage = () => (
         <Featured />
         <LogoSection
           title="Our valued partners"
-          slick={{ slidesToShow: 2 }}
           images={PARTNER_LOGOS}
         />
         <ContactForm />

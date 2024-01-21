@@ -53,7 +53,7 @@ const TestimonialsSection = () => {
               enabled: true,
               el: ".testimonials-pagination",
             }}
-            className="max-w-4xl mx-auto text-center border border-gray-200 rounded-xl"
+            className="max-w-4xl mx-auto text-center border border-gray-200 rounded-xl shadow"
           >
             {TESTIMONIES.map(({ description, location, logo }) => (
               <SwiperSlide className="py-12 px-16" style={{ lineHeight: 0 }}>

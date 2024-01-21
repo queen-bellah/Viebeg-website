@@ -9,7 +9,7 @@ import ContentBlock from "./ContentBlock"
 
 const solutionData = {
   title: "Marketplace",
-  image: { src: marketplaceMockupImage },
+  image: { src: marketplaceMockupImage, style: { objectFit: "contain" } },
   children: (
     <>
       <p>
@@ -51,7 +51,7 @@ const solutionData1 = {
 const solutionData2 = {
   image: {
     src: assetLifestyleManagementImage,
-    style: { position: "relative", bottom: 0 },
+    style: { objectFit: "contain" },
   },
   title: "Asset Lifecycle Management",
   children: (
@@ -96,7 +96,7 @@ const solutionData3 = {
 
 const SolutionsSection = () => (
   <section>
-    <h2 className="text-black font-bold text-4xl tracking-tight text-center">
+    <h2 className="text-black font-bold text-3xl tracking-tight text-center md:text-4xl">
       Our Solutions
     </h2>
     <ContentBlock {...solutionData} />

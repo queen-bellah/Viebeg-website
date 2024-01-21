@@ -97,7 +97,7 @@ const Hero = () => {
             spaceBetween={50}
             slidesPerView={1}
             effect="fade"
-            className="h-[450px] mt-16 mx-auto max-w-md md:max-w-none md:mx-0 md:mt-0 md:basis-1/2"
+            className="h-[300px] mt-16 mx-auto max-w-md md:h-[450px] md:max-w-none md:mx-0 md:mt-0 md:basis-1/2"
             modules={[Autoplay, EffectFade]}
           >
             {SWIPER_DATA.map(({ id, image, description }) => (
@@ -111,7 +111,7 @@ const Hero = () => {
                   height={530}
                   className="absolute left-0 top-0 w-full h-full z-0"
                 />
-                <p className="text-2xl text-white font-bold absolute bottom-10 left-10 z-10">
+                <p className="text-xl text-white font-bold absolute bottom-10 left-10 z-10 md:text-2xl">
                   {description}
                 </p>
               </SwiperSlide>
