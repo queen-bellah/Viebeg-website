@@ -1,9 +1,10 @@
 import React from "react"
 import clsx from "clsx"
+import { Link } from "gatsby"
 
 const Button = ({
   children,
-  element = "a",
+  element = Link,
   theme = "primary",
   className,
   ...otherProps

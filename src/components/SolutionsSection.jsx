@@ -1,6 +1,5 @@
 import React from "react"
 
-import market2 from "./../images/market1.png"
 import sol from "./../images/sol.png"
 import assetLifestyleManagementImage from "./../images/asset_lifestyle_management.png"
 import marketplaceMockupImage from "./../images/marketplace_mockup.png"
@@ -46,7 +45,7 @@ const solutionData1 = {
       </p>
     </>
   ),
-  link: { children: "Learn More" },
+  link: { children: "Learn More", to: "/services/procurement-optimization" },
 }
 
 const solutionData2 = {
@@ -69,7 +68,7 @@ const solutionData2 = {
       </p>
     </>
   ),
-  link: { children: "Read More" },
+  link: { children: "Read More", to: "/services/asset-lifestyle-management" },
 }
 
 const solutionData3 = {
@@ -92,7 +91,7 @@ const solutionData3 = {
       </p>
     </>
   ),
-  link: { children: "Read more" },
+  link: { children: "Read more", to: "/services/financing-solutions" },
 }
 
 const SolutionsSection = () => (
