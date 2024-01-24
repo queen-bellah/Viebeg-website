@@ -164,8 +164,17 @@ export default function Header({ solid }) {
 
                 <div className="flex md:gap-x-8 md:items-center">
                   <div className="hidden md:flex gap-2">
-                    <Button element="a">Shop now</Button>
-                    <Button element="a" theme="secondary">
+                    <Button
+                      element="a"
+                      href="https://client.vieprocure.com/main/catalog"
+                    >
+                      Shop now
+                    </Button>
+                    <Button
+                      element="a"
+                      href="https://client.vieprocure.com/auth/sign-up"
+                      theme="secondary"
+                    >
                       Sell now
                     </Button>
                   </div>
