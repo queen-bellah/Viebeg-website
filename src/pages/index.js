@@ -32,7 +32,7 @@ const IndexPage = () => (
       <div className="space-y-16 lg:space-y-24">
         <ContentBlock
           title="Our journey is people"
-          link={{ href: "/story", children: "Our Story" }}
+          link={{ href: "/about/story", children: "Our Story" }}
           image={{
             src: ourJourneyImage,
           }}
