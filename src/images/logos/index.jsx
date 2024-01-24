@@ -83,7 +83,7 @@ const CUSTOMER_LOGOS = [
   },
   {
     alt: "King faisal hospital",
-    kingFaisalLogo,
+    src: kingFaisalLogo,
   },
   {
     alt: "Jubilee dental clinic",
