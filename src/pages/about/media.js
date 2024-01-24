@@ -14,7 +14,7 @@ import Profil from "./../../images/media/Profil.png"
 const Media = () => (
   <Layout>
     <SEO title="Media" />
-    <div className="bg-gray-200 py-16 md:pt-24">
+    <div className="bg-gray-50 py-16 md:pt-24">
       <Container>
         <div className="relative overflow-hidden">
           <div className="relative">
@@ -65,7 +65,7 @@ const Media = () => (
             </div>
           </div>
         </div>
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative lg:row-start-1 lg:col-start-2">
@@ -104,7 +104,7 @@ const Media = () => (
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative">
@@ -148,7 +148,7 @@ const Media = () => (
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative lg:row-start-1 lg:col-start-2">
@@ -196,7 +196,7 @@ const Media = () => (
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative">
@@ -231,7 +231,7 @@ const Media = () => (
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative lg:row-start-1 lg:col-start-2">
@@ -280,7 +280,7 @@ const Media = () => (
           </div>
         </div>
 
-        <div className="relative overflow-hidden bg-gray-200 py-8">
+        <div className="relative overflow-hidden bg-gray-50 py-8">
           <div className="relative">
             <div className="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 items-center">
               <div className="relative">
