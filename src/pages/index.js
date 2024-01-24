@@ -10,7 +10,7 @@ import "swiper/css"
 import SEO from "../components/seo"
 import Header from "../components/Header"
 import Featured from "../components/Featured"
-import Hero from "../components/Hero"
+import Hero from "../components/Hero/Home"
 import ContentBlock from "../components/ContentBlock"
 import LogoSection from "../components/LogoSection"
 import TestimonialsSection from "../components/TestimonialsSection"
@@ -50,10 +50,7 @@ const IndexPage = () => (
         <StatisticsSection />
         <SolutionsSection />
         <Featured />
-        <LogoSection
-          title="Our valued partners"
-          images={PARTNER_LOGOS}
-        />
+        <LogoSection title="Our valued partners" images={PARTNER_LOGOS} />
         <ContactForm />
         <Footer />
       </div>

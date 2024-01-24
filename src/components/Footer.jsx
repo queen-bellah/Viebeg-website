@@ -1,4 +1,4 @@
-import React, { Fragment } from "react"
+import React from "react"
 import { Link } from "gatsby"
 
 import Button from "./Button"
@@ -21,10 +21,7 @@ const NAVIGATION = {
     { name: "Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
-  company: [
-    { name: "Store", href: "/store" },
-    { name: "Contact", href: "/contact" },
-  ],
+  company: [{ name: "Contact", href: "/contact" }],
 }
 
 export const SOCIALS = [
@@ -140,6 +137,14 @@ export default function Footer() {
                     Company
                   </h3>
                   <ul className="mt-4 space-y-1">
+                    <li>
+                      <a
+                        className="text-base text-gray-300 hover:text-gray-400 cursor-pointer"
+                        href="https://client.vieprocure.com"
+                      >
+                        Store
+                      </a>
+                    </li>
                     {NAVIGATION.company.map(item => (
                       <li key={item.name}>
                         <Link

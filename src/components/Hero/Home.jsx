@@ -1,9 +1,9 @@
 import React from "react"
-
+import { Link } from "gatsby"
 import { withPrefix } from "gatsby"
 
-import Button from "./Button"
-import Container from "./Container"
+import Button from "../Button"
+import Container from "../Container"
 import { PlayIcon } from "@heroicons/react/solid"
 
 import { Swiper, SwiperSlide } from "swiper/react"
@@ -13,33 +13,43 @@ import "swiper/css/effect-fade"
 
 import { TypeAnimation } from "react-type-animation"
 
-import consumablesImage from "./../images/consumables.jpg"
-import bg from "./../images/bigbg.png"
+import consumablesImage from "./../../images/consumables.jpg"
+import bg from "./../../images/bigbg.png"
 
 const SWIPER_DATA = [
   {
     id: 1,
     image: consumablesImage,
     description: "Our Consumables",
+    href: "https://client.vieprocure.com/main/catalog",
   },
   {
     id: 2,
     image: bg,
     description: "Our Procurement Optimization",
+    href: "/procurement-optimisation",
   },
   {
     id: 3,
     image: bg,
     description: "Our Asset Lifecycle Management",
+    href: "/asset-lifestyle-management",
   },
   {
     id: 4,
     image: bg,
+    description: "Our Equipment",
+    href: "https://client.vieprocure.com/main/catalog",
+  },
+  {
+    id: 5,
+    image: bg,
     description: "Our Financing Solutions",
+    href: "/financing-solutions",
   },
 ]
 
-const Hero = () => {
+const Home = () => {
   return (
     <section
       style={{
@@ -51,7 +61,7 @@ const Hero = () => {
         <div className="md:justify-between md:gap-8 md:items-center md:flex  md:flex-row">
           <div className="space-y-8 flex-shrink-0 relative z-10 basis-1/2 lg:basis-1/2">
             <div className="text-center max-w-lg mx-auto md:max-w-md md:text-left md:mx-0">
-              <h1 className="font-bold mb-2 text-primary text-4xl leading-none tracking-tight md:text-5xl lg:text-6xl">
+              <h1 className="font-bold mb-2 text-midnight-blue text-4xl leading-none tracking-tight md:text-5xl lg:text-6xl">
                 Transforming the future
               </h1>
               <div className="text-red-800 text-lg md:text-xl lg:text-2xl">
@@ -100,26 +110,35 @@ const Hero = () => {
             className="h-[300px] mt-16 mx-auto max-w-md md:h-[450px] md:max-w-none md:mx-0 md:mt-0 md:basis-1/2"
             modules={[Autoplay, EffectFade]}
           >
-            {SWIPER_DATA.map(({ id, image, description }) => (
-              <SwiperSlide
-                key={id}
-                className="relative p-8 rounded-3xl overflow-hidden after:absolute after:block after:top-0 after:left-0 after:w-full after:h-full after:bg-[linear-gradient(180deg,_rgba(0,_0,_0,_0.20)_47.17%,_#1F1F1F_91.17%)]"
-              >
-                <img
-                  src={image}
-                  width={588}
-                  height={530}
-                  className="absolute left-0 top-0 w-full h-full z-0"
-                />
-                <p className="text-xl text-white font-bold absolute bottom-10 left-10 z-10 md:text-2xl">
-                  {description}
-                </p>
-              </SwiperSlide>
-            ))}
+            {SWIPER_DATA.map(({ id, image, description, href }) => {
+              const isExternal = href.includes("http")
+              const Component = isExternal ? "a" : Link
+
+              return (
+                <SwiperSlide
+                  key={id}
+                  className="relative p-8 rounded-3xl !flex items-end overflow-hidden after:-z-10 after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-[linear-gradient(180deg,_rgba(0,_0,_0,_0.20)_47.17%,_#1F1F1F_91.17%)]"
+                >
+                  <img
+                    src={image}
+                    width={588}
+                    height={530}
+                    className="absolute left-0 top-0 w-full h-full -z-10"
+                  />
+
+                  <Component
+                    {...(isExternal ? { href: href } : { to: href })}
+                    className="text-xl text-white font-bold z-10 md:text-2xl after:z-10 after:absolute after:left-0 after:top-0 after:w-full after:h-full"
+                  >
+                    {description}
+                  </Component>
+                </SwiperSlide>
+              )
+            })}
           </Swiper>
         </div>
       </Container>
     </section>
   )
 }
-export default Hero
+export default Home

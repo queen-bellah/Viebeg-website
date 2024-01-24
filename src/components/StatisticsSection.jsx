@@ -61,7 +61,7 @@ const STATS = [
 ]
 
 const StatisticsSection = () => (
-  <section className=" bg-primary text-white py-16 lg:py-24">
+  <section className=" bg-midnight-blue text-white py-16 lg:py-24">
     <Container>
       <h2 className="text-white font-bold text-2xl tracking-tight text-center mb-16 md:text-3xl">
         Our Statistics
@@ -80,7 +80,7 @@ const StatisticsSection = () => (
                   start={1}
                   end={metrics}
                   suffix={postfix}
-                />  
+                />
                 <p className="font-medium text-white/70 mt-1 text-sm">
                   {title}
                 </p>

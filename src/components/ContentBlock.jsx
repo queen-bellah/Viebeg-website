@@ -5,7 +5,7 @@ import Container from "./Container"
 import Button from "./Button"
 
 const ContentBlock = ({ title, children, image, link, reverse }) => (
-  <div className={clsx(reverse && "bg-light-blue", "py-16 relative")}>
+  <div className={clsx(reverse && "bg-midnight-blue-50/50", "py-16 relative")}>
     <Container
       className={clsx(
         "flex flex-col items-center justify-between gap-8 md:max-w-5xl md:gap-x-20 md:flex-row",

@@ -19,11 +19,11 @@ export default function ContactForm() {
     <div>
       <Container className="relative">
         <div className="absolute inset-0 filter saturate-0 mix-blend-multiply"></div>
-        <div className="relative max-w-5xl mx-auto bg-white shadow-xl lg:rounded-xl">
+        <div className="relative bg-white shadow-xl lg:rounded-xl">
           <h2 className="sr-only">Contact us</h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-6">
-            <div className="relative overflow-hidden py-10 px-6 col-span-3 lg:col-span-3 bg-primary text-white lg:rounded-l-xl sm:px-10 xl:p-12">
+            <div className="relative overflow-hidden py-10 px-6 col-span-3 lg:col-span-3 bg-midnight-blue text-white lg:rounded-l-xl sm:px-10 xl:p-12">
               <div
                 className="absolute inset-0 pointer-events-none sm:hidden"
                 aria-hidden="true"
@@ -132,9 +132,9 @@ export default function ContactForm() {
 
               <div className="space-y-12 mt-8">
                 {companyDetails.locations.map(
-                  ({ location, telephone, email, address }) => {
+                  ({ location, telephone, email, address }, index) => {
                     return (
-                      <div>
+                      <div key={`detail-${index}`}>
                         <p className="uppercase font-semibold">{location}</p>
                         <dl className="space-y-4">
                           <dt>
@@ -178,12 +178,12 @@ export default function ContactForm() {
                         </dl>
                       </div>
                     )
-                  }
+                  },
                 )}
               </div>
               <ul className="mt-8 flex space-x-4" role="list">
                 {SOCIALS.map(item => (
-                  <li>
+                  <li key={item.name}>
                     <a
                       key={item.name}
                       href={item.href}
@@ -218,7 +218,7 @@ export default function ContactForm() {
                       type="text"
                       name="subject"
                       id="subject"
-                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-primary focus:border-primary border-gray-300 rounded-md"
+                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border-gray-300 rounded-md"
                     />
                   </div>
                 </div>
@@ -234,7 +234,7 @@ export default function ContactForm() {
                       type="text"
                       name="subject"
                       id="subject"
-                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-primary focus:border-primary border-gray-300 rounded-md"
+                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border-gray-300 rounded-md"
                     />
                   </div>
                 </div>
@@ -255,7 +255,7 @@ export default function ContactForm() {
                       id="message"
                       name="message"
                       rows={4}
-                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-primary focus:border-primary border border-gray-300 rounded-md"
+                      className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border border-gray-300 rounded-md"
                       aria-describedby="message-max"
                       defaultValue={""}
                     />

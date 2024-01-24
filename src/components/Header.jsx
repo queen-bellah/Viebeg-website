@@ -3,7 +3,7 @@ import React, { Fragment, useState, useEffect } from "react"
 import { Link } from "gatsby"
 import clsx from "clsx"
 
-import { Popover, Transition } from "@headlessui/react"
+import { Popover, Transition, Dialog } from "@headlessui/react"
 import { ImSearch } from "react-icons/im"
 import {
   CheckCircleIcon,
@@ -85,14 +85,16 @@ const navigation = {
     },
   ],
 }
+
 const callsToAction = [
   { name: "Watch Demo", href: "#", icon: PlayIcon },
   { name: "View All Products", href: "#", icon: CheckCircleIcon },
   { name: "Contact Sales", href: "#", icon: PhoneIcon },
 ]
 
-export default function Header() {
+export default function Header({ solid }) {
   const [scrollNav, setScrollNav] = useState(false)
+  const [isSearchOpen, setIsSearchOpen] = useState(false)
 
   const changeNav = () => {
     if (window.scrollY >= 50) {
@@ -110,10 +112,35 @@ export default function Header() {
 
   return (
     <header
-      className={`transition-all fixed z-50 w-full ${
-        scrollNav ? "bg-white shadow" : ""
-      }`}
+      className={clsx(
+        "transition-all fixed z-50 w-full",
+        { "bg-white shadow": solid || scrollNav },
+        scrollNav && "bg-white",
+      )}
     >
+      <Dialog
+        open={false}
+        onClose={() => setIsSearchOpen(false)}
+        className={clsx(
+          "bg-midnight-blue/80 fixed top-0 left-0 w-full h-full z-50 backdrop-blur-md text-white flex items-center justify-center",
+          "hidden" && !isSearchOpen,
+        )}
+      >
+        <Dialog.Panel>
+          <Dialog.Title>Deactivate account</Dialog.Title>
+          <Dialog.Description>
+            This will permanently deactivate your account
+          </Dialog.Description>
+
+          <p>
+            Are you sure you want to deactivate your account? All of your data
+            will be permanently removed. This action cannot be undone.
+          </p>
+
+          <button onClick={() => setIsSearchOpen(false)}>Deactivate</button>
+          <button onClick={() => setIsSearchOpen(false)}>Cancel</button>
+        </Dialog.Panel>
+      </Dialog>
       <Container>
         <Popover className="relative">
           {({ open }) => (
@@ -121,7 +148,8 @@ export default function Header() {
               <div
                 className={clsx(
                   "flex justify-between items-center md:space-x-10",
-                  scrollNav ? "py" : "py-8"
+                  solid && "py-2",
+                  { "py-4": !scrollNav && !solid },
                 )}
               >
                 <Link to="/">
@@ -140,7 +168,11 @@ export default function Header() {
                     <Button theme="secondary">Sell now</Button>
                   </div>
 
-                  <button className="hidden md:block" aria-label="submit search">
+                  <button
+                    className="hidden md:block"
+                    aria-label="submit search"
+                    onClick={setIsSearchOpen(true)}
+                  >
                     <ImSearch size={16} className="text-[#002652]" />
                   </button>
 

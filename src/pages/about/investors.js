@@ -1,23 +1,23 @@
 import React from "react"
 
-import Layout from "./../../components/layout"
-import Header from "./../../components/headers/with-image"
+import Layout from "./../../components/Layout"
+import Hero from "./../../components/Hero/Hero"
 import imageHeader from "./../../images/cytonn-photography-vWchRczcQwM-unsplash.jpg"
 import SEO from "./../../components/seo"
 
-import Investors from "./../../components/investors"
+import InvestorsSection from "./../../components/investors"
 
-const IndexPage = () => (
+const Investors = () => (
   <Layout>
-    <SEO title="Home" />
+    <SEO title="Investors" />
 
-    <Header
+    <Hero
       imgUrl={imageHeader}
       title="Our Investors and Accelerators"
       description="&nbsp;"
     />
-    <Investors />
+    <InvestorsSection />
   </Layout>
 )
 
-export default IndexPage
+export default Investors

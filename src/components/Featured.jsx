@@ -20,7 +20,7 @@ const Featured = () => {
         </h2>
 
         <div className="max-w-3xl mx-auto mt-4 px-20 relative">
-          <div className="swiper-button-prev after:text-secondary md:!left-0"></div>
+          <div className="swiper-button-prev after:text-dodger-blue md:!left-0"></div>
           <Swiper
             modules={[Navigation, Pagination, Scrollbar, A11y]}
             spaceBetween={50}
@@ -74,7 +74,7 @@ const Featured = () => {
               </div>
             </SwiperSlide>
           </Swiper>
-          <div className="swiper-button-next after:text-secondary !right-0"></div>
+          <div className="swiper-button-next after:text-dodger-blue !right-0"></div>
           <div className="mt-4 swiper-custom-pagination text-center" />
         </div>
       </Container>

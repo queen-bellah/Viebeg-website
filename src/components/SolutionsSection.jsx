@@ -4,6 +4,7 @@ import market2 from "./../images/market1.png"
 import sol from "./../images/sol.png"
 import assetLifestyleManagementImage from "./../images/asset_lifestyle_management.png"
 import marketplaceMockupImage from "./../images/marketplace_mockup.png"
+import procurementImage from "./../images/procurement_optimization.png"
 
 import ContentBlock from "./ContentBlock"
 
@@ -30,7 +31,7 @@ const solutionData = {
 }
 
 const solutionData1 = {
-  image: { src: market2 },
+  image: { src: procurementImage, style: { objectPosition: "left" } },
   title: "Procurement Optimization",
   children: (
     <>

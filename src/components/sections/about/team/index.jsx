@@ -83,11 +83,11 @@ export default function Team() {
     <div className="bg-white">
       <div className="max-w-7xl mx-auto py-12 px-4 text-center sm:px-6 lg:px-8 lg:py-24">
         <div className="space-y-12">
-          <div className="space-y-5 sm:mx-auto sm:max-w-xl sm:space-y-4 lg:max-w-5xl">
-            <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+          <div className="space-y-5 sm:mx-auto sm:max-w-xl sm:space-y-4">
+            <h2 className="text-black font-bold text-2xl tracking-tight leading-tight md:text-3xl">
               Meet our team
             </h2>
-            <p className="text-xl text-gray-500">
+            <p className="text-lg text-gray-500 mt-8">
               We are a team with a singular shared goal, to make medical
               supplies affordable and accessible.
             </p>
@@ -101,10 +101,10 @@ export default function Team() {
                     src={person.imageUrl}
                     alt=""
                   />
-                  <div className="space-y-2">
-                    <div className="text-lg leading-6 font-medium space-y-1">
-                      <h3>{person.name}</h3>
-                      <p className="text-indigo-600">{person.role}</p>
+                  <div className="space-y-3">
+                    <div className="leading-6 font-medium">
+                      <h3 className="text-lg">{person.name}</h3>
+                      <p className="text-midnight-blue-400">{person.role}</p>
                     </div>
                     <ul className="flex justify-center space-x-5">
                       {person.twitterUrl ? (
