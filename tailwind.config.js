@@ -12,7 +12,7 @@ module.exports = {
         black: "#001429",
         primary: "#002D70",
         secondary: "#1ab3f1",
-        "light-blue": "#F5FAFF",
+        "light-blue": "#EDF6FF",
       },
     },
   },
