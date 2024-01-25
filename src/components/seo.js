@@ -7,29 +7,28 @@
 
 import React from "react"
 import PropTypes from "prop-types"
-import { Helmet } from "react-helmet"
 import { useStaticQuery, graphql } from "gatsby"
 
+// TODO: Add Head to replace
+
 function SEO({ description, lang, meta, title }) {
-  const { site } = useStaticQuery(
-    graphql`
-      query {
-        site {
-          siteMetadata {
-            title
-            description
-            author
-          }
+  const { site } = useStaticQuery(graphql`
+    query {
+      site {
+        siteMetadata {
+          title
+          description
+          author
         }
       }
-    `
-  )
+    }
+  `)
 
   const metaDescription = description || site.siteMetadata.description
   const defaultTitle = site.siteMetadata?.title
 
   return (
-    <Helmet
+    <Head
       htmlAttributes={{
         lang,
       }}
@@ -87,3 +86,5 @@ SEO.propTypes = {
 }
 
 export default SEO
+
+export const Head = ({ children }) => <>{children}</>
