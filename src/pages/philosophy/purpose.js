@@ -2,7 +2,7 @@ import React from "react"
 
 import Layout from "./../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 import BgImageTextBlock from "../../components/BgImageTextBlock"
 
 import headerImage from "./../../images/purpose2.jpg"
@@ -10,7 +10,6 @@ import Optimizing from "./../../images/francisco-venancio-M4Xloxsg0Gw-unsplash.j
 
 const Purpose = () => (
   <Layout>
-    <SEO title="Purpose" />
     <Hero
       imgUrl={headerImage}
       title="Purpose"
@@ -126,3 +125,5 @@ const Purpose = () => (
 )
 
 export default Purpose
+
+export const Head = () => <SEO title="Purpose" />

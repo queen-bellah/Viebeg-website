@@ -3,7 +3,7 @@ import ReactPlayer from "react-player"
 
 import Container from "../../components/Container"
 import Layout from "./../../components/Layout"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 
 import Brands from "./../../images/media/Brands.png"
 import Verbaccino from "./../../images/media/verbacino.png"
@@ -13,7 +13,6 @@ import Profil from "./../../images/media/Profil.png"
 
 const Media = () => (
   <Layout>
-    <SEO title="Media" />
     <div className="bg-gray-50 py-16 md:pt-24">
       <Container>
         <div className="relative overflow-hidden">
@@ -331,3 +330,5 @@ const Media = () => (
 )
 
 export default Media
+
+export const Head = () => <SEO title="Media" />

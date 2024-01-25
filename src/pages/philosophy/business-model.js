@@ -2,7 +2,7 @@ import React from "react"
 
 import Layout from "./../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 import StatisticsSection from "../../components/StatisticsSection"
 
 import headerImage from "./../../images/ibrahim-boran-ZOVj4QkmMBc-unsplash.jpg"
@@ -12,7 +12,6 @@ import BgImageTextBlock from "../../components/BgImageTextBlock"
 
 const BusinessModel = () => (
   <Layout>
-    <SEO title="Business Model" />
     <Hero
       imgUrl={headerImage}
       title="Business model"
@@ -181,3 +180,5 @@ const BusinessModel = () => (
 )
 
 export default BusinessModel
+
+export const Head = () => <SEO title="Business Model" />

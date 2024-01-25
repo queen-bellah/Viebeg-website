@@ -2,16 +2,15 @@ import React from "react"
 
 import Layout from "./../../components/Layout"
 import Header from "../../components/Hero/Hero"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 import imgeHeader from "./../../images/CSR2.jpeg"
 
 import CSR from "./../../images/CSR2.jpeg"
 import CSR1 from "./../../images/VIEBEGCSR4.jpg"
 import Role from "./../../images/annie-spratt-cVEOh_JJmEE-unsplash-3.jpg"
 
-const IndexPage = () => (
+export const SRC = () => (
   <Layout>
-    <SEO title="Socially Responsible Company" />
     <Header
       imgUrl={imgeHeader}
       title="Corporate Citizenship"
@@ -124,4 +123,6 @@ const IndexPage = () => (
   </Layout>
 )
 
-export default IndexPage
+export default SRC
+
+export const Head = () => <SEO title="Socially Responsible Company" />

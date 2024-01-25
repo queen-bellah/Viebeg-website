@@ -172,7 +172,7 @@ export default function Header({ solid }) {
                     </Button>
                     <Button
                       element="a"
-                      href="https://client.vieprocure.com/auth/sign-up"
+                    href="https://client.vieprocure.com/auth/sign-up"
                       theme="secondary"
                     >
                       Sell now

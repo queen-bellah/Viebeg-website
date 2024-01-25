@@ -3,7 +3,7 @@ import ReactPlayer from "react-player"
 
 import Layout from "./../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 import headerImage from "./../../images/AI2.jpg"
 
 const features = [
@@ -26,7 +26,6 @@ const features = [
 
 const AI = () => (
   <Layout>
-    <SEO title="Artifical Intelligence" />
     <Hero
       imgUrl={headerImage}
       title="Artificial Intelligence"
@@ -116,3 +115,5 @@ const AI = () => (
 )
 
 export default AI
+
+export const Head = () => <SEO title="Artifical Intelligence" />

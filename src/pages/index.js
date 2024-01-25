@@ -7,7 +7,7 @@ import "swiper/css/navigation"
 import "swiper/css/pagination"
 import "swiper/css"
 
-import SEO from "../components/seo"
+import { SEO } from "../components/seo"
 import Header from "../components/Header"
 import Featured from "../components/Featured"
 import Hero from "../components/Hero/Home"
@@ -27,7 +27,6 @@ const IndexPage = () => (
   <div>
     <Header />
     <div>
-      <SEO title="Home" />
       <Hero />
       <div className="space-y-16 lg:space-y-24">
         <ContentBlock
@@ -69,3 +68,5 @@ const IndexPage = () => (
 )
 
 export default IndexPage
+
+export const Head = () => <SEO title="Home" />

@@ -3,14 +3,12 @@ import React from "react"
 import Layout from "./../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
 import imageHeader from "./../../images/cytonn-photography-vWchRczcQwM-unsplash.jpg"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 
 import InvestorsSection from "./../../components/investors"
 
 const Investors = () => (
   <Layout>
-    <SEO title="Investors" />
-
     <Hero
       imgUrl={imageHeader}
       title="Our Investors and Accelerators"
@@ -21,3 +19,5 @@ const Investors = () => (
 )
 
 export default Investors
+
+export const Head = () => <SEO title="Investors" />

@@ -2,7 +2,7 @@ import React from "react"
 
 import Layout from "../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
-import SEO from "./../../components/seo"
+import { SEO } from "./../../components/seo"
 import imageHeader from "./../../images/OFFICE.jpeg"
 
 import DRCimage from "./../../images/DRC.jpeg"
@@ -10,7 +10,6 @@ import Machine from "./../../images/MACHINE2.jpeg"
 
 const Story = () => (
   <Layout>
-    <SEO title="Our Story" />
     <Hero
       imgUrl={imageHeader}
       title="Our Story"
@@ -104,3 +103,5 @@ const Story = () => (
 )
 
 export default Story
+
+export const Head = () => <SEO title="Our Story" />
