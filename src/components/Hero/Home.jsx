@@ -60,25 +60,23 @@ const Home = () => {
       <Container>
         <div className="md:justify-between md:gap-8 md:items-center md:flex  md:flex-row">
           <div className="space-y-8 flex-shrink-0 relative z-10 basis-1/2 lg:basis-1/2">
-            <div className="text-center max-w-lg mx-auto md:max-w-md md:text-left md:mx-0">
-              <h1 className="font-bold mb-2 text-midnight-blue text-4xl leading-none tracking-tight md:text-5xl lg:text-6xl">
+            <div className="text-center max-w-lg mx-auto md:max-w-lg md:text-left md:mx-0">
+              <h1 className="font-bold mb-2 text-midnight-blue text-4xl leading-none tracking-tight md:max-w-md md:text-5xl lg:text-6xl">
                 Transforming the future
               </h1>
-              <div className="text-red-800 text-lg md:text-xl lg:text-2xl">
+              <div className="text-red-800 text-lg md:text-xl">
                 <TypeAnimation
                   sequence={[
-                    "of",
+                    "of Healthcare in Africa",
                     500,
-                    "of healthcare",
+                    "of Artificial Intelligence",
                     500,
-                    "of healthcare in Africa",
+                    "with Data-Driven Solutions",
                     500,
-                    "of healthcare",
+                    "with Machine Learning",
                     500,
-                    "of",
-                    500,
-                    "",
-                    500,
+                    "with Cutting-Edge Technologies",
+                    500
                   ]}
                   style={{
                     fontSize: "1.5em",
