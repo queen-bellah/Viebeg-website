@@ -25,7 +25,7 @@ export const SEO = ({ title, description, pathname, children }) => {
   } = useSiteMetadata()
 
   const seo = {
-    title: `${title} | ${defaultTitle}` || defaultTitle,
+    title: `${title} - ${defaultTitle}` || defaultTitle,
     description: description || defaultDescription,
     url: `${siteUrl}${pathname || ``}`,
   }
