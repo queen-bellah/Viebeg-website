@@ -172,7 +172,7 @@ export default function Header({ solid }) {
                     </Button>
                     <Button
                       element="a"
-                    href="https://client.vieprocure.com/auth/sign-up"
+                      href="https://client.vieprocure.com/auth/sign-up"
                       theme="secondary"
                     >
                       Sell now
@@ -214,10 +214,10 @@ export default function Header({ solid }) {
               >
                 <Popover.Panel
                   static
-                  className="absolute z-10 inset-x-0 transform shadow-lg"
+                  className="absolute z-10 inset-x-0 transform -translate-x-1/2 left-1/2 shadow-lg w-screen"
                 >
                   <div className="bg-white">
-                    <div className="max-w-7xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
+                    <div className="max-w-6xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
                       <div className="grid grid-cols-2 gap-8 xl:col-span-2">
                         <div className="md:grid md:grid-cols-2 md:gap-8">
                           <div>
@@ -295,7 +295,7 @@ export default function Header({ solid }) {
                     </div>
                   </div>
                   <div className="bg-gray-50">
-                    <div className="max-w-7xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
+                    <div className="max-w-6xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
                       {callsToAction.map(item => (
                         <div key={item.name} className="flow-root">
                           <a

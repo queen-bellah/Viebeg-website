@@ -125,4 +125,4 @@ const SRC = () => (
 
 export default SRC
 
-export const Head = () => <SEO title="Sociall Responsible Company" />
+export const Head = () => <SEO title="Socially Responsible Company" />
