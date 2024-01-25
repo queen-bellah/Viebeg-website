@@ -14,7 +14,6 @@
     "clsx": "^2.1.0",
     "gatsby": "^5.0.0",
     "gatsby-plugin-image": "^3.13.0",
-    "gatsby-plugin-manifest": "^5.13.0",
     "gatsby-plugin-postcss": "^6.13.1",
     "gatsby-plugin-sharp": "^5.13.0",
     "gatsby-source-filesystem": "^5.13.0",
@@ -45,7 +44,7 @@
     "cross-env": "^7.0.3",
     "eslint": "^8.56.0",
     "eslint-plugin-react": "^7.33.2",
-    "gatsby-plugin-favicons": "^2.0.0",
+    "gatsby-plugin-manifest": "^5.13.1",
     "prettier": "^3.2.4",
     "prettier-plugin-tailwindcss": "^0.5.11",
     "tailwindcss": "^3.4.1"

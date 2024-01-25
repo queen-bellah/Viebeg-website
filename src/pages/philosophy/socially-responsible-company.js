@@ -9,7 +9,7 @@ import CSR from "./../../images/CSR2.jpeg"
 import CSR1 from "./../../images/VIEBEGCSR4.jpg"
 import Role from "./../../images/annie-spratt-cVEOh_JJmEE-unsplash-3.jpg"
 
-export const SRC = () => (
+const SRC = () => (
   <Layout>
     <Header
       imgUrl={imgeHeader}
@@ -125,4 +125,4 @@ export const SRC = () => (
 
 export default SRC
 
-export const Head = () => <SEO title="Socially Responsible Company" />
+export const Head = () => <SEO title="Sociall Responsible Company" />
