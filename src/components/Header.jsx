@@ -3,7 +3,7 @@ import React, { Fragment, useState, useEffect } from "react"
 import { Link } from "gatsby"
 import clsx from "clsx"
 
-import { Popover, Transition, Dialog } from "@headlessui/react"
+import { Popover, Transition } from "@headlessui/react"
 import { ImSearch } from "react-icons/im"
 import {
   CheckCircleIcon,
@@ -15,12 +15,13 @@ import {
 import Logo from "./../images/viebeg.png"
 
 import Button from "./Button"
+import Search from "./Search"
 import Container from "./Container"
 
 const navigation = {
   philosophy: [
     { name: "Business model", href: "business-model" },
-    { name: "AI", href: "ai" },
+    { name: "Procurement Optimization", href: "procurement-optimization" },
     { name: "Purpose", href: "purpose" },
     { name: "CSR", href: "socially-responsible-company" },
   ],
@@ -87,14 +88,18 @@ const navigation = {
 }
 
 const callsToAction = [
-  { name: "Watch Demo", href: "#", icon: PlayIcon },
-  { name: "View All Products", href: "#", icon: CheckCircleIcon },
-  { name: "Contact Sales", href: "#", icon: PhoneIcon },
+  // { name: "Watch Demo", href: "#", icon: PlayIcon },
+  // { name: "View All Products", href: "#", icon: CheckCircleIcon },
+  {
+    name: "Contact Sales: +250 782 205 366",
+    href: "https://wa.me/250782205366",
+    icon: PhoneIcon,
+  },
 ]
 
 export default function Header({ solid }) {
   const [scrollNav, setScrollNav] = useState(false)
-  const [isSearchOpen, setIsSearchOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(false)
 
   const changeNav = () => {
     if (window.scrollY >= 50) {
@@ -118,29 +123,7 @@ export default function Header({ solid }) {
         scrollNav && "bg-white",
       )}
     >
-      <Dialog
-        open={false}
-        onClose={() => setIsSearchOpen(false)}
-        className={clsx(
-          "bg-midnight-blue/80 fixed top-0 left-0 w-full h-full z-50 backdrop-blur-md text-white flex items-center justify-center",
-          "hidden" && !isSearchOpen,
-        )}
-      >
-        <Dialog.Panel>
-          <Dialog.Title>Deactivate account</Dialog.Title>
-          <Dialog.Description>
-            This will permanently deactivate your account
-          </Dialog.Description>
-
-          <p>
-            Are you sure you want to deactivate your account? All of your data
-            will be permanently removed. This action cannot be undone.
-          </p>
-
-          <button onClick={() => setIsSearchOpen(false)}>Deactivate</button>
-          <button onClick={() => setIsSearchOpen(false)}>Cancel</button>
-        </Dialog.Panel>
-      </Dialog>
+      <Search isOpen={isOpen} setIsOpen={setIsOpen} />
       <Container>
         <Popover className="relative">
           {({ open }) => (
@@ -148,8 +131,8 @@ export default function Header({ solid }) {
               <div
                 className={clsx(
                   "flex justify-between items-center md:space-x-10",
-                  solid && "py-2",
-                  { "py-4": !scrollNav && !solid },
+                  solid && "py",
+                  { "py-3": !scrollNav && !solid },
                 )}
               >
                 <Link to="/">
@@ -162,7 +145,7 @@ export default function Header({ solid }) {
                   />
                 </Link>
 
-                <div className="flex md:gap-x-8 md:items-center">
+                <div className="flex md:gap-x-6 md:items-center">
                   <div className="hidden md:flex gap-2">
                     <Button
                       element="a"
@@ -180,17 +163,17 @@ export default function Header({ solid }) {
                   </div>
 
                   <button
-                    className="hidden md:block"
+                    className="hidden focus-styles h-8 w-8 rounded-md items-center justify-center md:flex"
                     aria-label="submit search"
-                    onClick={setIsSearchOpen(true)}
+                    onClick={() => setIsOpen(true)}
                   >
-                    <ImSearch size={16} className="text-[#002652]" />
+                    <ImSearch size={16} className="text-midnight-blue-800" />
                   </button>
 
-                  <Popover.Button className="text-[#002652] group rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2">
+                  <Popover.Button className="text-midnight-blue-800 group rounded-md inline-flex items-center text-base font-medium hover:text-gray-900 focus-styles">
                     <span>
                       {open ? (
-                        <XIcon className="block h-7 w-7" aria-hidden="true" />
+                        <XIcon className="block h-8 w-8" aria-hidden="true" />
                       ) : (
                         <MenuAlt2Icon
                           className="block h-8 w-8"
@@ -217,7 +200,7 @@ export default function Header({ solid }) {
                   className="absolute z-10 inset-x-0 transform -translate-x-1/2 left-1/2 shadow-lg w-screen"
                 >
                   <div className="bg-white">
-                    <div className="max-w-6xl mx-auto space-y-6 px-4 py-12 sm:px-6 lg:px-8">
+                    <Container className="space-y-6 py-12">
                       <div className="grid grid-cols-2 gap-8 xl:col-span-2">
                         <div className="md:grid md:grid-cols-2 md:gap-8">
                           <div>
@@ -239,25 +222,6 @@ export default function Header({ solid }) {
                           </div>
                           <div className="mt-12 md:mt-0">
                             <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
-                              Services
-                            </h3>
-                            <ul className="mt-8 space-y-4">
-                              {navigation.services.map(item => (
-                                <li key={item.name}>
-                                  <Link
-                                    to={item.href}
-                                    className="text-base text-gray-500 hover:text-gray-900"
-                                  >
-                                    {item.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        </div>
-                        <div className="md:grid md:grid-cols-2 md:gap-8">
-                          <div>
-                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
                               About
                             </h3>
                             <ul className="mt-8 space-y-4">
@@ -273,7 +237,9 @@ export default function Header({ solid }) {
                               ))}
                             </ul>
                           </div>
-                          <div className="mt-12 md:mt-0">
+                        </div>
+                        <div className="md:grid md:grid-cols-2 md:gap-8">
+                          <div>
                             <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
                               Company
                             </h3>
@@ -292,10 +258,10 @@ export default function Header({ solid }) {
                           </div>
                         </div>
                       </div>
-                    </div>
+                    </Container>
                   </div>
                   <div className="bg-gray-50">
-                    <div className="max-w-6xl mx-auto space-y-6 px-4 py-5 sm:flex sm:space-y-0 sm:space-x-10 sm:px-6 lg:px-8">
+                    <Container className="space-y-6 py-5 sm:flex sm:space-y-0 sm:space-x-10">
                       {callsToAction.map(item => (
                         <div key={item.name} className="flow-root">
                           <a
@@ -310,7 +276,7 @@ export default function Header({ solid }) {
                           </a>
                         </div>
                       ))}
-                    </div>
+                    </Container>
                   </div>
                 </Popover.Panel>
               </Transition>

@@ -1,16 +1,16 @@
 import React from "react"
 import ReactPlayer from "react-player"
 
-import Layout from "./../../components/Layout"
-import Hero from "./../../components/Hero/Hero"
-import { SEO } from "./../../components/seo"
+import Layout from "../../components/Layout"
+import Hero from "../../components/Hero/Hero"
+import { SEO } from "../../components/seo"
 import headerImage from "./../../images/AI2.jpg"
 
 const features = [
   {
-    name: "Autonomous supply",
+    name: "Health Demand Prediction",
     description:
-      "We collect data via our inventory management software and our online marketplace that are included in all our shipped products and through our automated solution, make sure that for each product, sufficient minimum quantities are always available at the hospital.",
+      "By forecasting the health demand in each region and comparing it to the current availability of health services, VIEBEG is providing health care facilities with a valuable tool that identifies the optimal investments in their healthcare infrastructure.",
   },
   {
     name: "De-risking supply",
@@ -28,7 +28,7 @@ const AI = () => (
   <Layout>
     <Hero
       imgUrl={headerImage}
-      title="Artificial Intelligence"
+      title="Procurement Optimization"
       description="We are building AI that puts an end to preventable deaths in Africa"
     />
     <div className="relative py-16 bg-blue-50 text-center overflow-hidden">

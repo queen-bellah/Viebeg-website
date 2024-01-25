@@ -5,6 +5,7 @@
   "version": "0.3.0",
   "author": "Kostas Vrouvas <hello@kosvrouvas.com>",
   "dependencies": {
+    "@gatsby-contrib/gatsby-plugin-elasticlunr-search": "^3.0.2",
     "@headlessui/react": "^1.7.18",
     "@heroicons/react": "v1",
     "@tailwindcss/aspect-ratio": "^0.4.2",

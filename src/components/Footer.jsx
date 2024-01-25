@@ -7,7 +7,7 @@ import Container from "./Container"
 const NAVIGATION = {
   philosophy: [
     { name: "Business model", href: "business-model" },
-    { name: "AI", href: "ai" },
+    { name: "Procurement", href: "procurement-optimization" },
     { name: "Purpose", href: "purpose" },
     { name: "CSR", href: "socially-responsible-company" },
   ],

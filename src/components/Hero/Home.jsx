@@ -2,9 +2,7 @@ import React from "react"
 import { Link } from "gatsby"
 import { withPrefix } from "gatsby"
 
-import Button from "../Button"
 import Container from "../Container"
-import { PlayIcon } from "@heroicons/react/solid"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, EffectFade } from "swiper/modules"
@@ -13,6 +11,7 @@ import "swiper/css/effect-fade"
 
 import { TypeAnimation } from "react-type-animation"
 
+import assetLifestyleManagementImage from "./../../images/asset_lifestyle_management.png"
 import consumablesImage from "./../../images/consumables.jpg"
 import bg from "./../../images/bigbg.png"
 
@@ -31,7 +30,7 @@ const SWIPER_DATA = [
   },
   {
     id: 3,
-    image: bg,
+    image: assetLifestyleManagementImage,
     description: "Our Asset Lifecycle Management",
     href: "/asset-lifestyle-management",
   },
@@ -76,7 +75,7 @@ const Home = () => {
                     "with Machine Learning",
                     500,
                     "with Cutting-Edge Technologies",
-                    500
+                    500,
                   ]}
                   style={{
                     fontSize: "1.5em",
@@ -88,11 +87,11 @@ const Home = () => {
                 />
               </div>
             </div>
-            <div className="text-center md:text-left">
+            {/* <div className="text-center md:text-left">
               <Button>
                 View demo <PlayIcon height={20} className="opacity-80" />
               </Button>
-            </div>
+            </div> */}
           </div>
 
           <Swiper
@@ -121,7 +120,7 @@ const Home = () => {
                     src={image}
                     width={588}
                     height={530}
-                    className="absolute left-0 top-0 w-full h-full -z-10"
+                    className="absolute left-0 top-0 w-full h-full -z-10 bg-white"
                   />
 
                   <Component

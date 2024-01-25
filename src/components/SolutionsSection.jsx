@@ -45,7 +45,7 @@ const solutionData1 = {
       </p>
     </>
   ),
-  link: { children: "Learn More", to: "/services/procurement-optimization" },
+  link: { children: "Learn More", to: "/philosophy/procurement-optimization" },
 }
 
 const solutionData2 = {
