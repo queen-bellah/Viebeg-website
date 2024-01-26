@@ -1,7 +1,7 @@
 const companyDetails = {
   locations: [
     {
-      location: "Kigali",
+      location: "Rwanda",
       telephone: "+250 782 205 366",
       email: "sales@viebeg.com",
       address: ["K&M Building", "1st Floor Sonatube", "KK 15 St"],
