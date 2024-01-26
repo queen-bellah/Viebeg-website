@@ -1,10 +1,9 @@
 import React from "react"
-import ReactPlayer from "react-player"
 
 import Layout from "../../components/Layout"
 import Hero from "../../components/Hero/Hero"
 import { SEO } from "../../components/seo"
-import headerImage from "./../../images/AI2.jpg"
+import headerImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
 
 const features = [
   {
@@ -24,7 +23,7 @@ const features = [
   },
 ]
 
-const AI = () => (
+const ProcurementOptimization = () => (
   <Layout>
     <Hero
       imgUrl={headerImage}
@@ -33,15 +32,12 @@ const AI = () => (
     />
     <div className="relative py-16 bg-blue-50 text-center overflow-hidden">
       <div className="relative px-4 sm:px-6 lg:px-8">
-        <div className="mt-6 prose prose-indigo prose-lg text-gray-500 mx-auto">
+        <div className="prose prose-indigo prose-lg space-y-6 text-gray-500 mx-auto">
           <p>
             We build AI to anticipate shocks of all kinds, from supply shocks to
             climate events, to civil unrest, to ultimately deliver live-saving
             health products in challenging environments, just in time.
           </p>
-          <center>
-            <ReactPlayer url="https://youtu.be/XPaxANkTMdE" />
-          </center>
         </div>
       </div>
     </div>
@@ -114,6 +110,6 @@ const AI = () => (
   </Layout>
 )
 
-export default AI
+export default ProcurementOptimization
 
-export const Head = () => <SEO title="Artifical Intelligence" />
+export const Head = () => <SEO title="Procurement Optimization" />

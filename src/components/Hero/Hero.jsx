@@ -27,7 +27,7 @@ export default function Hero({
           </h1>
           <p
             className={clsx(
-              "mt-5 text-xl text-midnight-blue-50/90",
+              "mt-5 md:text-xl text-midnight-blue-50/90",
               SIZES[containerWidth],
             )}
           >

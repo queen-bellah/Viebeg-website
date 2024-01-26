@@ -145,7 +145,7 @@ export default function Header({ solid }) {
                   />
                 </Link>
 
-                <div className="flex md:gap-x-6 md:items-center">
+                <div className="flex gap-x-6 md:items-center">
                   <div className="hidden md:flex gap-2">
                     <Button
                       element="a"
@@ -163,7 +163,7 @@ export default function Header({ solid }) {
                   </div>
 
                   <button
-                    className="hidden focus-styles h-8 w-8 rounded-md items-center justify-center md:flex"
+                    className="focus-styles h-8 w-8 rounded-md items-center justify-center flex"
                     aria-label="submit search"
                     onClick={() => setIsOpen(true)}
                   >

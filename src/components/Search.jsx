@@ -29,6 +29,7 @@ const Search = ({ isOpen, setIsOpen }) => {
               className="placeholder:text-gray-400 focus:outline-none focus:ring-0 focus:ring-transparent text-3xl text-white text-center focus:border-transparent focus:border-b-white bg-transparent border-transparent border-b-white/60 w-full"
             />
             <button
+              aria-label="Close"
               className="text-3xl h-12 w-12 flex items-center justify-center"
               onClick={() => setIsOpen(false)}
             >

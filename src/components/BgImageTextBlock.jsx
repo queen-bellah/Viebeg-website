@@ -8,8 +8,8 @@ const BgImageTextBlock = ({ children, imageSrc }) => (
         <img className="w-full h-full object-cover" src={imageSrc} alt="" />
         <div className="absolute inset-0 bg-midnight-blue-950/70" />
       </div>
-      <div className="relative mx-12 py-24">
-        <p className="text-white max-w-3xl mx-auto font-medium text-2xl">
+      <div className="relative py-24">
+        <p className="text-white max-w-3xl mx-auto font-medium text-xl md:text-2xl">
           {children}
         </p>
       </div>

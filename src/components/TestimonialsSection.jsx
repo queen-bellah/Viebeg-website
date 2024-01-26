@@ -56,16 +56,22 @@ const TestimonialsSection = () => {
             className="max-w-4xl mx-auto text-center border border-gray-200 rounded-xl shadow"
           >
             {TESTIMONIES.map(({ description, location, logo }) => (
-              <SwiperSlide className="py-12 px-16" style={{ lineHeight: 0 }}>
+              <SwiperSlide
+                className="py-12 px-16 space-y-6"
+                style={{ lineHeight: 0 }}
+                key={
+                  <i className="fa fa-location-arrow" aria-hidden="true"></i>
+                }
+              >
                 <img className="h-12 w-auto mx-auto" src={logo} alt="" />
-                <blockquote className="mt-6">
-                  <p className="text-xl font-medium leading-tight mx-auto">
+                <div className="space-y-6">
+                  <p className="text-md md:text-lg lg:text-xl font-medium leading-tight mx-auto">
                     {description}
                   </p>
-                  <footer className="my-6">
-                    <p className="font-medium text-gray-500">{location}</p>
-                  </footer>
-                </blockquote>
+                  <p className="text-sm md:text-base font-medium text-gray-500 leading-normal">
+                    {location}
+                  </p>
+                </div>
               </SwiperSlide>
             ))}
           </Swiper>

@@ -8,6 +8,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, EffectFade } from "swiper/modules"
 import "swiper/css"
 import "swiper/css/effect-fade"
+import GatsbyImage from "gatsby-plugin-image"
 
 import { TypeAnimation } from "react-type-animation"
 
@@ -26,7 +27,7 @@ const SWIPER_DATA = [
     id: 2,
     image: bg,
     description: "Our Procurement Optimization",
-    href: "/procurement-optimisation",
+    href: "/philosophy/procurement-optimization",
   },
   {
     id: 3,

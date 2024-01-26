@@ -63,7 +63,7 @@ const STATS = [
 const StatisticsSection = () => (
   <section className=" bg-midnight-blue text-white py-16 lg:py-24">
     <Container>
-      <h2 className="text-white font-bold text-2xl tracking-tight text-center mb-16 md:text-3xl">
+      <h2 className="text-white font-bold tracking-tight text-center mb-16 text-3xl">
         Our Statistics
       </h2>
       <div className="grid gap-x-14 gap-y-12 justify-center sm:max-w-lg sm:mx-auto sm:grid-cols-2 md:max-w-none md:grid-cols-3 lg:grid-cols-4">

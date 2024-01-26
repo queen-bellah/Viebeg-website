@@ -130,7 +130,7 @@ export default function ContactForm() {
                 affordable and accessible.
               </p>
 
-              <div className="space-y-12 mt-8">
+              <div className="space-y-6 mt-8">
                 {companyDetails.locations.map(
                   ({ location, telephone, email, address }, index) => {
                     return (
