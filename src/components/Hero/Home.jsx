@@ -69,11 +69,11 @@ const Home = () => {
                   sequence={[
                     "of Healthcare in Africa",
                     500,
-                    "of Artificial Intelligence",
+                    "with AI Analytics",
                     500,
                     "with Data-Driven Solutions",
                     500,
-                    "with Machine Learning",
+                    "with Health Equity",
                     500,
                     "with Cutting-Edge Technologies",
                     500,

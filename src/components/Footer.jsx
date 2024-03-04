@@ -1,27 +1,31 @@
 import React from "react"
 import { Link } from "gatsby"
 
-import Button from "./Button"
 import Container from "./Container"
+import NewsletterForm from "./NewsletterForm"
 
 const NAVIGATION = {
   philosophy: [
     { name: "Business model", href: "business-model" },
-    { name: "Procurement", href: "procurement-optimization" },
+    { name: "Artifical Intelligence", href: "ai" },
     { name: "Purpose", href: "purpose" },
     { name: "CSR", href: "socially-responsible-company" },
   ],
-  services: [
-    { name: "Establish clinics", href: "establish-clinics" },
-    { name: "Maintain clinics", href: "maintain-clinics" },
+  solutions: [
+    { name: "Procurement Optimization", href: "procurement-optimization" },
+    { name: "Asset Lifestyle Management", href: "asset-lifestyle-management" },
+    { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
-    { name: "Story", href: "story" },
-    { name: "Team", href: "team" },
-    { name: "Investors", href: "investors" },
+    { name: "Our Story", href: "story" },
+    { name: "Our Team", href: "team" },
+    { name: "Our Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
-  company: [{ name: "Contact", href: "/contact" }],
+  company: [
+    { name: "Contact", href: "/contact" },
+    { name: "Careers", href: "/careers" },
+  ],
 }
 
 export const SOCIALS = [
@@ -76,9 +80,9 @@ export default function Footer() {
     <footer className="bg-[#001429]" aria-labelledby="footer-heading">
       <Container className="lg:max-w-7xl">
         <div className="mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-          <div className="xl:grid xl:grid-cols-3 xl:gap-8">
-            <div className="grid grid-cols-2 gap-8 xl:col-span-2">
-              <div className="md:grid md:grid-cols-2 md:gap-8">
+          <div>
+            <div className="grid md:grid-cols-11 gap-8 md:gap-12">
+              <div className="md:col-span-5 md:grid md:grid-cols-2 md:gap-8">
                 <div>
                   <h3 className="text-sm font-medium text-white tracking-wider uppercase">
                     Philosophy
@@ -98,13 +102,21 @@ export default function Footer() {
                 </div>
                 <div className="mt-12 md:mt-0">
                   <h3 className="text-sm font-medium text-white tracking-wider uppercase">
-                    Services
+                    Solutions
                   </h3>
                   <ul className="mt-4 space-y-1">
-                    {NAVIGATION.services.map(item => (
+                    <li>
+                      <a
+                        className="text-base text-gray-300 hover:text-gray-400 cursor-pointer"
+                        href="https://client.vieprocure.com"
+                      >
+                        Marketplace
+                      </a>
+                    </li>
+                    {NAVIGATION.solutions.map(item => (
                       <li key={item.name}>
                         <Link
-                          to={`/services/${item.href}`}
+                          to={`/solutions/${item.href}`}
                           className="text-base text-gray-300 hover:text-gray-400"
                         >
                           {item.name}
@@ -114,10 +126,11 @@ export default function Footer() {
                   </ul>
                 </div>
               </div>
-              <div className="md:grid md:grid-cols-2 md:gap-8">
-                <div>
+
+              <div className="md:col-span-6 md:grid md:grid-cols-4 md:gap-8">
+                <div className="col-span-1">
                   <h3 className="text-sm font-medium text-white tracking-wider uppercase">
-                    About
+                    About Us
                   </h3>
                   <ul className="mt-4 space-y-1">
                     {NAVIGATION.about.map(item => (
@@ -132,19 +145,11 @@ export default function Footer() {
                     ))}
                   </ul>
                 </div>
-                <div className="mt-12 md:mt-0">
+                <div className="mt-12 md:mt-0 col-span-1">
                   <h3 className="text-sm font-medium text-white tracking-wider uppercase">
                     Company
                   </h3>
                   <ul className="mt-4 space-y-1">
-                    <li>
-                      <a
-                        className="text-base text-gray-300 hover:text-gray-400 cursor-pointer"
-                        href="https://client.vieprocure.com"
-                      >
-                        Store
-                      </a>
-                    </li>
                     {NAVIGATION.company.map(item => (
                       <li key={item.name}>
                         <Link
@@ -157,37 +162,13 @@ export default function Footer() {
                     ))}
                   </ul>
                 </div>
+                <div className="col-span-2">
+                  <NewsletterForm />
+                </div>
               </div>
             </div>
-            <div className="mt-8 xl:mt-0">
-              <h3 className="text-sm font-medium text-white tracking-wider uppercase">
-                Subscribe to our newsletter
-              </h3>
-              <p className="mt-4 text-base text-gray-300">
-                The latest news, articles, and resources, sent to your inbox
-                weekly.
-              </p>
-              <form className="mt-4 sm:flex sm:max-w-md">
-                <label htmlFor="email-address" className="sr-only">
-                  Email address
-                </label>
-                <div className="flex gap-2">
-                  <input
-                    type="email"
-                    name="email-address"
-                    id="email-address"
-                    autoComplete="email"
-                    required
-                    className="appearance-none min-w-0 w-full bg-white border border-gray-300 rounded-xl shadow-sm py-2 px-4 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 focus:placeholder-gray-400"
-                    placeholder="Enter your email"
-                  />
-                  <Button element="button" type="button">
-                    Subscribe
-                  </Button>
-                </div>
-              </form>
-            </div>
           </div>
+
           <div className="mt-8 border-t border-white/15 pt-8 md:flex md:items-center md:justify-between">
             <div className="flex space-x-6 md:order-2">
               {SOCIALS.map(item => (

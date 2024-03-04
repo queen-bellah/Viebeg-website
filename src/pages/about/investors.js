@@ -11,7 +11,7 @@ const Investors = () => (
   <Layout>
     <Hero
       imgUrl={imageHeader}
-      title="Our Investors and Accelerators"
+      title="Our Valued Partners"
       description="&nbsp;"
     />
     <InvestorsSection />

@@ -40,7 +40,7 @@ const IndexPage = () => (
             In developing countries, every minute five people die because of
             limited capacity of medical care. Medical supply and equipment
             shortage due to weak infrastructure and poor procurement processes
-            are the main cause
+            are the main cause.
           </p>
         </ContentBlock>
 

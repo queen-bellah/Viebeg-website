@@ -9,9 +9,9 @@ const BgImageTextBlock = ({ children, imageSrc }) => (
         <div className="absolute inset-0 bg-midnight-blue-950/70" />
       </div>
       <div className="relative py-24">
-        <p className="text-white max-w-3xl mx-auto font-medium text-xl md:text-2xl">
+        <div className="space-y-4 text-white max-w-2xl mx-auto text-xl">
           {children}
-        </p>
+        </div>
       </div>
     </Container>
   </div>

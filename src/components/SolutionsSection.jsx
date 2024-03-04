@@ -68,7 +68,7 @@ const solutionData2 = {
       </p>
     </>
   ),
-  link: { children: "Read More", to: "/services/asset-lifestyle-management" },
+  link: { children: "Read More", to: "/solutions/asset-lifestyle-management" },
 }
 
 const solutionData3 = {
@@ -91,7 +91,7 @@ const solutionData3 = {
       </p>
     </>
   ),
-  link: { children: "Read more", to: "/services/financing-solutions" },
+  link: { children: "Read more", to: "/solutions/financing-solutions" },
 }
 
 const SolutionsSection = () => (

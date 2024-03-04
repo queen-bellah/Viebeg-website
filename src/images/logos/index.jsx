@@ -24,6 +24,10 @@ import clinicLogo from "./customers/CLINIC PSYCHO-MEDICAL LA CHARITE LTD.png"
 import legacyLogo from "./customers/LEGACY Clinic_Logo.webp"
 import jubileeLogo from "./customers/jubilee-dental-clinic.png"
 import kingFaisalLogo from "./customers/King Faisal Hospital_Logo.png"
+import fowalLogo from "./customers/fowal.jpg"
+import bdomLogo from "./customers/bdom.jpg"
+import asliLogo from "./customers/asili.png"
+import imperialLogo from "./customers/imperialdentalclinic.png"
 
 const PARTNER_LOGOS = [
   {
@@ -129,6 +133,13 @@ const CUSTOMER_LOGOS = [
   {
     alt: "Rwanda military hospital",
     src: rwandaMilitaryLogo,
+  },
+  { alt: "Foundation wakilongo lwesso", src: fowalLogo },
+  { alt: "BDOM bukavu", src: bdomLogo },
+  { alt: "Aslili", src: asliLogo },
+  {
+    alt: "Imperial dental clinic",
+    src: imperialLogo,
   },
 ]
 

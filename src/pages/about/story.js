@@ -3,10 +3,30 @@ import React from "react"
 import Layout from "../../components/Layout"
 import Hero from "./../../components/Hero/Hero"
 import { SEO } from "./../../components/seo"
+import FeaturesSection from "./../../components/FeaturesSection"
+
 import imageHeader from "./../../images/OFFICE.jpeg"
 
 import DRCimage from "./../../images/DRC.jpeg"
 import Machine from "./../../images/MACHINE2.jpeg"
+
+const features = [
+  {
+    name: "Our Solution",
+    description:
+      "Our solution enables healthcare providers to procure transparently and efficiently via our one-stop platform for medical equipment and supplies. Our platform, which features thousands of medical products, connects high-quality, pre-selected manufacturers/suppliers, who store their products in our fulfillment centers, with African healthcare providers.",
+  },
+  {
+    name: "De-risking supply",
+    description:
+      "To make quality health care accessible and affordable in Africa through our procurement solution, which makes sure that hospitals and clinics offer the right medical services that are needed in the region with state-of-the-art medical products.",
+  },
+  {
+    name: "Contingency plans",
+    description:
+      "To become the leading data-driven supplier of medical products and equipment in hard to serve markets.",
+  },
+]
 
 const Story = () => (
   <Layout>
@@ -16,6 +36,7 @@ const Story = () => (
       containerWidth="xl"
       description="In the past 3 years, we have helped more than 500 hospitals, clinics and healthcare providers to procure automatically transparently and efficiently."
     />
+    <FeaturesSection features={features} />
     <div className="bg-white pt-16 lg:py-24">
       <div className="pb-16 bg-midnight-blue rounded-xl shadow-xl lg:mx-auto lg:max-w-6xl lg:pb-0 lg:z-10 lg:relative">
         <div className="lg:grid lg:grid-cols-3 lg:gap-8">

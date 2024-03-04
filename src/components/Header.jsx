@@ -18,26 +18,30 @@ import Button from "./Button"
 import Search from "./Search"
 import Container from "./Container"
 
-const navigation = {
+const NAVIGATION = {
   philosophy: [
-    { name: "Business model", href: "business-model" },
-    { name: "Procurement Optimization", href: "procurement-optimization" },
+    { name: "Business Model", href: "business-model" },
+    { name: "Artificial Intelligence", href: "ai" },
     { name: "Purpose", href: "purpose" },
-    { name: "CSR", href: "socially-responsible-company" },
+    {
+      name: "Corporate Social Responsibility",
+      href: "socially-responsible-company",
+    },
   ],
-  services: [
-    { name: "Establish clinics", href: "/services" },
-    { name: "Maintain clinics", href: "https://client.vieprocure.com" },
+  solutions: [
+    { name: "Procurement Optimization", href: "procurement-optimization" },
+    { name: "Asset Lifestyle Management", href: "asset-lifestyle-management" },
+    { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
-    { name: "Story", href: "story" },
-    { name: "Team", href: "team" },
-    { name: "Investors", href: "investors" },
+    { name: "Our Story", href: "story" },
+    { name: "Our Team", href: "team" },
+    { name: "Our Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
   company: [
-    { name: "Store", href: "https://client.vieprocure.com" },
     { name: "Contact", href: "/contact" },
+    { name: "Careers", href: "/careers" },
   ],
   social: [
     {
@@ -201,17 +205,42 @@ export default function Header({ solid }) {
                 >
                   <div className="bg-white">
                     <Container className="space-y-6 py-12">
-                      <div className="grid grid-cols-2 gap-8 xl:col-span-2">
-                        <div className="md:grid md:grid-cols-2 md:gap-8">
+                      <div className="grid md:grid-cols-10 gap-8">
+                        <div className="md:col-span-8 md:grid md:grid-cols-3 md:gap-8">
                           <div>
                             <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
                               Philosophy
                             </h3>
                             <ul className="mt-8 space-y-4">
-                              {navigation.philosophy.map(item => (
+                              {NAVIGATION.philosophy.map(item => (
                                 <li key={item.name}>
                                   <Link
                                     to={`/philosophy/${item.href}`}
+                                    className="text-base text-gray-500 hover:text-gray-900"
+                                  >
+                                    {item.name}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                          <div>
+                            <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
+                              Solutions
+                            </h3>
+                            <ul className="mt-8 space-y-4">
+                              <li>
+                                <a
+                                  className="text-base text-gray-500 hover:text-gray-900"
+                                  href="https://client.vieprocure.com"
+                                >
+                                  Marketplace
+                                </a>
+                              </li>
+                              {NAVIGATION.solutions.map(item => (
+                                <li key={item.name}>
+                                  <Link
+                                    to={`/solutions/${item.href}`}
                                     className="text-base text-gray-500 hover:text-gray-900"
                                   >
                                     {item.name}
@@ -225,7 +254,7 @@ export default function Header({ solid }) {
                               About
                             </h3>
                             <ul className="mt-8 space-y-4">
-                              {navigation.about.map(item => (
+                              {NAVIGATION.about.map(item => (
                                 <li key={item.name}>
                                   <Link
                                     to={`/about/${item.href}`}
@@ -238,13 +267,13 @@ export default function Header({ solid }) {
                             </ul>
                           </div>
                         </div>
-                        <div className="md:grid md:grid-cols-2 md:gap-8">
+                        <div className="md:grid md:grid-cols-2 md:col-span-2 md:gap-8">
                           <div>
                             <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
                               Company
                             </h3>
                             <ul className="mt-8 space-y-4">
-                              {navigation.company.map(item => (
+                              {NAVIGATION.company.map(item => (
                                 <li key={item.name}>
                                   <Link
                                     to={item.href}
