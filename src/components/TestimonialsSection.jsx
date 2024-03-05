@@ -15,12 +15,6 @@ import Container from "./Container"
 
 const TESTIMONIES = [
   {
-    logo: KFH,
-    location: "King Faisal Hospital, Rwanda",
-    description:
-      "Viebeg has an outstanding customer service and a wide range of products that are delivered almost instantly at very attractive prices.",
-  },
-  {
     logo: Legacy,
     location: "Legacy Clinics, Rwanda",
     description:
