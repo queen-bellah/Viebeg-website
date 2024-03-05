@@ -1,5 +1,5 @@
 import React from "react"
-import ReactPlayer from "react-player"
+import ReactPlayer from "react-player/youtube"
 
 import Container from "../../components/Container"
 import Layout from "./../../components/Layout"
@@ -72,7 +72,10 @@ const Media = () => (
                 <div className="relative text-base mx-auto max-w-prose lg:max-w-none">
                   <figure>
                     <div className="py-4">
-                      <ReactPlayer url="https://youtu.be/-Zk0jZZmz3Y" />
+                      <ReactPlayer
+                        width="100%"
+                        url="https://www.youtube.com/watch?v=-Zk0jZZmz3Yhttps://youtu.be/-Zk0jZZmz3Y"
+                      />
                     </div>
                   </figure>
                 </div>
@@ -204,8 +207,8 @@ const Media = () => (
                   <figure>
                     <div className="py-4">
                       <ReactPlayer
-                        className="max-w-full"
-                        url="https://youtu.be/-Zk0jZZmz3Y"
+                        width="100%"
+                        url="https://www.youtube.com/watch?v=-Zk0jZZmz3Y"
                       />
                     </div>
                   </figure>
