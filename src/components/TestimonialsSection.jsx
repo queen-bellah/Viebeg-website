@@ -7,7 +7,6 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 
-import KFH from "./../images/testimonies/king.png"
 import Legacy from "./../images/testimonies/download.png"
 import Jubilee from "./../images/testimonies/dental.png"
 

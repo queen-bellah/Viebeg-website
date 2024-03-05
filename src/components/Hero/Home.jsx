@@ -8,13 +8,14 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, EffectFade } from "swiper/modules"
 import "swiper/css"
 import "swiper/css/effect-fade"
-import GatsbyImage from "gatsby-plugin-image"
 
 import { TypeAnimation } from "react-type-animation"
 
 import assetLifestyleManagementImage from "./../../images/asset_lifestyle_management.png"
 import consumablesImage from "./../../images/consumables.jpg"
 import bg from "./../../images/bigbg.png"
+import procurementImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
+import financeImage from "./../../images/sol.png"
 
 const SWIPER_DATA = [
   {
@@ -25,7 +26,7 @@ const SWIPER_DATA = [
   },
   {
     id: 2,
-    image: bg,
+    image: procurementImage,
     description: "Our Procurement Optimization",
     href: "/philosophy/procurement-optimization",
   },
@@ -43,7 +44,7 @@ const SWIPER_DATA = [
   },
   {
     id: 5,
-    image: bg,
+    image: financeImage,
     description: "Our Financing Solutions",
     href: "/financing-solutions",
   },
