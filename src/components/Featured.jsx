@@ -16,7 +16,7 @@ const Featured = () => {
     <div>
       <Container className="space-y-12">
         <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">
-          Features Story
+          Featured Stories
         </h2>
 
         <div className="max-w-3xl mx-auto mt-4 px-20 relative">
