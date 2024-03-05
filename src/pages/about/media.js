@@ -10,6 +10,7 @@ import Verbaccino from "./../../images/media/verbacino.png"
 import Podcast1 from "./../../images/media/Podcast1.jpeg"
 import Podcast2 from "./../../images/media/Podcast2.png"
 import Profil from "./../../images/media/Profil.png"
+import Featured from "../../components/Featured"
 
 const Media = () => (
   <Layout>
@@ -202,7 +203,10 @@ const Media = () => (
                 <div className="relative text-base mx-auto max-w-prose lg:max-w-none">
                   <figure>
                     <div className="py-4">
-                      <ReactPlayer url="https://youtu.be/-Zk0jZZmz3Y" />
+                      <ReactPlayer
+                        className="max-w-full"
+                        url="https://youtu.be/-Zk0jZZmz3Y"
+                      />
                     </div>
                   </figure>
                 </div>
@@ -324,6 +328,7 @@ const Media = () => (
             </div>
           </div>
         </div>
+        <Featured />
       </Container>
     </div>
   </Layout>
