@@ -9,8 +9,10 @@ import Logo10 from "./../images/investors/EastAfricaInvestments.png"
 import Logo2 from "./../images/investors/GlobalVentures.png"
 import Logo6 from "./../images/investors/Innovation for Impact.png"
 import Logo4 from "./../images/investors/Norrsken.png"
-import JohonsonLogo from "./../images/logos/partners/johnsonjohnson.jpg"
+import JohonsonLogo from "./../images/investors/j-j-impact-ventures-stacked.svg"
 import SanofiLogo from "./../images/logos/partners/1200px-Sanofi.svg.png"
+import CaptableLogo from "./../images/investors/captable.jpg"
+import FoundersLogo from "./../images/investors/foundersfactoryafrica_logo.jpg"
 
 const sectionItems = [
   {
@@ -56,12 +58,22 @@ const sectionItems = [
   {
     imageUri: JohonsonLogo,
     name: "Johnson & Johnson",
-    website: "https://www.jnj.com/",
+    website: "https://impactventures.jnj.com/",
   },
   {
     imageUri: SanofiLogo,
     name: "Sanofi",
     website: "https://www.sanofi.com/en",
+  },
+  {
+    imageUrl: CaptableLogo,
+    name: "Captable",
+    website: "https://captable.com.b",
+  },
+  {
+    imageUrl: FoundersLogo,
+    name: "Founders Factory Africa",
+    website: "https://www.foundersfactory.africa/",
   },
 ]
 

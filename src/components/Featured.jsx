@@ -11,13 +11,15 @@ import { Timeline } from "react-twitter-widgets"
 
 import Container from "./Container"
 
-const Featured = () => {
+const Featured = ({ title = true }) => {
   return (
     <div>
       <Container className="space-y-12">
-        <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">
-          Featured Stories
-        </h2>
+        {title && (
+          <h2 className="mt-2 block text-2xl leading-8 font-bold tracking-tight text-gray-900 sm:text-3xl text-center">
+            Featured Stories
+          </h2>
+        )}
 
         <div className="max-w-3xl mx-auto mt-4 px-20 relative">
           <div className="swiper-button-prev after:text-dodger-blue md:!left-0"></div>
