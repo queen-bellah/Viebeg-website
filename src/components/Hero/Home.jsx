@@ -14,36 +14,31 @@ import { TypeAnimation } from "react-type-animation"
 import assetLifestyleManagementImage from "./../../images/asset_lifestyle_management.png"
 import consumablesImage from "./../../images/consumables.jpg"
 import bg from "./../../images/bigbg.png"
-import procurementImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
+import procurementImage from "./../../images/procurement_optimization.png"
 import financeImage from "./../../images/sol.png"
 
 const SWIPER_DATA = [
   {
-    id: 1,
     image: consumablesImage,
     description: "Our Consumables",
     href: "https://client.vieprocure.com/main/catalog",
   },
   {
-    id: 2,
     image: procurementImage,
     description: "Our Procurement Optimization",
-    href: "/philosophy/procurement-optimization",
+    href: "/solutions/procurement-optimization",
   },
   {
-    id: 3,
     image: assetLifestyleManagementImage,
     description: "Our Asset Lifecycle Management",
-    href: "/asset-lifestyle-management",
+    href: "solutions/asset-lifestyle-management",
   },
   {
-    id: 4,
     image: bg,
     description: "Our Equipment",
     href: "https://client.vieprocure.com/main/catalog",
   },
   {
-    id: 5,
     image: financeImage,
     description: "Our Financing Solutions",
     href: "/financing-solutions",
@@ -109,13 +104,13 @@ const Home = () => {
             className="h-[300px] mt-16 mx-auto max-w-md md:h-[450px] md:max-w-none md:mx-0 md:mt-0 md:basis-1/2"
             modules={[Autoplay, EffectFade]}
           >
-            {SWIPER_DATA.map(({ id, image, description, href }) => {
+            {SWIPER_DATA.map(({ image, description, href }) => {
               const isExternal = href.includes("http")
               const Component = isExternal ? "a" : Link
 
               return (
                 <SwiperSlide
-                  key={id}
+                  key={description}
                   className="relative p-8 rounded-3xl !flex items-end overflow-hidden after:-z-10 after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-[linear-gradient(180deg,_rgba(0,_0,_0,_0.20)_47.17%,_#1F1F1F_91.17%)]"
                 >
                   <img
