@@ -107,7 +107,7 @@ const Story = () => (
                   <p className="mt-6 text-lg text-white">
                     Viebeg has already established a commercial presence in
                     Kenya, Burundi and the Democratic Republic of the Congo,
-                    serving 500+ customers since the company’s launch. Viebeg is
+                    serving 1000+ customers since the company’s launch. Viebeg is
                     targeting an underserved $4B+ market in East and Central
                     Africa, with the Covid-19 pandemic augmenting the need to
                     strengthen medical supply chains across the region and
