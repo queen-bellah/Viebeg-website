@@ -18,7 +18,7 @@ const NAVIGATION = {
   ],
   about: [
     { name: "Our Story", href: "story" },
-    { name: "Our Team", href: "team" },
+    // { name: "Our Team", href: "team" },
     { name: "Our Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
