@@ -34,7 +34,7 @@ const Story = () => (
       imgUrl={imageHeader}
       title="Our Story"
       containerWidth="xl"
-      description="In the past 3 years, we have helped more than 500 hospitals, clinics and healthcare providers to procure automatically transparently and efficiently."
+      description="In the past 6 years, we have helped more than 1000 hospitals, clinics and healthcare providers to procure automatically transparently and efficiently."
     />
     <FeaturesSection features={features} />
     <div className="bg-white pt-16 lg:py-24">
