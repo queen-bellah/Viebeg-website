@@ -14,7 +14,7 @@ import { TypeAnimation } from "react-type-animation"
 import assetLifestyleManagementImage from "./../../images/asset_lifestyle_management.png"
 import consumablesImage from "./../../images/consumables.jpg"
 import bg from "./../../images/bigbg.png"
-import procurementImage from "./../../images/procurement_optimization.png"
+import procurementImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
 import financeImage from "./../../images/sol.png"
 
 const SWIPER_DATA = [
