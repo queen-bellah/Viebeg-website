@@ -53,7 +53,7 @@ const AssetLifestyle = () => (
       containerWidth="xl"
     />
     <Container>
-      <h2 className="text-black font-bold text-3xl tracking-tight text-center pt-12">
+      <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
         Streamlined Operations through Advanced Automation
       </h2>
     </Container>

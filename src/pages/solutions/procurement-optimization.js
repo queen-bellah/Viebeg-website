@@ -4,25 +4,38 @@ import Layout from "../../components/Layout"
 import Hero from "../../components/Hero/Hero"
 import { SEO } from "../../components/seo"
 import TextBlock from "../../components/TextBlock"
+import FeaturesSection from "../../components/FeaturesSection"
+import Container from "../../components/Container"
+import Button from "../../components/Button"
+import BgImageTextBlock from "../../components/BgImageTextBlock"
 
 import headerImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
-import FeaturesSection from "../../components/FeaturesSection"
+import laptopImage from "./../../images/woman-on-laptop.jpg"
+import laptopImage2 from "./../../images/woman-on-laptop-2.jpg"
 
-const FEATURES = [
+const DEMAND = [
   {
-    name: "Health Demand Prediction",
+    name: "Health Demand Simulation Model",
     description:
-      "By forecasting the health demand in each region and comparing it to the current availability of health services, VIEBEG is providing health care facilities with a valuable tool that identifies the optimal investments in their healthcare infrastructure.",
+      "Harness the power of our Health Demand Simulation Model for accurate health demand prediction. By forecasting health demand in each region, healthcare providers can proactively identify optimal investments in their infrastructure, ensuring the availability of essential medical products and equipment.",
   },
   {
-    name: "De-risking supply",
+    name: "Real-Time Availability",
     description:
-      "Advanced pattern mining, pattern recognition and anomaly detection for early warning systems (outbreaks of disease, civil wars or climate events) and reasoning systems for adaptive autonomous real time decisions",
+      "Our data-driven optimization models guarantee that the right medical products and equipment are always available when needed. Enhance operational efficiency and patient care by eliminating shortages and delays.",
+  },
+]
+
+const QUALITY = [
+  {
+    name: "Aggregate Demand for Quality",
+    description:
+      "VIEBEG Medical increases the quality and affordability of medical products by aggregating demand from our extensive network of 1000+ healthcare providers. Benefit from collective demand to secure high-quality products at competitive prices.",
   },
   {
-    name: "Contingency plans",
+    name: "Streamlined Procurement",
     description:
-      "Our fully automated AI-powered procurement system adapts to highly contextual situations. This means that we use reasoning algorithms, not just pattern learning. AI that can reason about the unprecedented.",
+      "Our platform optimizes the procurement process, ensuring that clinics and hospitals have access to a diverse range of medical products that meet both quality and budgetary requirements.",
   },
 ]
 
@@ -38,7 +51,43 @@ const ProcurementOptimization = () => (
           climate events, to civil unrest, to ultimately deliver live-saving
           health products in challenging environments, just in time."
     />
-    <FeaturesSection features={FEATURES} />
+    <Container>
+      <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
+        Data-Driven Demand Prediction
+      </h2>
+    </Container>
+
+    <FeaturesSection features={DEMAND} row={false} />
+
+    <img src={laptopImage} className="mx-auto" />
+
+    <Container>
+      <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
+        Access to Best Prices Through Aggregated Demand
+      </h2>
+    </Container>
+
+    <FeaturesSection features={QUALITY} row={false} />
+
+    <BgImageTextBlock imageSrc={laptopImage2}>
+      <h2 className="text-2xl md:text-3xl font-bold">
+        Join us in making a difference in healthcare today
+      </h2>
+      <p>
+        Our data-driven platform, fortified by the Health Demand Simulation
+        Model, ensures optimal acquisition of medical equipment and supplies. Be
+        part of a team that guarantees the right products are always available,
+        at the right time, and at the best prices.
+      </p>
+      <p>
+        Harness the power of our Health Demand Simulation Model for accurate
+        prediction of health demand, and join us in proactively identifying
+        optimal investments in healthcare infrastructure.
+      </p>
+      <Button theme="secondary" href="/contact">
+        Contact Us
+      </Button>
+    </BgImageTextBlock>
   </Layout>
 )
 

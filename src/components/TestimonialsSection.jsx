@@ -32,7 +32,7 @@ const TestimonialsSection = () => {
     return (
       <section>
         <Container>
-          <h2 className="text-black font-bold text-3xl tracking-tight text-center mb-12">
+          <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center mb-12">
             Testimonials
           </h2>
 

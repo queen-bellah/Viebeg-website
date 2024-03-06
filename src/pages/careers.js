@@ -41,7 +41,7 @@ const Careers = () => (
     <TextBlock text="At Viebeg Medical, we're on a mission to revolutionize healthcare accessibility and quality in Africa. Join our community of passionate individuals dedicated to making a difference in people's lives. Explore rewarding career opportunities with us!" />
 
     <Container>
-      <h2 className="text-black font-bold text-3xl tracking-tight text-center pt-12">
+      <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
         Why Viebeg Medical?
       </h2>
     </Container>

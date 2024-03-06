@@ -60,7 +60,7 @@ const FinancingSolutions = () => (
       containerWidth="xl"
     />
     <Container>
-      <h2 className="text-black font-bold text-3xl tracking-tight text-center pt-12">
+      <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
         Data-Driven Financing Excellence
       </h2>
     </Container>
