@@ -9,7 +9,10 @@ const NAVIGATION = {
     { name: "Business model", href: "business-model" },
     { name: "Artifical Intelligence", href: "ai" },
     { name: "Purpose", href: "purpose" },
-    { name: "CSR", href: "socially-responsible-company" },
+    {
+      name: "CSR",
+      href: "corporate-social-responsibility",
+    },
   ],
   solutions: [
     { name: "Procurement Optimization", href: "procurement-optimization" },

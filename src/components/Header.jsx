@@ -24,8 +24,8 @@ const NAVIGATION = {
     { name: "Artificial Intelligence", href: "ai" },
     { name: "Purpose", href: "purpose" },
     {
-      name: "Corporate Social Responsibility",
-      href: "socially-responsible-company",
+      name: "CSR",
+      href: "corporate-social-responsibility",
     },
   ],
   solutions: [

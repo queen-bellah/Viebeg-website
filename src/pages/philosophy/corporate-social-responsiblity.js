@@ -1,8 +1,8 @@
 import React from "react"
 
-import Layout from "./../../components/Layout"
+import Layout from "../../components/Layout"
 import Header from "../../components/Hero/Hero"
-import { SEO } from "./../../components/seo"
+import { SEO } from "../../components/seo"
 import imgeHeader from "./../../images/CSR2.jpeg"
 
 import CSR from "./../../images/CSR2.jpeg"
@@ -125,4 +125,4 @@ const SRC = () => (
 
 export default SRC
 
-export const Head = () => <SEO title="Socially Responsible Company" />
+export const Head = () => <SEO title="Corporate Social Responsiblity" />

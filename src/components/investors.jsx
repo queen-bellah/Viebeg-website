@@ -66,12 +66,12 @@ const sectionItems = [
     website: "https://www.sanofi.com/en",
   },
   {
-    imageUrl: CaptableLogo,
+    imageUri: CaptableLogo,
     name: "Captable",
-    website: "https://captable.com.b",
+    website: "https://captable.com.br",
   },
   {
-    imageUrl: FoundersLogo,
+    imageUri: FoundersLogo,
     name: "Founders Factory Africa",
     website: "https://www.foundersfactory.africa/",
   },
