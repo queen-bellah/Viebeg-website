@@ -44,12 +44,10 @@ const ProcurementOptimization = () => (
     <Hero
       imgUrl={headerImage}
       title="Procurement Optimization"
-      description="We are building AI that puts an end to preventable deaths in Africa"
+      description="we seamlessly integrate innovation and efficiency to redefine healthcare procurement"
     />
     <TextBlock
-      text="We build AI to anticipate shocks of all kinds, from supply shocks to
-          climate events, to civil unrest, to ultimately deliver live-saving
-          health products in challenging environments, just in time."
+      text="Our data-driven procurement platform, fortified by the Health Demand Simulation Model, is designed to de-risk and optimize the acquisition of medical equipment and supplies."
     />
     <Container>
       <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
