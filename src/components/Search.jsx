@@ -34,14 +34,18 @@ const PAGES = [
 
 const Search = ({ isOpen, setIsOpen }) => {
   const [query, setQuery] = useState(null)
-  const [results, setResults] = useState()
+  const [results, setResults] = useState([])
 
   const changeHandler = e => {
     setQuery(e.target.value.toLowerCase())
     setResults(PAGES.filter(page => page.name.toLowerCase().includes(query)))
   }
 
-  useEffect(() => {}, [query])
+  useEffect(() => {
+    if (query === "") {
+      setResults([])
+    }
+  }, [query])
 
   return (
     <Transition appear show={isOpen} as={Fragment}>
@@ -80,7 +84,7 @@ const Search = ({ isOpen, setIsOpen }) => {
 
             <p className="mt-8 text-2xl font-medium">Results:</p>
             <ul>
-              {results.length < 0 && <li>No results found</li>}
+              {results.length < 1 && <li className="mt-2">No results found</li>}
               {results?.map(result => (
                 <li key={result.href}>
                   <Link
