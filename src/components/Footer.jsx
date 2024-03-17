@@ -11,7 +11,7 @@ const NAVIGATION = {
     { name: "Purpose", href: "purpose" },
     {
       name: "CSR",
-      href: "corporate-social-responsibility",
+      href: "corporate-social-responsiblity",
     },
   ],
   solutions: [
