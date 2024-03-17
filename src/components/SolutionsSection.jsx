@@ -15,7 +15,7 @@ const solutionData = {
       <p>
         Market access: Our manufacturers and suppliers can directly sell to our
         huge network of hospitals, clinics, pharmacies, doctors and healthcare
-        providers in Kenya, Rwanda, Burundi and DRC.
+        providers in Kenya, Rwanda and DRC.
       </p>
       <p>
         Time-saving: One-stop-shop for medical supplies (no need to procure from
