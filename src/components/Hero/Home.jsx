@@ -88,7 +88,7 @@ const Home = () => {
               {/* <Button>
                 View demo <PlayIcon height={20} className="opacity-80" />
               </Button> */}
-              <p className="text-lg max-w-md text-gray-600">
+              <p className="text-lg max-w-md text-gray-600 font-medium">
                 A data-driven procurement platform that makes medical supplies
                 accessible and affordable
               </p>
