@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useEffect, useState } from "react"
 import {
   PhoneIcon,
   MailIcon,
@@ -15,6 +15,31 @@ import Logo from "./../images/logo-white.png"
 import companyDetails from "../../companyDetails"
 
 export default function ContactForm() {
+  const [subject, setSubject] = useState("Enquiry")
+  const [message, setMessage] = useState("")
+  const [mailto, setMailto] = useState("")
+
+  const handleChangeSubject = e => {
+    setSubject(e.target.value)
+  }
+
+  const handleChangeMessage = e => {
+    setMessage(e.target.value)
+  }
+
+  useEffect(() => {
+    const subModified = subject || subject.replace(" ", "+")
+    const messageModified = message || message.replace(" ", "+")
+
+    setMailto(
+      [
+        "mailto:sales@viebeg.com",
+        `?subject=${subModified}`,
+        `&body=${messageModified}`,
+      ].join(""),
+    )
+  }, [subject, message])
+
   return (
     <div>
       <Container className="relative">
@@ -206,7 +231,7 @@ export default function ContactForm() {
                 method="POST"
                 className="mt-6 grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8"
               >
-                <div className="sm:col-span-2">
+                {/* <div className="sm:col-span-2">
                   <label
                     htmlFor="subject"
                     className="block text-sm font-medium text-gray-900"
@@ -221,7 +246,7 @@ export default function ContactForm() {
                       className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border-gray-300 rounded-md"
                     />
                   </div>
-                </div>
+                </div> */}
                 <div className="sm:col-span-2">
                   <label
                     htmlFor="subject"
@@ -234,6 +259,7 @@ export default function ContactForm() {
                       type="text"
                       name="subject"
                       id="subject"
+                      onChange={handleChangeSubject}
                       className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border-gray-300 rounded-md"
                     />
                   </div>
@@ -255,6 +281,7 @@ export default function ContactForm() {
                       id="message"
                       name="message"
                       rows={4}
+                      onChange={handleChangeMessage}
                       className="py-3 px-4 block w-full shadow-sm text-gray-900 focus:ring-midnight-blue focus:border-midnight-blue border border-gray-300 rounded-md"
                       aria-describedby="message-max"
                       defaultValue={""}
@@ -262,9 +289,10 @@ export default function ContactForm() {
                   </div>
                 </div>
                 <div className="sm:col-span-2 sm:flex">
-                  <Button className="mt-2" element="button" type="submit">
+                  <Button className="mt-2" element="a" href={mailto}>
                     Submit
                   </Button>
+                  {mailto}
                 </div>
               </form>
             </div>
