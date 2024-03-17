@@ -11,7 +11,6 @@ import Logo6 from "./../images/investors/Innovation for Impact.png"
 import Logo4 from "./../images/investors/Norrsken.png"
 import JohonsonLogo from "./../images/investors/j-j-impact-ventures-stacked.svg"
 import SanofiLogo from "./../images/logos/partners/1200px-Sanofi.svg.png"
-import CaptableLogo from "./../images/investors/captable.jpg"
 import FoundersLogo from "./../images/investors/foundersfactoryafrica_logo.jpg"
 import wahalaLogo from "./../images/investors/Wahala Ventures.jpeg"
 
