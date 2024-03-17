@@ -1,6 +1,7 @@
 import React from "react"
 import Container from "../Container"
 import clsx from "clsx"
+import { navigate } from "gatsby"
 
 const SIZES = {
   xl: "max-w-3xl",
@@ -22,6 +23,13 @@ export default function Hero({
           <div className="absolute inset-0 bg-gradient-to-b from-midnight-blue-950/40 to-midnight-blue-950/80 mix-blend-multiply" />
         </div>
         <div className="relative max-w-7xl mx-auto pb-16 pt-40 md:pb-24 md:pt-52 lg:pb-32 lg:pt-80 xl:pb-36 xl:pt-96">
+          <button
+            onClick={() => navigate(-1)}
+            className="text-white underline text-sm"
+          >
+            Go back
+          </button>
+
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             {title}
           </h1>

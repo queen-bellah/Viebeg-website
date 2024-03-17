@@ -1,6 +1,7 @@
 import React from "react"
 import { ArrowDownIcon } from "@heroicons/react/outline"
 import Container from "../Container"
+import { navigate } from "gatsby"
 
 export default function fullScreen({ imgUrl, title, description }) {
   return (
@@ -15,7 +16,14 @@ export default function fullScreen({ imgUrl, title, description }) {
             />
             <div className="absolute inset-0 bg-midnight-blue mix-blend-multiply opacity-60" />
           </div>
+
           <div className="relative max-w-7xl mx-auto py-24 px-4 sm:py-44">
+            <button
+              onClick={() => navigate(-1)}
+              className="text-white underline text-sm"
+            >
+              Go back
+            </button>
             <h1 className="lg:max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-5xl">
               {title}
             </h1>
