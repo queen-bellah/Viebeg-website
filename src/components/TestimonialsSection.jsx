@@ -17,7 +17,7 @@ const TESTIMONIES = [
     logo: Legacy,
     location: "Legacy Clinics, Rwanda",
     description:
-      "We have been working with Viebeg for long time and are amazed by its efficient operations and the flexibility of its team.",
+      "We have been working with Viebeg for a long time and are amazed by its efficient operations and the flexibility of its team.",
   },
   {
     logo: Jubilee,
