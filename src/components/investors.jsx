@@ -13,6 +13,7 @@ import JohonsonLogo from "./../images/investors/j-j-impact-ventures-stacked.svg"
 import SanofiLogo from "./../images/logos/partners/1200px-Sanofi.svg.png"
 import CaptableLogo from "./../images/investors/captable.jpg"
 import FoundersLogo from "./../images/investors/foundersfactoryafrica_logo.jpg"
+import wahalaLogo from "./../images/investors/Wahala Ventures.jpeg"
 
 const sectionItems = [
   {
@@ -66,9 +67,8 @@ const sectionItems = [
     website: "https://www.sanofi.com/en",
   },
   {
-    imageUri: CaptableLogo,
-    name: "Captable",
-    website: "https://captable.com.br",
+    imageUri: wahalaLogo,
+    name: "Wahala",
   },
   {
     imageUri: FoundersLogo,
