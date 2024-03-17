@@ -84,11 +84,15 @@ const Home = () => {
                 />
               </div>
             </div>
-            {/* <div className="text-center md:text-left">
-              <Button>
+            <div className="text-center md:text-left">
+              {/* <Button>
                 View demo <PlayIcon height={20} className="opacity-80" />
-              </Button>
-            </div> */}
+              </Button> */}
+              <p className="text-lg max-w-md text-gray-600">
+                A data-driven procurement platform that makes medical supplies
+                accessible and affordable
+              </p>
+            </div>
           </div>
 
           <Swiper
