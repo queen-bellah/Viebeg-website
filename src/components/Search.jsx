@@ -22,6 +22,12 @@ const PAGES = [
   {
     name: "Asset Lifestyle Management",
     href: "/solutions/asset-lifestyle-management",
+    keywords: [
+      "installation and calibration",
+      "advanced automation",
+      "breakdown mantainence",
+      "biomedical engineering",
+    ],
   },
   { name: "Financing Solutions", href: "/solutions/financing-solutions" },
 
@@ -38,7 +44,12 @@ const Search = ({ isOpen, setIsOpen }) => {
 
   const changeHandler = e => {
     setQuery(e.target.value.toLowerCase())
-    setResults(PAGES.filter(page => page.name.toLowerCase().includes(query)))
+    setResults(
+      PAGES.filter(
+        page =>
+          page.name.toLowerCase().includes(query) || page.href.includes(query),
+      ),
+    )
   }
 
   useEffect(() => {
