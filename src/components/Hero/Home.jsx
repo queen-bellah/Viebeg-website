@@ -64,15 +64,15 @@ const Home = () => {
                 <TypeAnimation
                   sequence={[
                     "of Healthcare in Africa",
-                    500,
+                    1000,
                     "with AI Analytics",
-                    500,
+                    1000,
                     "with Data-Driven Solutions",
-                    500,
+                    1000,
                     "with Health Equity",
-                    500,
+                    1000,
                     "with Cutting-Edge Technologies",
-                    500,
+                    1000,
                   ]}
                   style={{
                     fontSize: "1.5em",
