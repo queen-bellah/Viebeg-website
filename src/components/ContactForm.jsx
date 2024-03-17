@@ -292,7 +292,6 @@ export default function ContactForm() {
                   <Button className="mt-2" element="a" href={mailto}>
                     Submit
                   </Button>
-                  {mailto}
                 </div>
               </form>
             </div>
