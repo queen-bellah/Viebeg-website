@@ -10,7 +10,7 @@ import Container from "./Container"
 
 import { SOCIALS } from "./Footer"
 
-import Logo from "./../images/logo-white.png"
+import Logo from "./../images/viebeg.svg"
 
 import companyDetails from "../../companyDetails"
 
@@ -148,7 +148,7 @@ export default function ContactForm() {
                   </defs>
                 </svg>
               </div>
-              <img src={Logo} className="h-8 w-auto sm:h-10 " />
+              <img src={Logo} className="h-10 w-auto sm:h-16 " />
 
               <p className="mt-6 text-base text-indigo-50 max-w-3xl">
                 Contact us to learn more about how we make medical supplies
