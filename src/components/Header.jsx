@@ -128,7 +128,7 @@ export default function Header({ solid }) {
       )}
     >
       <Search isOpen={isOpen} setIsOpen={setIsOpen} />
-      <Container className={clsx(isOpen && "h-screen overflow-y-scroll")}>
+      <Container>
         <Popover className="relative">
           {({ open }) => (
             <>
@@ -204,7 +204,12 @@ export default function Header({ solid }) {
                   className="absolute z-10 inset-x-0 transform -translate-x-1/2 left-1/2 shadow-lg w-screen"
                 >
                   <div className="bg-white">
-                    <Container className="space-y-6 py-12">
+                    <Container
+                      className={clsx(
+                        open && "h-screen overflow-y-scroll",
+                        "space-y-6 py-12",
+                      )}
+                    >
                       <div className="grid md:grid-cols-10 gap-8">
                         <div className="md:col-span-8 md:grid md:grid-cols-3 md:gap-8">
                           <div>
