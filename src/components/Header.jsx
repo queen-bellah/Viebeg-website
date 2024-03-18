@@ -206,7 +206,7 @@ export default function Header({ solid }) {
                   <div className="bg-white">
                     <Container
                       className={clsx(
-                        open && "h-screen overflow-y-scroll",
+                        open && "h-screen overflow-y-auto md:h-auto",
                         "space-y-6 py-12",
                       )}
                     >
