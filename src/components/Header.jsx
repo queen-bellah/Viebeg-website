@@ -128,7 +128,7 @@ export default function Header({ solid }) {
       )}
     >
       <Search isOpen={isOpen} setIsOpen={setIsOpen} />
-      <Container>
+      <Container className={clsx(isOpen && "h-screen overflow-y-scroll")}>
         <Popover className="relative">
           {({ open }) => (
             <>
@@ -224,7 +224,7 @@ export default function Header({ solid }) {
                               ))}
                             </ul>
                           </div>
-                          <div>
+                          <div className="mt-12 md:mt-0">
                             <h3 className="text-sm font-semibold text-gray-700 tracking-wider uppercase">
                               Solutions
                             </h3>
