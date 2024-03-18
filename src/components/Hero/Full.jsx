@@ -7,7 +7,13 @@ export default function fullScreen({ imgUrl, title, description }) {
   return (
     <div>
       <div className="pt-10 bg-gray-900 sm:pt-16 py-12 lg:py-0.5 lg:pt-8 lg:pb-14">
-        <Container>
+        <Container className="relative">
+          <button
+            onClick={() => navigate(-1)}
+            className="text-white text-lg hover:underline font-medium absolute top-28 z-10"
+          >
+            &#8592; Go back
+          </button>
           <div className="absolute inset-0">
             <img
               className="h-full w-full object-cover"
@@ -18,12 +24,6 @@ export default function fullScreen({ imgUrl, title, description }) {
           </div>
 
           <div className="relative max-w-7xl mx-auto py-24 px-4 sm:py-44">
-            <button
-              onClick={() => navigate(-1)}
-              className="text-white underline text-sm"
-            >
-              Go back
-            </button>
             <h1 className="lg:max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-5xl">
               {title}
             </h1>
