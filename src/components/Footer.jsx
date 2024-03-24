@@ -16,7 +16,7 @@ const NAVIGATION = {
   ],
   solutions: [
     { name: "Procurement Optimization", href: "procurement-optimization" },
-    { name: "Asset Lifestyle Management", href: "asset-lifestyle-management" },
+    { name: "Asset Lifecycle Management", href: "asset-lifecycle-management" },
     { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
@@ -164,9 +164,6 @@ export default function Footer() {
                       </li>
                     ))}
                   </ul>
-                </div>
-                <div className="col-span-2">
-                  <NewsletterForm />
                 </div>
               </div>
             </div>

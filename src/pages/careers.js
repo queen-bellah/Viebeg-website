@@ -59,9 +59,9 @@ const Careers = () => (
           resume to{" "}
           <a
             className="text-midnight-blue font-medium hover:opacity-80"
-            href="mailto:careers@viebeg.com"
+            href="mailto:hr@viebeg.com"
           >
-            careers@viebeg.com
+            hr@viebeg.com
           </a>
           .
         </p>

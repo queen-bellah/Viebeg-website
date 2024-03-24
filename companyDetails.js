@@ -19,7 +19,7 @@ const companyDetails = {
     },
     {
       location: "DRC",
-      telephone: "+243 099 990 6818",
+      telephone: "+243 999 906 818",
       email: "office.drc@viebeg.com",
       address: [
         "Bukavu",

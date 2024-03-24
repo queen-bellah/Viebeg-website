@@ -45,7 +45,7 @@ const IndexPage = () => (
         </ContentBlock>
 
         <TestimonialsSection />
-        <LogoSection title="Join our 600+ customers" images={CUSTOMER_LOGOS} />
+        <LogoSection title="Join our 1000+ customers" images={CUSTOMER_LOGOS} />
         <StatisticsSection />
         <SolutionsSection />
         <Featured />

@@ -1,14 +1,14 @@
 import React from "react"
 
-import Layout from "./../../components/Layout"
-import Hero from "./../../components/Hero/Hero"
-import { SEO } from "./../../components/seo"
+import Layout from "../../components/Layout"
+import Hero from "../../components/Hero/Hero"
+import { SEO } from "../../components/seo"
 import BgImageTextBlock from "../../components/BgImageTextBlock"
 import Container from "../../components/Container"
 import FeaturesSection from "../../components/FeaturesSection"
 import Button from "../../components/Button"
 
-import headerImage from "./../../images/asset_lifestyle_management.png"
+import headerImage from "./../../images/asset_lifecycle_management.png"
 import Optimizing from "./../../images/francisco-venancio-M4Xloxsg0Gw-unsplash.jpg"
 
 const AUTOMATION = [
@@ -44,11 +44,11 @@ const AUTOMATION = [
   },
 ]
 
-const AssetLifestyle = () => (
+const AssetLifecycle = () => (
   <Layout>
     <Hero
       imgUrl={headerImage}
-      title="Asset Lifestyle Management"
+      title="Asset Lifecycle Management"
       description="Explore the capabilities of our Asset Lifecycle Management system"
       containerWidth="xl"
     />
@@ -83,6 +83,6 @@ const AssetLifestyle = () => (
   </Layout>
 )
 
-export default AssetLifestyle
+export default AssetLifecycle
 
-export const Head = () => <SEO title="Asset Lifestyle Management" />
+export const Head = () => <SEO title="Asset Lifecycle Management" />

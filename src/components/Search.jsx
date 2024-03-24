@@ -20,8 +20,8 @@ const PAGES = [
     href: "/solutions/procurement-optimization",
   },
   {
-    name: "Asset Lifestyle Management",
-    href: "/solutions/asset-lifestyle-management",
+    name: "Asset Lifecycle Management",
+    href: "/solutions/asset-lifecycle-management",
     keywords: [
       "installation and calibration",
       "advanced automation",

@@ -30,7 +30,7 @@ const NAVIGATION = {
   ],
   solutions: [
     { name: "Procurement Optimization", href: "procurement-optimization" },
-    { name: "Asset Lifestyle Management", href: "asset-lifestyle-management" },
+    { name: "Asset Lifecycle Management", href: "asset-lifecycle-management" },
     { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
@@ -141,7 +141,7 @@ export default function Header({ solid }) {
               >
                 <Link to="/">
                   <img
-                    className="w-36"
+                    className="w-28 md:w-36"
                     height={51}
                     width={171}
                     src={Logo}
@@ -150,7 +150,7 @@ export default function Header({ solid }) {
                 </Link>
 
                 <div className="flex gap-x-6 md:items-center">
-                  <div className="hidden md:flex gap-2">
+                  <div className="flex gap-2">
                     <Button
                       element="a"
                       href="https://client.vieprocure.com/main/catalog"
@@ -158,6 +158,7 @@ export default function Header({ solid }) {
                       Shop now
                     </Button>
                     <Button
+                      className="hidden md:inline-block"
                       element="a"
                       href="https://client.vieprocure.com/auth/sign-up"
                       theme="secondary"

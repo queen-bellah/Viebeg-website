@@ -1,7 +1,7 @@
 import React from "react"
 
 import sol from "./../images/sol.png"
-import assetLifestyleManagementImage from "./../images/asset_lifestyle_management.png"
+import assetLifecycleManagementImage from "./../images/asset_lifecycle_management.png"
 import marketplaceMockupImage from "./../images/marketplace_mockup.png"
 import procurementImage from "./../images/procurement_optimization.png"
 
@@ -50,7 +50,7 @@ const solutionData1 = {
 
 const solutionData2 = {
   image: {
-    src: assetLifestyleManagementImage,
+    src: assetLifecycleManagementImage,
     style: { objectFit: "contain" },
   },
   title: "Asset Lifecycle Management",
@@ -68,7 +68,7 @@ const solutionData2 = {
       </p>
     </>
   ),
-  link: { children: "Read More", to: "/solutions/asset-lifestyle-management" },
+  link: { children: "Read More", to: "/solutions/asset-lifecycle-management" },
 }
 
 const solutionData3 = {

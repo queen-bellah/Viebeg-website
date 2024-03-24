@@ -11,7 +11,7 @@ import "swiper/css/effect-fade"
 
 import { TypeAnimation } from "react-type-animation"
 
-import assetLifestyleManagementImage from "./../../images/asset_lifestyle_management.png"
+import assetLifecycleManagementImage from "./../../images/asset_lifecycle_management.png"
 import consumablesImage from "./../../images/consumables.jpg"
 import bg from "./../../images/bigbg.png"
 import procurementImage from "./../../images/joshua-mayo-MCIm2A6hLXs-unsplash.jpg"
@@ -29,9 +29,9 @@ const SWIPER_DATA = [
     href: "/solutions/procurement-optimization",
   },
   {
-    image: assetLifestyleManagementImage,
+    image: assetLifecycleManagementImage,
     description: "Our Asset Lifecycle Management",
-    href: "solutions/asset-lifestyle-management",
+    href: "solutions/asset-lifecycle-management",
   },
   {
     image: bg,
