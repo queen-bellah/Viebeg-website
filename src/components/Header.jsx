@@ -155,7 +155,7 @@ export default function Header({ solid }) {
                       element="a"
                       href="https://client.vieprocure.com/main/catalog"
                     >
-                      Shop now
+                      Shop <span className="hidden sm:inline-block">now</span>
                     </Button>
                     <Button
                       className="hidden md:inline-block"

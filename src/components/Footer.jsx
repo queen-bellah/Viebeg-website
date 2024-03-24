@@ -2,7 +2,6 @@ import React from "react"
 import { Link } from "gatsby"
 
 import Container from "./Container"
-import NewsletterForm from "./NewsletterForm"
 
 const NAVIGATION = {
   philosophy: [
@@ -131,7 +130,7 @@ export default function Footer() {
               </div>
 
               <div className="md:col-span-6 md:grid md:grid-cols-4 md:gap-8">
-                <div className="col-span-1">
+                <div>
                   <h3 className="text-sm font-medium text-white tracking-wider uppercase">
                     About Us
                   </h3>
