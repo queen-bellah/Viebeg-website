@@ -55,7 +55,7 @@ export const SOCIALS = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/viebeg.technologies",
+    href: "https://www.instagram.com/viebegmedical",
     icon: props => (
       <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
         <path
