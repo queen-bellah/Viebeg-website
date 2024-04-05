@@ -41,7 +41,7 @@ const SWIPER_DATA = [
   {
     image: financeImage,
     description: "Our Financing Solutions",
-    href: "/financing-solutions",
+    href: "/solutions/financing-solutions",
   },
 ]
 
