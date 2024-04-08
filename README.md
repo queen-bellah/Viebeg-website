@@ -15,5 +15,5 @@ npm i
 Run locally
 
 ```
-npm run dev
+npm run develop
 ```
