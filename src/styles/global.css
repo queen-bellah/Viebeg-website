@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  --swiper-theme-color: #1ab3f1;
+}
+
+h1 {
+  @apply text-2xl;
+}
+h2 {
+  @apply text-xl;
+}
+h3 {
+  @apply text-lg;
+}
+
+.laptop-container {
+  width: 100%;
+  max-width: 850px;
+  height: 513px;
+  position: relative;
+  background-size: contain;
+  margin: 30px auto 0;
+}
+
+@media only screen and (max-width: 1600px) {
+  .laptop-container {
+    margin: 10px auto 0;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1200px) {
+  .laptop-container {
+    max-width: 750px;
+    height: 452px;
+  }
+}
+.laptop-container .screenshot {
+  width: 68%;
+  height: 70%;
+  position: absolute;
+  top: 5.5%;
+  left: 16%;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.focus-styles {
+  @apply focus:outline-none focus:ring-2 focus:ring-offset-2 ring-gray-200;
+}
