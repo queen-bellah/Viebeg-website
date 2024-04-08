@@ -93,7 +93,7 @@ const SRC = () => (
         </div>
       </div>
     </div>
-    <div className="relative bg-indigo-800 flex justify-center flex-col h-screen">
+    <div className="relative bg-indigo-800 flex justify-center flex-col min-h-screen">
       <div className="absolute inset-0">
         <img className="w-full h-full object-cover" src={CSR1} alt="" />
         <div
