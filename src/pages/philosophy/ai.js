@@ -1,108 +1,72 @@
 import React from "react"
-import { Link } from "gatsby"
-import ReactPlayer from "react-player"
 
-import Layout from "./../../components/layout"
-import Header from "./../../components/headers/with-image"
-import SEO from "./../../components/seo"
-import { CheckIcon } from '@heroicons/react/outline'
-import headerImage from './../../images/AI2.jpg'
+import Layout from "../../components/Layout"
+import Hero from "../../components/Hero/Hero"
+import { SEO } from "../../components/seo"
+import BgImageTextBlock from "../../components/BgImageTextBlock"
+import FeaturesSection from "../../components/FeaturesSection"
+import TextBlock from "../../components/TextBlock"
 
-const features = [
+import headerImage from "./../../images/ai.gif"
+import Optimizing from "./../../images/francisco-venancio-M4Xloxsg0Gw-unsplash.jpg"
+import Button from "../../components/Button"
+
+const FEATURES = [
   {
-    name: 'Autonomous supply',
-    description: 'We collect data via our inventory management software and our online marketplace that are included in all our shipped products and through our automated solution, make sure that for each product, sufficient minimum quantities are always available at the hospital.',
+    name: "Our Service",
+    description:
+      "Viebeg offers a data-driven B2B procurement platform, VieProcure, which optimizes and de-risks the procurement of medical equipment and supplies. Our Health Demand Simulation Model (HDSM) assesses healthcare needs based on demographic and public health data, enabling informed decision-making. We provide a comprehensive range of medical products online, facilitating transparent and efficient procurement processes.",
   },
   {
-    name: 'De-risking supply',
-    description: 'Advanced pattern mining, pattern recognition and anomaly detection for early warning systems (outbreaks of disease, civil wars or climate events) and reasoning systems for adaptive autonomous real time decisions',
+    name: "Distinctive Unique Factors",
+    description:
+      "Unlike traditional suppliers, our platform connects healthcare providers directly to suppliers and manufacturers, streamlining procurement and reducing inefficiencies. The integration of AI-driven predictive analytics sets us apart, allowing us to forecast profitability and credit scores, enabling informed lending decisions for equipment financing.",
   },
   {
-    name: 'Contingency plans',
-    description: 'Our fully automated AI-powered procurement system adapts to highly contextual situations. This means that we use reasoning algorithms, not just pattern learning. AI that can reason about the unprecedented.',
+    name: "Impact and Benefits",
+    description:
+      "Viebeg's solutions enhance accessibility, affordability, and quality of healthcare. By offering lower prices, financing options, and better inventory management, we empower healthcare facilities to reach more patients with improved services, ultimately reducing disease burdens and increasing profitability.",
   },
-  
+  {
+    name: "Current Scale",
+    description:
+      "Over the past two years, Viebeg has served over 1000 healthcare providers across Rwanda, Kenya, and the Democratic Republic of Congo, impacting an estimated 2 million individuals. Our HDSM covers 3500+ health facilities, aiding targeted infrastructure improvements and informed lending decisions.",
+  },
 ]
 
-const IndexPage = () => (
+const AI = () => (
   <Layout>
-    <SEO title="Home" />
-    <Header
+    <Hero
       imgUrl={headerImage}
       title="Artificial Intelligence"
       description="We are building AI that puts an end to preventable deaths in Africa"
+      containerWidth="xl"
     />
-    <div className="relative py-16 bg-blue-50 text-center overflow-hidden">
-      
-      <div className="relative px-4 sm:px-6 lg:px-8">
-        
-        <div className="mt-6 prose prose-indigo prose-lg text-gray-500 mx-auto">
-          <p>
-          We build AI to anticipate shocks of all kinds, from supply shocks to climate events, to civil unrest, to ultimately deliver live-saving health products in challenging environments, just in time. 
-          </p>
-          <center>
-            <ReactPlayer
-              url="https://youtu.be/XPaxANkTMdE"
-            />
-            {/* <figcaption>Sagittis scelerisque nulla cursus in enim consectetur quam.</figcaption> */}
-          </center>
-          
-        </div>
-      </div>
-    </div>
-    <div className="bg-white relative overflow-hidden">
-      
-    <div className="hidden lg:block lg:absolute lg:inset-y-0 lg:h-full lg:w-full">
-        <div className="relative h-full text-lg max-w-prose mx-auto" aria-hidden="true">
-          <svg
-            className="absolute top-12 left-full transform translate-x-32"
-            width={404}
-            height={384}
-            fill="none"
-            viewBox="0 0 404 384"
-          >
-          </svg>
-          <svg
-            className="absolute top-1/2 right-full transform -translate-y-1/2 -translate-x-32"
-            width={404}
-            height={384}
-            fill="none"
-            viewBox="0 0 404 384"
-          >
-            <defs>
-              <pattern
-                id="f210dbf6-a58d-4871-961e-36d5016a0f49"
-                x={0}
-                y={0}
-                width={20}
-                height={20}
-                patternUnits="userSpaceOnUse"
-              >
-                <rect x={0} y={0} width={4} height={4} className="text-indigo-200" fill="currentColor" />
-              </pattern>
-            </defs>
-            <rect width={404} height={384} fill="url(#f210dbf6-a58d-4871-961e-36d5016a0f49)" />
-          </svg>
-        </div>
-      </div>
-      <div className="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:py-16 lg:px-8">
-          {features.map((feature) => (
-              <div key={feature.name} className="lg:grid lg:grid-cols-5 lg:gap-x-8 py-8"> 
-                <div className="text-right mr-4 lg:col-span-2">
-                  <p className="text-lg uppercase font-medium text-primary after:bg-gray-900 ">{feature.name}</p>
-                  <hr className="inline-block bg-primary border-0 h-1 w-24 md:w-24" />
-                </div>
-                <div className="lg:mt-0 lg:col-span-3">
-                  <p className="text-lg text-gray-500">
-                    {feature.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-        
-      </div>
-    </div>
+
+    <TextBlock text="Every year, millions of lives in Africa are lost due to easily treatable diseases, aggravated by inadequate medical care availability. At Viebeg Medical, we address the multi-dimensional health challenges faced in our target markets. We provide innovative solutions that leverage artificial intelligence (AI) to revolutionize healthcare procurement, accessibility, and quality." />
+
+    <FeaturesSection features={FEATURES} />
+
+    <BgImageTextBlock imageSrc={Optimizing}>
+      <h2 className="text-2xl md:text-3xl font-bold">
+        Join Us in Shaping the Future of Healthcare AI
+      </h2>
+      <p>
+        At VIEBEG MEDICAL, we build AI to anticipate shocks of all kinds, from
+        supply shocks to climate events, to civil unrest, to ultimately deliver
+        live-saving health products in challenging environments, just in time.
+      </p>
+      <p>
+        Partner with us and embark on a journey where data-driven excellence
+        meets innovative healthcare solutions.
+      </p>
+      <Button theme="secondary" href="/contact">
+        Contact Us
+      </Button>{" "}
+    </BgImageTextBlock>
   </Layout>
 )
 
-export default IndexPage
+export default AI
+
+export const Head = () => <SEO title="AI" />
