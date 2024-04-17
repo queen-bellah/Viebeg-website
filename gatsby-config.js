@@ -12,11 +12,6 @@ module.exports = {
     "gatsby-plugin-sharp",
     "gatsby-transformer-sharp",
     "gatsby-plugin-offline",
-    {
-      resolve: "gatsby-plugin-manifest",
-      options: {
-        icon: "src/images/favicon.png", // This path is relative to the root of the site.
-      },
-    },
+    
   ],
 }
