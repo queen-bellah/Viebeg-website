@@ -3,7 +3,8 @@
 Clone repo
 
 ```
-git clone https://github.com/faizanje/Viebegwebsite
+
+git clone https://github.com/VIEBEG/Viebegwebsite
 ```
 
 Install dependendencies
