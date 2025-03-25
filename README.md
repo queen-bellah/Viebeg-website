@@ -7,7 +7,7 @@ Clone repo
 git clone https://github.com/VIEBEG/Viebegwebsite
 ```
 
-Install dependendencies
+Install Dependendencies
 
 ```
 npm i
