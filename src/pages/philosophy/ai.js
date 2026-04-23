@@ -15,12 +15,12 @@ const FEATURES = [
   {
     name: "Our Service",
     description:
-      "Viebeg offers a data-driven B2B procurement platform, VieProcure, which optimizes and de-risks the procurement of medical equipment and supplies. Our Health Demand Simulation Model (HDSM) assesses healthcare needs based on demographic and public health data, enabling informed decision-making. We provide a comprehensive range of medical products online, facilitating transparent and efficient procurement processes.",
+      "Forward Afya, our connected health intelligence platform, ingests 60M+ data points from Rwanda's Ministry of Health HMIS, forecasting disease burden at district level with 85%+ accuracy, and enabling Ministry officials and NGO managers to query infrastructure gaps in natural language. Our Smart Clinic model integrates AI-powered ultrasound (DeepEcho) and AI-powered microscopy (Spotlab) at the facility level, bringing specialist-grade diagnostics to rural clinics without a specialist on site. Our Predictive Maintenance AI agent allows clinic staff to troubleshoot equipment issues remotely in real time.",
   },
   {
     name: "Distinctive Unique Factors",
     description:
-      "Unlike traditional suppliers, our platform connects healthcare providers directly to suppliers and manufacturers, streamlining procurement and reducing inefficiencies. The integration of AI-driven predictive analytics sets us apart, allowing us to forecast profitability and credit scores, enabling informed lending decisions for equipment financing.",
+      "What sets VIEBEG apart is the integration of physical infrastructure with AI intelligence. We combine operational field presence across 5 countries, AI diagnostic deployment, disease burden forecasting at government scale and predictive maintenance in a single platform. Our data generates a compounding intelligence advantage, every clinic equipped improves the accuracy of our forecasting model for the next deployment.",
   },
   {
     name: "Impact and Benefits",
@@ -30,7 +30,7 @@ const FEATURES = [
   {
     name: "Current Scale",
     description:
-      "Over the past two years, Viebeg has served over 1000 healthcare providers across Rwanda, Kenya, and the Democratic Republic of Congo, impacting an estimated 2 million individuals. Our HDSM covers 3500+ health facilities, aiding targeted infrastructure improvements and informed lending decisions.",
+      "VIEBEG now serves 1,100+ healthcare facilities across Rwanda, DRC, Burundi, South Sudan and Kenya, reaching an estimated 3 million patients through VIEBEG-supplied equipment. Our Smart Clinic model is deployed with the Society for Family Health.",
   },
 ]
 
@@ -39,11 +39,11 @@ const AI = () => (
     <Hero
       imgUrl={headerImage}
       title="Artificial Intelligence"
-      description="We are building AI that puts an end to preventable deaths in Africa"
+      description="We are building AI that transforms how Africa's health systems plan, procure and deliver care"
       containerWidth="xl"
     />
 
-    <TextBlock text="Every year, millions of lives in Africa are lost due to easily treatable diseases, aggravated by inadequate medical care availability. At Viebeg Medical, we address the multi-dimensional health challenges faced in our target markets. We provide innovative solutions that leverage artificial intelligence (AI) to revolutionize healthcare procurement, accessibility, and quality." />
+    <TextBlock text="Every year, billions of dollars are wasted on medical equipment that is misallocated, underutilized or non-functional because health systems lack the intelligence to make better decisions. VIEBEG's AI platform closes that gap. From disease burden forecasting to AI-powered diagnostics, predictive maintenance and agentic supply chain intelligence, we are building the data infrastructure that African health systems need to modernize at scale." />
 
     <FeaturesSection features={FEATURES} />
 
@@ -52,9 +52,13 @@ const AI = () => (
         Join Us in Shaping the Future of Healthcare AI
       </h2>
       <p>
-        At VIEBEG MEDICAL, we build AI to anticipate shocks of all kinds, from
-        supply shocks to climate events, to civil unrest, to ultimately deliver
-        live-saving health products in challenging environments, just in time.
+        At VIEBEG, we build AI that transforms fragmented,
+        reactive health procurement into intelligent, 
+        evidence-based infrastructure management. 
+        Our vision: every government, NGO and healthcare facility in Africa 
+        making procurement decisions grounded in real disease data
+        and every patient receiving care in a clinic where the equipment 
+        actually works. Partner with us to build that future.
       </p>
       <p>
         Partner with us and embark on a journey where data-driven excellence

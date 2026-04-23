@@ -16,12 +16,12 @@ const DATADRIVEN = [
   {
     name: "Strategic Investments Informed by Data",
     description:
-      "Our Health Demand Simulation Model (HDSM) forecasts health demand in each region, providing valuable insights for healthcare providers to make strategic investments in their infrastructure. This ensures that your facility is equipped to meet the evolving needs of your community.",
+      "Forward Afya's disease burden forecasting does more than guide procurement. It underpins our financing decisions. By demonstrating the projected patient volume and revenue potential of each equipment investment, we enable healthcare providers to access financing based on evidence, not collateral alone. Our partnership with Bank of Kigali uses HDSM outputs to improve lending decisions for facilities across Rwanda.",
   },
   {
     name: "Profitability Projection and Credit Scoring",
     description:
-      "Unlock a new era of financial transparency. VIEBEG's model projects the profitability of each equipment and assesses the credit score of healthcare providers. This empowers financing partners to make informed lending decisions, fostering a collaborative ecosystem for sustainable healthcare growth.",
+      "Our profitability model estimates the expected revenue, costs and ROI of each equipment investment based on local disease burden data. This allows clinics and NGOs to make financially sustainable procurement decisions and gives financing partners the confidence to lend to facilities that were previously considered too high-risk.",
   },
 ]
 
@@ -56,7 +56,7 @@ const FinancingSolutions = () => (
     <Hero
       imgUrl={headerImage}
       title="Financing Solutions"
-      description="Explore our tailored financing solutions designed to empower healthcare providers and elevate your procurement experience"
+      description="VIEBEG combines AI-powered demand forecasting with flexible financing,  helping healthcare providers access the equipment they need without upfront capital barriers, backed by data-driven credit assessment."
       containerWidth="xl"
     />
     <Container>
@@ -90,8 +90,12 @@ const FinancingSolutions = () => (
         Join Us in Shaping the Future of Healthcare Financing
       </h2>
       <p>
-        At VIEBEG MEDICAL, we believe in a future where healthcare procurement
-        is efficient, transparent, and accessible to all.
+        At VIEBEG, we believe every healthcare facility,
+        regardless of financial position, should be able
+        to access the equipment its patients need. 
+        Our combination of Forward Afya demand intelligence,
+        flexible BNPL financing and Bank of Kigali partnership makes that possible.
+        Partner with us to unlock the infrastructure your community deserves.
       </p>
       <p>
         Partner with us and embark on a journey where data-driven excellence

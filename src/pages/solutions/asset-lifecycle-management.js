@@ -15,7 +15,7 @@ const AUTOMATION = [
   {
     name: "Comprehensive Oversight",
     description:
-      "Our solution provides complete oversight of the healthcare asset management lifecycle. From ad-hoc maintenance to operational training, we ensure smooth, cost-effective, and efficient operations.",
+      "VIEBEG's Predictive Maintenance platform provides real-time visibility across your entire equipment network. From asset registry and maintenance history to predictive failure alerts and remote troubleshooting via our AI-powered maintenance agent. We ensure your equipment keeps running and your patients keep receiving care.",
   },
   {
     name: "Ad-Hoc Maintenance",
@@ -30,7 +30,7 @@ const AUTOMATION = [
   {
     name: "Preventive Maintenance",
     description:
-      "Proactively manage asset health with preventive maintenance, extending the lifespan of equipment and reducing long-term costs.",
+      "Our AI-powered maintenance agent allows clinic staff to photograph or describe equipment issues and receive guided troubleshooting in real time, escalating to a biomedical engineer only when necessary. Up to 50% of equipment in Sub-Saharan Africa is non-functional at any time; our platform changes that.",
   },
   {
     name: "Installation and Calibration",
@@ -48,8 +48,8 @@ const AssetLifecycle = () => (
   <Layout>
     <Hero
       imgUrl={headerImage}
-      title="Asset Lifecycle Management"
-      description="Explore the capabilities of our Asset Lifecycle Management system"
+      title="Predictive Maintenance"
+      description="Our Predictive Maintenance platform monitors equipment across your entire facility network, tracking asset health, anticipating failures and scheduling preventive servicing before breakdowns occur."
       containerWidth="xl"
     />
     <Container>
@@ -65,12 +65,13 @@ const AssetLifecycle = () => (
         Join Us in Transforming Healthcare Procurement
       </h2>
       <p>
-        Experience the future of healthcare asset management with VIEBEG
-        Medical. Our cutting-edge technology, data-driven solutions, and our
-        commitment to excellence make us the ideal partner for transforming your
-        healthcare operations. Our Asset Lifecycle Management system is your
-        gateway to a streamlined, cost-effective, and efficient healthcare
-        operation.
+     VIEBEG's Predictive Maintenance platform is currently
+     deployed across clinics with Society for Family Health
+     Rwanda, with a target of 350+ facilities. For NGOs and
+     governments, it provides the equipment uptime visibility
+     and impact reporting that donors increasingly require.
+     For clinic operators, it reduces downtime, extends asset
+     lifespan and protects infrastructure investment.
       </p>
       <p>
         Explore the possibilities. Elevate your healthcare facility with VIEBEG

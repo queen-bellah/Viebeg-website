@@ -89,8 +89,9 @@ const Home = () => {
                 View demo <PlayIcon height={20} className="opacity-80" />
               </Button> */}
               <p className="text-lg text-center md:text-left max-w-md text-gray-600 font-medium">
-                A data-driven procurement platform that makes medical supplies
-                accessible and affordable.
+                An integrated health intelligence platform combining AI-powered diagnostics,
+                disease burden forecasting, Smart Clinic deployment and predictive maintenance,
+                making healthcare more accessible, affordable and measurable across Sub-Saharan Africa.
               </p>
             </div>
           </div>

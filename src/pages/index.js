@@ -37,11 +37,10 @@ const IndexPage = () => (
           }}
         >
           <p>
-            In developing countries, every minute five people die because of
-            limited capacity of medical care. Medical supply and equipment
-            shortage due to weak infrastructure and poor procurement processes
-            are the main cause.
-          </p>
+            In developing countries, five people die every minute due to limited medical care capacity. 
+            Fragmented supply chains, absent diagnostic capability and reactive procurement leave health systems flying blind.
+            VIEBEG exists to close that gap through data, AI and integrated infrastructure.
+         </p>
         </ContentBlock>
 
         <TestimonialsSection />

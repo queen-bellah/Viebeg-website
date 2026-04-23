@@ -30,12 +30,12 @@ const NAVIGATION = {
   ],
   solutions: [
     { name: "Procurement Optimization", href: "procurement-optimization" },
-    { name: "Asset Lifecycle Management", href: "asset-lifecycle-management" },
+    { name: "Predictive Maintenance", href: "asset-lifecycle-management" },
     { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
     { name: "Our Story", href: "story" },
-    // { name: "Our Team", href: "team" },
+    { name: "Our Team", href: "team" },
     { name: "Our Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
@@ -240,7 +240,7 @@ export default function Header({ solid }) {
                                   className="text-base text-gray-500 hover:text-gray-900"
                                   href="https://client.vieprocure.com"
                                 >
-                                  Marketplace
+                                  Our Consumables & Equipment
                                 </a>
                               </li>
                               {NAVIGATION.solutions.map(item => (

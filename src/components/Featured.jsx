@@ -43,7 +43,7 @@ const Featured = ({ title = true }) => {
             className="relative"
           >
             <SwiperSlide>
-              <InstagramEmbed url="https://www.instagram.com/viebegmedical/" />
+              <InstagramEmbed url="https://www.instagram.com/viebeg_medical/" />
             </SwiperSlide>
             <SwiperSlide>
               <iframe

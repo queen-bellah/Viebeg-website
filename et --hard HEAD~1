@@ -1,0 +1,560 @@
+[33mcommit 0d081c5e26402ba8a64bec387d82e7211564c451[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: queen-bellah <umurerwaqueenbella@gmail.com>
+Date:   Wed Mar 26 10:42:48 2025 +0200
+
+    Trigger rebuild
+
+[33mcommit 2aec7a918bd30dfab1e65daaa4a46feaac45e1ad[m
+Author: queen-bellah <umurerwaqueenbella@gmail.com>
+Date:   Wed Mar 26 10:37:40 2025 +0200
+
+    Trigger rebuild
+
+[33mcommit c7e2c3e1e92f9f7d7b9fa309ee79f88e9ee48738[m
+Author: queen-bellah <umurerwaqueenbella@gmail.com>
+Date:   Wed Mar 26 09:52:18 2025 +0200
+
+    Trigger rebuild
+
+[33mcommit c1e2124e160a2e9bc7faa3c86de0dc21cb192e35[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:52:43 2025 +0200
+
+    Delete src/images/investors/captable.jpg:Zone.Identifier
+
+[33mcommit bc9fe676925a55a7580fdb3142c90d3dfba14c80[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:52:28 2025 +0200
+
+    Delete src/images/investors/j-j-impact-ventures-stacked.svg:Zone.Identifier
+
+[33mcommit 9d57ed428558f2f3f6a60c609f768f81dbe3e4e7[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:52:06 2025 +0200
+
+    Delete src/images/investors/foundersfactoryafrica_logo.jpg:Zone.Identifier
+
+[33mcommit 96e7a504ff43e57ee2840f3cfeb561da227109f7[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:50:31 2025 +0200
+
+    Delete src/images/team/team.png:Zone.Identifier
+
+[33mcommit a709e03dcf0c4a9d3716f426291deedeb4a9e06f[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:49:23 2025 +0200
+
+    Delete src/images/team/oliver.jpg:Zone.Identifier
+
+[33mcommit 2aa4c7d240a29e3ebf0351726f55620c140d7901[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:49:00 2025 +0200
+
+    Delete src/images/team/alex.jpg:Zone.Identifier
+
+[33mcommit d6ac35373db5049456ede9a0c029703146dda6e6[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:48:08 2025 +0200
+
+    Delete src/images/fowal.jpg:Zone.Identifier
+
+[33mcommit 75da977532245e0d92060bbe0c09b02d69c5eff3[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:47:43 2025 +0200
+
+    Delete src/images/asili.png:Zone.Identifier
+
+[33mcommit 98373e115922f8ac1b06ffa2b4fd3d7167510d21[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:47:23 2025 +0200
+
+    Delete src/images/imperialdentalclinic.png:Zone.Identifier
+
+[33mcommit ebe5e8dec50e4f1ed1b0dd4114998b4ac94228c7[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:46:55 2025 +0200
+
+    Delete src/images/woman-on-laptop.jpg:Zone.Identifier
+
+[33mcommit 00ee5924112a9d0999c97e6b0570930f9f7cde62[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:46:30 2025 +0200
+
+    Delete src/images/woman-on-laptop-2.jpg:Zone.Identifier
+
+[33mcommit 21cd7fe8adb76bba6bcc2ef6ce9e6b13e7b65617[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:46:07 2025 +0200
+
+    Delete src/images/people-data.jpg:Zone.Identifier
+
+[33mcommit bc4046a776bf8e0c32ef1dd2992cecb96a146eeb[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:45:45 2025 +0200
+
+    Delete src/images/man-on-laptop.jpg:Zone.Identifier
+
+[33mcommit 82a73a0361f9a14a55d9fa5f4e9c6699ea9e628b[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:45:23 2025 +0200
+
+    Delete src/images/community.png:Zone.Identifier
+
+[33mcommit e9b27dde0aa10b977a17243f86b1a9e5a8391145[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:44:52 2025 +0200
+
+    Delete src/images/bdom.jpg:Zone.Identifier
+
+[33mcommit 2c70e3e2703bdcecaceb02deb7845986b7a53561[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:44:15 2025 +0200
+
+    Delete src/images/viebeg.svg:Zone.Identifier
+
+[33mcommit 67cba53f63acfbbc696cde71798f2a70ac5fc617[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 12:32:37 2025 +0200
+
+    Delete src/images/ai.gif:Zone.Identifier
+
+[33mcommit f5452e32b3dab8f24d3b6b57794f84f01bf49bd1[m
+Author: queen-bellah <158445846+queen-bellah@users.noreply.github.com>
+Date:   Tue Mar 25 11:55:56 2025 +0200
+
+    Update README.md
+
+[33mcommit 631552da8afac6981c7275a3375a60fbb8f49b44[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Fri Apr 19 13:19:47 2024 +0200
+
+    Update README.md
+
+[33mcommit 8760ad8d61bd1fe425ee6ec110a9b67880971635[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 15:38:36 2024 +0200
+
+    Update package.json
+
+[33mcommit 393475d402e59b85b80a616ae41e665c5d0943e0[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 15:26:10 2024 +0200
+
+    Create static.json
+
+[33mcommit d67d467f4d8640607ac887a578ea2e85caab93d8[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 15:13:29 2024 +0200
+
+    Update gatsby-config.js
+
+[33mcommit d777479230b817edbe554aecb6d502d687f03111[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 15:11:38 2024 +0200
+
+    Update package.json
+
+[33mcommit 8ef24bf243fb10dce308d16a41ed2700b7acbb54[m
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 14:57:54 2024 +0200
+
+    Update package.json
+
+[33mcommit cfe2c7f7b493d3fe51928f586b8c95ebdfd30edd[m
+Merge: a87f48a affeba3
+Author: TobiasR1993 <tobias.R1993@live.at>
+Date:   Wed Apr 17 14:35:55 2024 +0200
+
+    Merge pull request #1 from faizanje/master
+    
+    ViebegNewWebsite
+
+[33mcommit affeba3e866e2842fe837aa00ca895111b3d264f[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Apr 8 17:34:38 2024 +0100
+
+    Update README.md
+
+[33mcommit 9b86cb29bbd474766f4ebbf0bfc694cd3ba56104[m
+Merge: fb3c4ae 2c55b5e
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Apr 8 17:32:31 2024 +0100
+
+    Merge pull request #6 from faizanje/update-readme
+    
+    chore: update readme
+
+[33mcommit 2c55b5e2d7fcfe5f682fd370af87bf69b0155ffe[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Apr 8 17:32:04 2024 +0100
+
+    chore: update readme
+
+[33mcommit fb3c4aea02c0bcd6da8ca81bbb83326f641814fd[m
+Merge: a87f48a e33ba51
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Apr 8 17:27:54 2024 +0100
+
+    Merge pull request #5 from faizanje/kapsule_deployment
+    
+    Update site
+
+[33mcommit e33ba515b4721baf4875d57ef6328ad21f42e650[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Apr 8 17:25:50 2024 +0100
+
+    fix: csr layout issue
+
+[33mcommit e6b9ae786fc597a4c75d05a8a49833a938807bb7[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Fri Apr 5 13:29:18 2024 +0100
+
+    fix: broken link
+
+[33mcommit 1fd6253b6184f9380e460625d290d341101edc95[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Fri Apr 5 13:28:00 2024 +0100
+
+    fix: broken instagram link
+
+[33mcommit 6f3cccb9c0d6168186f9e0ad548d9eaa8ab71fb9[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 24 18:45:36 2024 +0000
+
+    tweak: shop now button
+
+[33mcommit aaad36f5bea9f79ce0ae613702c799e874d0ae15[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 24 18:13:50 2024 +0000
+
+    tweak: final changes
+
+[33mcommit b506c2734aa7404ab66318d44484fa8319060f1f[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 17:15:49 2024 +0000
+
+    fix: desktop header
+
+[33mcommit a425172f01d284fe04cdf0ace4bd7f9ef90f37a2[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 13:25:28 2024 +0000
+
+    tweak: fix mobile menu
+
+[33mcommit 6ae6d57b3e8ddccd8c6a6e88ec54832500f3ed68[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 13:16:16 2024 +0000
+
+    tweak: fix mobile menu
+
+[33mcommit bc85e3984e47d8efe62e68296f93cbaaabc051b0[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 13:04:56 2024 +0000
+
+    tweak: update logo in form
+
+[33mcommit e146d42e0d3e7058dd404cfa1d7c9a07907dbd9b[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 13:01:27 2024 +0000
+
+    tweak: hero text
+
+[33mcommit 830b7f9d2a54712ee5585eaaa86ea622e85688b6[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 18 13:00:21 2024 +0000
+
+    tweak: go back button style
+
+[33mcommit bcc3d03f6f9537c14ec203cdbbb6707dbd54e80b[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 17:13:10 2024 +0000
+
+    tweak: improve search
+
+[33mcommit 07b9348b7800d407bcdd0b6cf1cd35f2b20c2967[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 17:00:57 2024 +0000
+
+    tweak: made hero text bold
+
+[33mcommit 3325bb34ab8439165d4826570562e1ab36fdb297[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 17:00:20 2024 +0000
+
+    feat: added text under hero
+
+[33mcommit 40502faccd8aafa225b07f99711f6a1863491905[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 16:57:35 2024 +0000
+
+    feat: search
+
+[33mcommit 48eb12efd8d3f1d5d71333d8d62177d62e1b3bbb[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 16:50:27 2024 +0000
+
+    feat: search
+
+[33mcommit 58fb143e813d2e1d99c639d1590552f0793530c8[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 16:14:18 2024 +0000
+
+    tweak: remove mailto string
+
+[33mcommit 14f4503db22a80b475648e01120dbe05d9c03124[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 16:13:55 2024 +0000
+
+    feat: send email with form
+
+[33mcommit c0c5ee7c21a3243942306690bb26a422404cd50a[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:46:38 2024 +0000
+
+    tweak: add back button
+
+[33mcommit a2d69d2cc3ba2f1b1965a1c200797cf76b0af325[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:28:02 2024 +0000
+
+    tweak: remove Burundi references
+
+[33mcommit 150b56296a30dfa3ac60d0b63f447f8d36554176[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:27:07 2024 +0000
+
+    fix: typo
+
+[33mcommit 3f5b26037c82ba39448f294f4f710c3b981563fb[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:26:02 2024 +0000
+
+    tweak: update broken link
+
+[33mcommit 9d7730e1a503d6eb8fbbbb553bbcee90bdd4e511[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:23:47 2024 +0000
+
+    tweak: replace captable with wahala
+
+[33mcommit ec68e561019bfe661672ba5d465096a82b1099dd[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:23:21 2024 +0000
+
+    tweak: replace captable with wahala
+
+[33mcommit b7485184d9c87f49c43aba712d667e293c1713fb[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Sun Mar 17 15:22:35 2024 +0000
+
+    tweak: increase speed for type sequence
+
+[33mcommit 6d62ec23f79ac27f0527980653f4c49d1cc25cc1[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Mar 7 09:50:27 2024 +0000
+
+    tweak: procurement text
+
+[33mcommit d89db8d1daf7c4f61748b16111cdc3f9f21c365d[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Mar 6 21:04:27 2024 +0000
+
+    tweak: procurement page updates
+
+[33mcommit d6c88f98ff2a3186d47e150d76c43f8e28cfeefb[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Mar 6 20:43:53 2024 +0000
+
+    fix: images
+
+[33mcommit 647cb43772b13afd64cc45c025a0e53212a6dc74[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 14:53:37 2024 +0000
+
+    tweak: react player
+
+[33mcommit 2f2b59706ba3628e7050f07bd5c7fc687a132ffd[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 14:39:41 2024 +0000
+
+    tweak: media page
+
+[33mcommit 8fb707381c38fefec433137c965129f3698364e2[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 14:31:59 2024 +0000
+
+    various tweaks
+
+[33mcommit 8e550e54a3125eb5b2d545d011e555dcda8b362f[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:56:52 2024 +0000
+
+    tweak: update investors
+
+[33mcommit cdf965a497a87a28a12c95ea89448d590eca0ff1[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:56:27 2024 +0000
+
+    tweak: 404 page
+
+[33mcommit b498bf77874dbba95a567e9bd90fd20ab089908d[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:26:01 2024 +0000
+
+    tweak: revert procurement image
+
+[33mcommit 683643f9247aa220371b2f7b846b67c3148aa5b0[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:24:28 2024 +0000
+
+    tweak: update images
+
+[33mcommit 82427ccd5f97ee78ef3ba77ec521545c78143d39[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:16:27 2024 +0000
+
+    tweak: update images
+
+[33mcommit bd0dd65c1623395d43b4425af48033cad3a0d864[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 13:05:44 2024 +0000
+
+    tweak: remove king faisal testimonial
+
+[33mcommit a2f776e892973ea8b7e7c60e463354047dba4ad9[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 12:28:37 2024 +0000
+
+    tweak: hide team
+
+[33mcommit 94cdce05b89c6a3c161eb42c62e9a1cd934884a7[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 12:26:18 2024 +0000
+
+    fix: broken link
+
+[33mcommit e6863b6b0c956a956f4e274175c88c223434e1fa[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 12:24:04 2024 +0000
+
+    tweak: our story text
+
+[33mcommit ebf4896d9ec752d61a294945e40f93c9db9f5cfc[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 12:23:38 2024 +0000
+
+    tweak: story text
+
+[33mcommit 14e1206dfa0f73bcc36d6528881cc1ff7ce424da[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Tue Mar 5 12:22:23 2024 +0000
+
+    update features text
+
+[33mcommit d5386085716e5520b18b25b455be215783d0414f[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 4 14:04:34 2024 +0000
+
+    tweak: gatsby config
+
+[33mcommit fa10a495a853baf832273a259a28b9da913b7b07[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 4 13:46:26 2024 +0000
+
+    fix: typo
+
+[33mcommit 5a24296f4ef54734a901427e1cb5167296a456e8[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Mon Mar 4 13:37:30 2024 +0000
+
+    Updates
+
+[33mcommit bc69bfcfa7d6e57bd4e6a367f45f4cb7054140ee[m
+Author: Faizan Malik <malickfaizann@gmail.com>
+Date:   Tue Jan 30 18:41:24 2024 +0500
+
+    Fix: Removed react-scroll-up-button
+
+[33mcommit c309170928966c95193bcd38790701b874a48caf[m
+Author: Faizan Malik <malickfaizann@gmail.com>
+Date:   Tue Jan 30 18:35:45 2024 +0500
+
+    Fix: Removed --openssl-legacy-provider flag
+
+[33mcommit 3153c83fa3827035f2d45ed56445fd2922d0ca86[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Fri Jan 26 12:33:22 2024 +0000
+
+    tweak: change Kigali to Rwanda
+
+[33mcommit b2ffecec820551d7f7dc51232fb0c5edb15f8f6b[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Fri Jan 26 12:08:28 2024 +0000
+
+    wip: added new address
+
+[33mcommit eb384486ae79652dea8d5a090af8e79719b7d5c3[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 18:29:51 2024 +0000
+
+    search modal and various changes
+
+[33mcommit 6fd5e8365d4e81a3e6f9a720ac91ae3d4861cbae[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 14:33:42 2024 +0000
+
+    tweak: make menu full screen
+
+[33mcommit 1a027d9d86c2541ee3d52a5406c301cb4993f81f[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 12:58:59 2024 +0000
+
+    feat: add copy for type animation
+
+[33mcommit f75422d3eb601e30922099aa694affad9ed81e5d[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 12:51:05 2024 +0000
+
+    modify meta title
+
+[33mcommit 0e90cceab74fbefb32cec754fcde57bd2a0eb6c7[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 12:30:31 2024 +0000
+
+    tweak: page meta title and fix eslint warning
+
+[33mcommit 2a91383790d4443dd921fd96b9b3fca2f3624c15[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 12:21:37 2024 +0000
+
+    replaced React Helmet with built in Gatsby API Head
+
+[33mcommit d8c3859fd7e88f2e5e118713b78ec051c83b1088[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Thu Jan 25 11:33:38 2024 +0000
+
+    fix: upgrade dependencies and populate empty pages, resolve errors
+
+[33mcommit 47279ca77b2eb953b59208adf4c68b3d64174ca0[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Jan 24 15:14:41 2024 +0000
+
+    Fix broken link
+
+[33mcommit bbb581aaeaf2117489e5cc68fcf7acac0198e2d1[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Jan 24 15:11:38 2024 +0000
+
+    Resolve header button links
+
+[33mcommit 95d466639103d485643943cd2a58499e7a563266[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Jan 24 15:07:29 2024 +0000
+
+    Change shade of gray on media page
+
+[33mcommit df664e27cf06afbbb5d0e6842eeef95f0bc19e8d[m
+Author: Kaleshe <kalesheav@gmail.com>
+Date:   Wed Jan 24 15:06:19 2024 +0000
+
+    Add links and add edge cases for external links

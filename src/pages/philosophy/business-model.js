@@ -15,7 +15,7 @@ const BusinessModel = () => (
     <Hero
       imgUrl={headerImage}
       title="Business model"
-      description="A data-driven procurement platform that makes medical supplies accessible and affordable"
+      description="An integrated health infrastructure intelligence platform, combining AI demand forecasting, Smart Clinic deployment, predictive maintenance and flexible financing to modernize health systems across Africa."
     />
     <div className="relative py-16 overflow-hidden">
       <div className="hidden lg:block lg:absolute lg:inset-y-0 lg:h-full lg:w-full">
@@ -129,9 +129,12 @@ const BusinessModel = () => (
             </span>
           </h1>
           <p className="mt-8 text-lg text-center text-gray-500 leading-8">
-            We are building modern tools for stakeholders in the medical supply
-            chain to ensure that medical products are always available and
-            accessible.
+            VIEBEG's business model integrates four product lines that reinforce each other through shared data infrastructure.
+            VieProcure connects 1,100+ healthcare providers directly to vetted manufacturers, generating cost savings of up to 30% by eliminating middlemen.
+            Forward Afya forecasts disease burden and infrastructure gaps,  enabling evidence-based procurement and investment planning for governments and NGOs.
+            Our Smart Clinic model deploys integrated units combining AI ultrasound, AI microscopy, clinical decision support and predictive maintenance as a single infrastructure package.
+            Recurring revenue streams include Predictive Maintenance subscriptions, Forward Afya platform licensing and equipment financing margins, creating financial stability alongside equipment sales.
+
           </p>
         </div>
 
@@ -149,32 +152,32 @@ const BusinessModel = () => (
           </div>
         </div>
 
-        <div className="prose prose-indigo prose-lg text-gray-500 mx-auto lg:-mt-16">
-          <ul>
-            <li>
+        {/* <div className="prose prose-indigo prose-lg text-gray-500 mx-auto lg:-mt-16"> */}
+          {/* <ul> */}
+            {/* <li>
               Our data-driven logistics platform — encompassing shipping,
               warehousing, last-mile distribution, and inventory management —
               empowers healthcare facilities to better manage procurement,
               ensuring that they have the right type and quantities of medical
               supplies in stock to properly treat patients.
-            </li>
-            <li>
+            </li> */}
+            {/* <li>
               By connecting healthcare providers directly with manufacturers —
               and thereby removing brokers and middlemen from the value chain —
               we can generate average cost savings of 40 percent for our
               customers.
-            </li>
-          </ul>
-        </div>
+            </li> */}
+          {/* </ul> */}
+        {/* </div> */}
       </div>
     </div>
 
     <StatisticsSection />
     <BgImageTextBlock imageSrc={Combination}>
-      Our combination of flexible financing and on-demand delivery also provide
-      superior accessibility and convenience, enabling us to cater to
-      resource-constrained hospitals and clinics that were previously priced out
-      of the market.
+      Our combination of Forward Afya demand intelligence, flexible BNPL financing,
+      Bank of Kigali equipment financing and on-demand last-mile delivery, including
+      to Eastern DRC and South Sudan, makes high-quality healthcare infrastructure
+      accessible even to the most resource-constrained facilities.
     </BgImageTextBlock>
   </Layout>
 )

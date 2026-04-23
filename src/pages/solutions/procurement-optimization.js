@@ -30,7 +30,7 @@ const QUALITY = [
   {
     name: "Aggregate Demand for Quality",
     description:
-      "VIEBEG Medical increases the quality and affordability of medical products by aggregating demand from our extensive network of 1000+ healthcare providers. Benefit from collective demand to secure high-quality products at competitive prices.",
+      "VIEBEG aggregates demand from 1,100+ healthcare providers across five countries, securing competitive pricing from vetted international manufacturers and AI diagnostic device partners,  including DeepEcho (AI ultrasound) and Spotlab (AI microscopy).",
   },
   {
     name: "Streamlined Procurement",
@@ -44,10 +44,10 @@ const ProcurementOptimization = () => (
     <Hero
       imgUrl={headerImage}
       title="Procurement Optimization"
-      description="we seamlessly integrate innovation and efficiency to redefine healthcare procurement"
+      description="We combine AI-powered disease burden forecasting with intelligent procurement, ensuring the right equipment reaches the right facilities at the right time, reducing procurement costs by up to 30%."
     />
     <TextBlock
-      text="Our data-driven procurement platform, fortified by the Health Demand Simulation Model, is designed to de-risk and optimize the acquisition of medical equipment and supplies."
+      text="Our procurement platform, powered by Forward Afya's disease burden forecasting and the Health Demand Simulation Model, transforms procurement from reactive guesswork into evidence-based infrastructure planning. Governments, NGOs and healthcare providers use our intelligence layer to identify where equipment is most needed, before purchasing a single item."
     />
     <Container>
       <h2 className="text-black font-bold text-2xl md:text-3xl tracking-tight text-center pt-12">
@@ -72,15 +72,16 @@ const ProcurementOptimization = () => (
         Join us in making a difference in healthcare today
       </h2>
       <p>
-        Our data-driven platform, fortified by the Health Demand Simulation
-        Model, ensures optimal acquisition of medical equipment and supplies. Be
-        part of a team that guarantees the right products are always available,
-        at the right time, and at the best prices.
+        Our platform integrates with real-time facility data and connected device
+        telemetry to ensure the right products are always available.
+        Shortages are flagged before they occur. Procurement decisions
+        are grounded in actual utilization data, not assumptions.
       </p>
       <p>
-        Harness the power of our Health Demand Simulation Model for accurate
-        prediction of health demand, and join us in proactively identifying
-        optimal investments in healthcare infrastructure.
+        Forward Afya ingests nine years of Ministry of Health HMIS data
+        (60 million data points) to forecast disease burden by district
+        across 60+ disease categories.With 85%+ forecasting accuracy, 
+        it tells procurement officers exactly what to buy, where to send it and when,  reducing procurement waste and cost by up to 30%.
       </p>
       <Button theme="secondary" href="/contact">
         Contact Us

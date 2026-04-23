@@ -15,12 +15,12 @@ const NAVIGATION = {
   ],
   solutions: [
     { name: "Procurement Optimization", href: "procurement-optimization" },
-    { name: "Asset Lifecycle Management", href: "asset-lifecycle-management" },
+    { name: "Predictive Maintenance", href: "asset-lifecycle-management" },
     { name: "Financing Solutions", href: "financing-solutions" },
   ],
   about: [
     { name: "Our Story", href: "story" },
-    // { name: "Our Team", href: "team" },
+    { name: "Our Team", href: "team" },
     { name: "Our Investors", href: "investors" },
     { name: "Media", href: "media" },
   ],
@@ -55,7 +55,7 @@ export const SOCIALS = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/viebegmedical",
+    href: "https://www.instagram.com/viebeg_medical/",
     icon: props => (
       <svg fill="currentColor" viewBox="0 0 24 24" {...props}>
         <path
@@ -112,7 +112,7 @@ export default function Footer() {
                         className="text-base text-gray-300 hover:text-gray-400 cursor-pointer"
                         href="https://client.vieprocure.com"
                       >
-                        Marketplace
+                        Our Consumables & Equipment
                       </a>
                     </li>
                     {NAVIGATION.solutions.map(item => (

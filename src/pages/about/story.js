@@ -14,17 +14,17 @@ const features = [
   {
     name: "Our Solution",
     description:
-      "Our solution enables healthcare providers to procure transparently and efficiently via our one-stop platform for medical equipment and supplies. Our platform, which features thousands of medical products, connects high-quality, pre-selected manufacturers/suppliers, who store their products in our fulfillment centers, with African healthcare providers.",
+      "VIEBEG's integrated platform combines four capabilities: Forward Afya (AI-powered disease burden forecasting and infrastructure gap analysis), Smart Clinic deployment (connected medical equipment with AI diagnostics), Predictive Maintenance (real-time asset management), and VieProcure (our B2B procurement platform). Together, these tools transform how healthcare providers, governments and NGOs plan, procure and sustain health infrastructure.",
   },
   {
     name: "De-risking supply",
     description:
-      "To make quality health care accessible and affordable in Africa through our procurement solution, which makes sure that hospitals and clinics offer the right medical services that are needed in the region with state-of-the-art medical products.",
+      "To make quality healthcare accessible and affordable in Africa through integrated data intelligence, AI diagnostics and predictive infrastructure management, ensuring that every clinic is equipped with the right tools, receives the right supplies and keeps its equipment working reliably over time.",
   },
   {
-    name: "Contingency plans",
+    name: "Vision Statement",
     description:
-      "To become the leading data-driven supplier of medical products and equipment in hard to serve markets.",
+      "To become the leading provider of connected, intelligent healthcare infrastructure, helping clinics, governments and NGO partners plan better, keep equipment running and deliver reliable care in underserved markets across Africa.",
   },
 ]
 
@@ -34,7 +34,7 @@ const Story = () => (
       imgUrl={imageHeader}
       title="Our Story"
       containerWidth="xl"
-      description="In the past 6 years, we have helped more than 1000 hospitals, clinics and healthcare providers to procure automatically transparently and efficiently."
+      description="In the past 7 years, we have equipped more than 1,100 hospitals, clinics and healthcare providers across Rwanda, DRC, Burundi, South Sudan and Kenya  and reached an estimated 3 million patients through VIEBEG-supplied equipment. We have grown from a procurement platform into a health infrastructure intelligence company."
     />
     <FeaturesSection features={features} />
     <div className="bg-white pt-16 lg:py-24">
@@ -60,19 +60,14 @@ const Story = () => (
               <blockquote>
                 <div>
                   <p className="mt-6 text-lg text-white">
-                    Viebeg Technologies was founded in 2018 by Chief Executive
-                    Officer Tobias Reiter, who has prior experience building
-                    AI-driven platforms, and Chief Commercial Officer Alex
-                    Musyoka, who has sales and operations experience through
-                    senior roles at East Africa’s largest medical supply
-                    companies.
+                    VIEBEG was founded in 2018 by Tobias Reiter (now Chief Partnership & Impact Officer),
+                    with Alex Rosen joining as Managing Director in 2023, bringing experience as former Deputy Executive Director of USAID Rwanda.
+                    What began as a mission to fix Africa's broken medical supply chains has evolved into a platform combining AI demand forecasting, 
+                    Smart Clinic infrastructure, predictive maintenance and connected health intelligence serving 1,100+ facilities across five countries and reaching 3 million+ patients.
                   </p>
                   <p className="mt-6 text-lg text-white">
-                    As AI enthusiasts and entrepreneurs, Alex and Tobias became
-                    aware of the shortage of quality in-time medical supply in
-                    Africa and its consequences, namely millions of casualties
-                    per year. Seeing the immense potential of technology in
-                    solving this tragic problem, our company was born.
+                   VIEBEG operates across Rwanda, DRC, Burundi, South Sudan and Kenya, with expansion into other countries underway.
+                   Strategic investors include Sanofi Impact Fund, J&J Foundation and others.
                   </p>
                 </div>
               </blockquote>
@@ -107,7 +102,7 @@ const Story = () => (
                   <p className="mt-6 text-lg text-white">
                     Viebeg has already established a commercial presence in
                     Kenya and the Democratic Republic of the Congo,
-                    serving 1000+ customers since the company’s launch. Viebeg is
+                    serving 1100+ customers since the company’s launch. Viebeg is
                     targeting an underserved $4B+ market in East and Central
                     Africa, with the Covid-19 pandemic augmenting the need to
                     strengthen medical supply chains across the region and

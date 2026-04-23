@@ -5,56 +5,57 @@ import Hero from "./../../components/Hero/Hero"
 import { SEO } from "./../../components/seo"
 import teamImage from "./../../images/team/team.png"
 
+// import Tobias from "./../../images/team/Tobias.png"
 import Tobias from "./../../images/team/tobias.png"
-import Alex from "./../../images/team/alex.png"
+import Natacha from "./../../images/team/natacha.jpg"
 import AlexRosen from "./../../images/team/alex.jpg"
 import Eva from "./../../images/team/team1.png"
 import Angela from "./../../images/team/angela.jpeg"
 import Jean from "./../../images/team/Jean.jpg"
-import Patrycja from "./../../images/team/Patrycja.jpg"
+import Joanne from "./../../images/team/joanne.jpg"
+// import Patrycja from "./../../images/team/Patrycja.jpg"
 import Heritier from "./../../images/team/Heritier.jpg"
 import Olivier from "./../../images/team/olivier.jpg"
 
 const SENIOR = [
   {
-    name: "Tobias Reiter",
+    name: "Alex Rosen",
     role: "Chief Executive Officer",
+    imageUrl: AlexRosen,
+    twitterUrl: null,
+    linkedinUrl: "https://www.linkedin.com/in/alexrosen2/",
+  },
+  // {
+  //   name: "Natacha Beyers",
+  //   role: "Sales Manager",
+  //   imageUrl: Natacha,
+  //   twitterUrl: null,
+  //   linkedinUrl: "https://www.linkedin.com/in/natasha-beyers-b5a81654/",
+  // },
+  {
+    name: "Tobias Reiter",
+    role: "Chief Impact and Partnership Officer",
     imageUrl: Tobias,
     twitterUrl: "https://twitter.com/tobiasreiter12?lang=en",
     linkedinUrl: "https://www.linkedin.com/in/tobias-reiter/",
   },
   {
-    name: "Alex Musyoka",
-    role: "Chief Commercial Officer",
-    imageUrl: Alex,
-    twitterUrl: null,
-    linkedinUrl: "https://www.linkedin.com/in/alex-musyoka-320a96a3",
-  },
-  {
-    name: "Alex Rosen",
-    role: "General Manager",
-    imageUrl: AlexRosen,
-    twitterUrl: null,
-    linkedinUrl: "https://www.linkedin.com/in/alexrosen2/",
-  },
-  {
     name: "Heritier Ndizeye",
-    role: "Head of Sales",
+    role: "Chief Procurement Officer",
     imageUrl: Heritier,
     twitterUrl: null,
     linkedinUrl: "https://www.linkedin.com/in/heritier-ndizeye-5522401a6/",
   },
-  {
-    name: "Patrycja Próchniewicz",
-    role: "Head of Operations",
-    imageUrl: Patrycja,
-    twitterUrl: null,
-    linkedinUrl:
-      "https://www.linkedin.com/in/patrycja-pr%C3%B3chniewicz-27229015b/",
-  },
+  // {
+  //   name: "Joanne Mugema",
+  //   role: "Finance Manager",
+  //   imageUrl: Joanne,
+  //   twitterUrl: null,
+  //   linkedinUrl: "https://www.linkedin.com/in/joanne-mugema-168ba228/",
+  // },
   {
     name: "Olivier Watrin",
-    role: "Chief Product Officer",
+    role: "Chief Information Officer",
     imageUrl: Olivier,
     twitterUrl: null,
     linkedinUrl:
@@ -169,7 +170,7 @@ const Team = () => (
     <Hero
       imgUrl={teamImage}
       title="Our Team"
-      description="We are a team with a singular shared goal, to make medical
+      description="We are a team with a singular shared Goal, to make medical
               supplies affordable and accessible."
     />
     <div className="bg-white">
@@ -179,6 +180,6 @@ const Team = () => (
   </Layout>
 )
 
-export default Team
+export default Team 
 
 export const Head = () => <SEO title="Team" />

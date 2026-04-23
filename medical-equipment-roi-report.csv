@@ -1,0 +1,28 @@
+Category,Metric,Value,Unit
+Equipment,Cost,,USD
+Equipment,Markup Factor,,
+Usage,Average Duration,,minutes
+Usage,Sessions per Day,,
+Usage,Price per Session,,USD
+Staff,Anaesthetist,,USD
+Staff,Anaesthesia Tech,,USD
+Staff,Surgeon,,USD
+Staff,Nurse,,USD
+Facility,Physical Space,,USD
+Facility,Consumables,,USD
+Facility,Power Supply,,USD
+Facility,Service Costs,,USD
+Results,Sale Price,,USD
+Results,Profit,,USD
+Results,Cash Flow,,USD
+Results,Net Cash Flow,,USD
+Results,ROI,,%
+Results,NPV,,USD
+NPV,Discount Rate,,%
+NPV,Expected Lifespan,,years
+NPV,NPV Status,Not Profitable,
+Loan,Amount,,USD
+Loan,Annual Interest Rate,,%
+Loan,Period,,years
+Loan,Monthly Payment,,USD
+Loan,Total Cost,,USD
